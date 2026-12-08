@@ -3,6 +3,12 @@
   "short_name": "Workouts",
   "start_url": "./index.html",
   "scope": "./",
+  "description": "Log your workouts, follow proven training splits and track your progress. Choose from five popular splits (Push Pull Legs Upper Lower, Push Pull Legs, Upper/Lower, Full Body and Bro Split) with alternating A and B weeks, or build your own with your choice of exercises and training days. Edit any split and reset it to the original at any time. Your active split fills a calendar, so you can tap any day to see that day's workout and add extra exercises for one session or for good. Log weight and reps with supersets, dropsets and pause sets, and save superset pairings for future workouts. Each exercise has a start-and-finish illustration, optional form hints and notes that are suggested again next time. Progression suggestions give a warm-up set and a working set, adding a rep each session until you reach 10 reps and then adding weight. Progress graphs show max weight, volume, estimated 1RM, reps and sets over time, along with your full set history. Log your bodyweight on the calendar and use the macro calculator for a rough daily guide to calories, protein, carbs, fat and key nutrients. Includes light and dark themes, works offline and keeps your data on your device, with backup export and import.",
+  "categories": [
+    "health",
+    "fitness",
+    "lifestyle"
+  ],
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#101318",
