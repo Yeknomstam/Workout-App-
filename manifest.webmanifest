@@ -84,49 +84,49 @@
   "screenshots": [
     {
       "src": "SCREENSHOTS/CALENDAR.png",
-      "sizes": "780x1600",
+      "sizes": "422x666",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "Calendar showing each day's workout for your active split"
     },
     {
       "src": "SCREENSHOTS/EXAMPLE%20LOGGING.png",
-      "sizes": "780x1600",
+      "sizes": "317x782",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "Logging a set with the suggested warm-up and working set"
     },
     {
       "src": "SCREENSHOTS/EXAMPLE%20LOGGING%202.png",
-      "sizes": "780x1600",
+      "sizes": "310x847",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "Logging weight and reps with superset, dropset and pause set options"
     },
     {
       "src": "SCREENSHOTS/PROGRESS%20TRACKING.png",
-      "sizes": "780x1600",
+      "sizes": "417x795",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "Progress graph and full history for an exercise"
     },
     {
       "src": "SCREENSHOTS/1RPM%20CALCULATOR.png",
-      "sizes": "780x1600",
+      "sizes": "425x530",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "Estimated one-rep max tracked over time"
     },
     {
       "src": "SCREENSHOTS/SPLITS.png",
-      "sizes": "780x1600",
+      "sizes": "422x666",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "Choose from five popular training splits or build your own"
     },
     {
       "src": "SCREENSHOTS/MACRO%20CALCULATOR.png",
-      "sizes": "780x1600",
+      "sizes": "315x796",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "Macro calculator with daily calories, protein, carbs and fat"
