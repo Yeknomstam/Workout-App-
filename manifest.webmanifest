@@ -1,18 +1,31 @@
 {
-  "name": "Workout Logger",
-  "short_name": "Workouts",
+  "id": "split-and-lift",
+  "name": "Split & Lift",
+  "short_name": "Split & Lift",
+  "description": "Log your workouts, follow proven training splits and track your progress. Choose from five popular splits (Push Pull Legs Upper Lower, Push Pull Legs, Upper/Lower, Full Body and Bro Split) with alternating A and B weeks, or build your own with your choice of exercises and training days. Edit any split and reset it to the original at any time. Your active split fills a calendar, so you can tap any day to see that day's workout and add extra exercises for one session or for good. Log weight and reps with supersets, dropsets and pause sets, and save superset pairings for future workouts. Each exercise has a start-and-finish illustration, optional form hints and notes that are suggested again next time. Progression suggestions give a warm-up set and a working set, adding a rep each session until you reach 10 reps and then adding weight. Progress graphs show max weight, volume, estimated 1RM, reps and sets over time, along with your full set history. Log your bodyweight on the calendar and use the macro calculator for a rough daily guide to calories, protein, carbs, fat and key nutrients. Includes light and dark themes, works offline and keeps your data on your device, with backup export and import.",
+  "lang": "en-GB",
+  "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
-  "description": "Log your workouts, follow proven training splits and track your progress. Choose from five popular splits (Push Pull Legs Upper Lower, Push Pull Legs, Upper/Lower, Full Body and Bro Split) with alternating A and B weeks, or build your own with your choice of exercises and training days. Edit any split and reset it to the original at any time. Your active split fills a calendar, so you can tap any day to see that day's workout and add extra exercises for one session or for good. Log weight and reps with supersets, dropsets and pause sets, and save superset pairings for future workouts. Each exercise has a start-and-finish illustration, optional form hints and notes that are suggested again next time. Progression suggestions give a warm-up set and a working set, adding a rep each session until you reach 10 reps and then adding weight. Progress graphs show max weight, volume, estimated 1RM, reps and sets over time, along with your full set history. Log your bodyweight on the calendar and use the macro calculator for a rough daily guide to calories, protein, carbs, fat and key nutrients. Includes light and dark themes, works offline and keeps your data on your device, with backup export and import.",
+  "display": "standalone",
+  "display_override": [
+    "standalone"
+  ],
+  "orientation": "portrait",
+  "background_color": "#101318",
+  "theme_color": "#1a1f27",
   "categories": [
     "health",
     "fitness",
     "lifestyle"
   ],
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#101318",
-  "theme_color": "#1a1f27",
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": [
+      "focus-existing",
+      "auto"
+    ]
+  },
   "icons": [
     {
       "src": "icon-192.png",
@@ -25,6 +38,98 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Progress",
+      "short_name": "Progress",
+      "description": "See your graphs and history",
+      "url": "./index.html#/progress",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Macro calculator",
+      "short_name": "Macros",
+      "description": "Work out your daily calories and macros",
+      "url": "./index.html#/macros",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Create a split",
+      "short_name": "Create split",
+      "description": "Build your own training split",
+      "url": "./index.html#/create",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "SCREENSHOTS/CALENDAR.png",
+      "sizes": "780x1600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Calendar showing each day's workout for your active split"
+    },
+    {
+      "src": "SCREENSHOTS/EXAMPLE%20LOGGING.png",
+      "sizes": "780x1600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Logging a set with the suggested warm-up and working set"
+    },
+    {
+      "src": "SCREENSHOTS/EXAMPLE%20LOGGING%202.png",
+      "sizes": "780x1600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Logging weight and reps with superset, dropset and pause set options"
+    },
+    {
+      "src": "SCREENSHOTS/PROGRESS%20TRACKING.png",
+      "sizes": "780x1600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Progress graph and full history for an exercise"
+    },
+    {
+      "src": "SCREENSHOTS/1RPM%20CALCULATOR.png",
+      "sizes": "780x1600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Estimated one-rep max tracked over time"
+    },
+    {
+      "src": "SCREENSHOTS/SPLITS.png",
+      "sizes": "780x1600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Choose from five popular training splits or build your own"
+    },
+    {
+      "src": "SCREENSHOTS/MACRO%20CALCULATOR.png",
+      "sizes": "780x1600",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Macro calculator with daily calories, protein, carbs and fat"
     }
   ]
 }

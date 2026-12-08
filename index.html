@@ -8,7 +8,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
-<title>Workout Logger</title>
+<title>Split &amp; Lift</title>
+<meta name="apple-mobile-web-app-title" content="Split &amp; Lift">
+<meta name="application-name" content="Split &amp; Lift">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("workout_logger_theme")||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){document.documentElement.dataset.theme="dark"}</script>
 <style>
 :root{--bg:#101318;--card:#1a1f27;--card2:#252c38;--field:#0d1015;--text:#e8ebf0;--muted:#8a94a6;--accent:#3ddc84;--dim:#1e3b30;--dark:#0b1220;--danger:#ff6b6b;--blue:#5aa9ff}
@@ -370,7 +372,7 @@ VIEWS.home = () => {
   h += `<h3>Backup</h3><div class="muted s">Your data is stored on this device. Save a backup file now and then.</div>
     <div class="g2"><button class="btn alt" data-a="export">Export backup</button><button class="btn alt" data-a="import">Import backup</button></div>
     <input type="file" id="importfile" accept="application/json,.json" class="hidden">`;
-  return {title:"Workout Logger", html:h};
+  return {title:"Split & Lift", html:h};
 };
 
 VIEWS.progress = () => ({title:"Progress", html:`<div style="height:8px"></div>${progressHtml()}`});
@@ -749,13 +751,13 @@ function editDays(el){
 }
 function exportData(){
   const blob = new Blob([JSON.stringify(S)],{type:"application/json"}), a = document.createElement("a");
-  a.href = URL.createObjectURL(blob); a.download = "workout-logger-backup-"+iso(new Date())+".json"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+  a.href = URL.createObjectURL(blob); a.download = "split-and-lift-backup-"+iso(new Date())+".json"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
 }
 function importData(file){
   const fr = new FileReader();
   fr.onload = () => {
     let j = null; try { j = migrate(JSON.parse(fr.result)); } catch(e){}
-    if(!j) return tell("That doesn't look like a Workout Logger backup.");
+    if(!j) return tell("That doesn't look like a Split & Lift backup.");
     ask("Replace everything on this device with the backup?", "Replace my data", () => { S = j; save(); PG.ex = null; rerender(); });
   };
   fr.readAsText(file);
