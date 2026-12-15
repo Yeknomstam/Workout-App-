@@ -864,10 +864,10 @@ const DATA = {
   "Crunches": [
    "Core",
    [
-    "Lie on your back, knees bent, feet flat, hands across your chest or at your temples.",
-    "Curl your shoulders off the floor by bringing your ribs towards your hips.",
-    "Lift only until your shoulder blades clear the floor, keeping your lower back down.",
-    "Breathe out as you crunch, pause, then lower slowly."
+    "Lie on your back with your arms by your sides, palms down, and lift your legs so your knees are bent at 90 degrees over your hips.",
+    "Brace your abs and curl your hips off the floor, bringing your knees in towards your chest. Keep your head and shoulders down.",
+    "Move slowly - don't swing your legs or use momentum. Breathe out as you curl up.",
+    "Lower your hips back down with control and keep your feet just off the floor between reps."
    ],
    {
     "prog": "reps",
@@ -8957,72 +8957,73 @@ const DATA = {
      "toe"
     ]
    ],
+   "lerp": true,
    "start": {
     "head": [
-     20.0,
-     102.0
+     20,
+     102
     ],
     "neck": [
-     30.0,
-     104.0
+     30,
+     104
     ],
     "hip": [
      64,
      104
     ],
-    "knee": [
-     84,
-     86
-    ],
-    "ankle": [
-     100,
-     106
-    ],
-    "toe": [
-     110,
-     106
-    ],
     "elbow": [
-     40.0,
-     98.0
+     44,
+     105
     ],
     "wrist": [
-     34.0,
-     94.0
+     57,
+     105
+    ],
+    "knee": [
+     64,
+     82
+    ],
+    "ankle": [
+     80,
+     82
+    ],
+    "toe": [
+     84,
+     78
     ]
    },
    "end": {
     "head": [
-     26.9,
-     80.3
+     20,
+     102
     ],
     "neck": [
-     34.6,
-     87.0
-    ],
-    "hip": [
-     64,
+     30,
      104
     ],
-    "knee": [
-     84,
-     86
-    ],
-    "ankle": [
-     100,
-     106
-    ],
-    "toe": [
-     110,
-     106
+    "hip": [
+     62,
+     97
     ],
     "elbow": [
-     46.2,
-     86.8
+     44,
+     105
     ],
     "wrist": [
-     43.0,
-     80.3
+     57,
+     105
+    ],
+    "knee": [
+     45,
+     83
+    ],
+    "ankle": [
+     57,
+     71
+    ],
+    "toe": [
+     61,
+     67
     ]
    }
   },
@@ -9165,24 +9166,24 @@ const DATA = {
    "lerp": true,
    "start": {
     "head": [
-     28,
-     86
+     26.4,
+     90.3
     ],
     "neck": [
-     36,
-     92
+     35.8,
+     93.7
     ],
     "hip": [
      64,
      104
     ],
     "elbow": [
-     34,
-     78
+     40,
+     82
     ],
     "wrist": [
-     28,
-     82
+     31,
+     84
     ],
     "knee": [
      62,
@@ -9190,69 +9191,69 @@ const DATA = {
     ],
     "ankle": [
      78,
-     86
-    ],
-    "toe": [
-     84,
      82
     ],
+    "toe": [
+     82,
+     78
+    ],
     "knee2": [
-     86,
-     96
+     62,
+     82
     ],
     "ankle2": [
-     108,
-     90
+     78,
+     82
     ],
     "toe2": [
-     112,
-     86
+     82,
+     78
     ]
    },
    "end": {
     "head": [
-     28,
-     86
+     46,
+     73
     ],
     "neck": [
-     36,
-     92
+     42.8,
+     82.8
     ],
     "hip": [
      64,
      104
     ],
     "elbow": [
-     34,
-     78
+     36,
+     72
     ],
     "wrist": [
-     28,
-     82
-    ],
-    "knee2": [
-     62,
-     82
-    ],
-    "ankle2": [
-     78,
-     86
-    ],
-    "toe2": [
-     84,
-     82
+     41,
+     68
     ],
     "knee": [
-     86,
-     96
+     55,
+     83
     ],
     "ankle": [
-     108,
-     90
+     69,
+     78
     ],
     "toe": [
+     73,
+     74
+    ],
+    "knee2": [
+     86,
+     98
+    ],
+    "ankle2": [
+     108,
+     94
+    ],
+    "toe2": [
      112,
-     86
+     90
     ]
    }
   }
@@ -9374,11 +9375,11 @@ const DATA = {
     ],
     [
      [
-      "Bicycle Crunches",
-      20
+      "Hanging Leg Raise",
+      10
      ],
      [
-      "Crunches",
+      "Bicycle Crunches",
       20
      ],
      [
@@ -9391,10 +9392,24 @@ const DATA = {
     "Do each round back-to-back with little or no rest between exercises.",
     "Rest for about 60 seconds between rounds.",
     "Keep every rep slow and controlled - quality beats speed.",
-    "You start with 2 rounds. Hit every target in both and a 3rd round is added next time.",
-    "Otherwise, any target you hit goes up next time."
+    "You start with 2 rounds. Each target goes up when you hit it, until it reaches 30 reps or a 60-second plank.",
+    "Hit 30 reps and a 60-second plank in both rounds and round 3 is unlocked, with hanging leg raises. All the targets then drop back to 20 reps and 30 seconds and build up again."
    ],
-   "start": 2
+   "start": 2,
+   "caps": {
+    "Bicycle Crunches": 30,
+    "Sit-Ups": 30,
+    "Crunches": 30,
+    "Plank": 60,
+    "Hanging Leg Raise": 20
+   },
+   "reset": {
+    "Bicycle Crunches": 20,
+    "Sit-Ups": 20,
+    "Crunches": 20,
+    "Plank": 30,
+    "Hanging Leg Raise": 10
+   }
   }
  },
  "OLD_BUILTIN": {
@@ -10033,9 +10048,9 @@ function figSvg(v, P, col, wt, ghost){
   v.bones.forEach(([a,b]) => { if(P[a] && P[b]) s += LN(TT(P[a]), TT(P[b]), `stroke:${col};stroke-width:3.6`); });
   if(P.head){ const H = TT(P.head); s += `<circle cx="${H[0].toFixed(1)}" cy="${H[1].toFixed(1)}" r="7" style="fill:none;stroke:${col};stroke-width:3"/>`; }
   if(v.bar){
-    const A = TT(P[v.bar[0]]), B = TT(P[v.bar[1]]), y = (A[1]+B[1])/2, x0 = Math.min(A[0],B[0])-22, x1 = Math.max(A[0],B[0])+22;
-    s += LN([x0,y],[x1,y],`stroke:${wt};stroke-width:2.5`);
-    [x0+3, x1-7].forEach(x => s += `<rect x="${x.toFixed(1)}" y="${(y-9).toFixed(1)}" width="4" height="18" rx="1" style="fill:${col}"/>`);
+    // straight cable bar (lat pulldown) - no plates
+    const A = TT(P[v.bar[0]]), B = TT(P[v.bar[1]]), y = (A[1]+B[1])/2, x0 = Math.min(A[0],B[0])-10, x1 = Math.max(A[0],B[0])+10;
+    s += LN([x0,y],[x1,y],`stroke:${wt};stroke-width:3`);
   }
   (v.gear||[]).forEach(g => { const G = TT(P[g]); s += `<circle cx="${G[0].toFixed(1)}" cy="${G[1].toFixed(1)}" r="5" style="fill:${wt};stroke:var(--card)"/>`; });
   return s;
@@ -10709,31 +10724,33 @@ VIEWS.edit = id => {
   return {title:"Edit split", html:h};
 };
 
-// Rounds build up: a circuit starts with c.start rounds; hitting every target in every round adds one more next time (up to all of c.rounds).
+// Rounds build up: start with c.start rounds. Each target rises by the exercise's step when hit, up to c.caps.
+// When every target in every round is at its cap and hit, the next round is unlocked and all targets go back to c.reset.
 function circuitPlan(name, day){
-  const c = DATA.CIRCUITS[name], max = c.rounds.length, rows = S.sets.filter(x => x.cname===name);
-  const before = rows.filter(x => x.day<day), days = [...new Set(before.map(x => x.day))].sort();
-  const roundsIn = list => list.length ? Math.max(...list.map(x => x.rd)) + 1 : 0;
-  let n = c.start || max;
-  // never drop back below the most rounds you've already been given
-  n = Math.max(n, roundsIn(before));
-  let unlocked = false;
-  if(days.length && n < max){
-    const last = before.filter(x => x.day===days[days.length-1]);
-    const full = c.rounds.slice(0, n).every((round, ri) => round.every((_, i) => last.some(x => x.rd===ri && x.ci===i && x.r >= (x.tg||0))));
-    if(full){ n++; unlocked = true; }
-  }
-  n = Math.min(max, Math.max(n, roundsIn(rows.filter(x => x.day===day))));
-  return {n, unlocked};
+  const c = DATA.CIRCUITS[name], max = c.rounds.length, caps = c.caps || {}, rs = c.reset || {};
+  const cap = ex => caps[ex]==null ? Infinity : caps[ex];
+  let n = Math.min(max, c.start || max), unlocked = false; const tg = {};
+  const setRound = (ri, reset) => c.rounds[ri].forEach(([ex, b], i) => tg[ri+"|"+i] = (reset && rs[ex]!=null) ? rs[ex] : b);
+  for(let ri=0; ri<n; ri++) setRound(ri, false);
+  const rows = S.sets.filter(x => x.cname===name);
+  const grow = upto => { while(n < Math.min(upto, max)) setRound(n++, false); };
+  [...new Set(rows.filter(x => x.day<day).map(x => x.day))].sort().forEach(d => {
+    const sess = rows.filter(x => x.day===d); unlocked = false;
+    grow(Math.max(...sess.map(x => x.rd)) + 1);
+    let top = true;
+    for(let ri=0; ri<n; ri++) c.rounds[ri].forEach(([ex], i) => {
+      const k = ri+"|"+i, t = tg[k], row = sess.find(x => x.rd===ri && x.ci===i), hit = !!row && row.r >= t;
+      if(!(hit && t >= cap(ex))) top = false;
+      if(hit) tg[k] = Math.min(cap(ex), t + exMeta(ex).step);
+    });
+    if(top && n < max){ n++; for(let ri=0; ri<n; ri++) setRound(ri, true); unlocked = true; }
+  });
+  const today = rows.filter(x => x.day===day);
+  if(today.length) grow(Math.max(...today.map(x => x.rd)) + 1);
+  const maxed = n===max && c.rounds.every((round, ri) => round.every(([ex], i) => tg[ri+"|"+i] >= cap(ex)));
+  return {n, max, tg, unlocked, maxed};
 }
-function circuitTarget(name, ri, i, base, day, hold){
-  // the most recent earlier time you did this slot of the circuit
-  const prev = S.sets.filter(x => x.cname===name && x.day<day && x.rd===ri && x.ci===i).sort((a,b) => a.day<b.day ? -1 : a.day>b.day ? 1 : 0);
-  const last = prev[prev.length-1];
-  if(!last) return base;
-  const tg = last.tg || base;
-  return (!hold && last.r >= tg) ? tg + exMeta(last.ex).step : tg;
-}
+const capText = c => { const cp = c.caps || {}; return `${cp["Sit-Ups"]||30} reps and a ${cp.Plank||60}-second plank`; };
 let REST = null;
 VIEWS.circuit = (id, day, name) => {
   const c = DATA.CIRCUITS[name]; if(!c) return VIEWS.home();
@@ -10741,13 +10758,14 @@ VIEWS.circuit = (id, day, name) => {
   const plan = circuitPlan(name, day), max = c.rounds.length;
   let h = `<h2 style="margin:14px 0 0">${esc(name)}</h2><div class="muted">${esc(longDate(parse(day)))}</div>
     <div class="muted s" style="margin-top:6px">Go straight from one exercise to the next, then rest ${c.rest} seconds between rounds.
-    ${plan.n < max ? `Hit every target in all ${plan.n} rounds and you'll get round ${plan.n+1} next time.` : "Targets go up when you hit them."}</div>`;
-  if(plan.unlocked) h += `<div class="card" style="margin-top:10px;border-left:4px solid var(--accent)"><b>New: round ${plan.n} added 💪</b>
-    <div class="s muted">You hit every target last time, so there's an extra round today. The other targets stay the same this time while you get used to it.</div></div>`;
+    ${plan.n < max ? `Targets go up each time you hit them. Reach ${capText(c)} in ${plan.n===2?"both":"all "+plan.n} rounds to unlock round ${plan.n+1}.`
+      : plan.maxed ? "You're on the top targets for every round - keep hitting them." : `Targets go up each time you hit them, up to ${capText(c)}.`}</div>`;
+  if(plan.unlocked) h += `<div class="card" style="margin-top:10px;border-left:4px solid var(--accent)"><b>Round ${plan.n} unlocked 💪</b>
+    <div class="s muted">You hit the top targets in every round last time. Today there's an extra round, and all the targets start again from ${(c.reset||{})["Sit-Ups"]||20} reps and ${(c.reset||{}).Plank||30} seconds.</div></div>`;
   c.rounds.slice(0, plan.n).forEach((round, ri) => {
     h += `<h3>Round ${ri+1}</h3><div class="card">`;
     round.forEach(([ex, base], i) => {
-      const unit = exMeta(ex).unit==="s" ? "seconds" : "reps", tg = circuitTarget(name, ri, i, base, day, plan.unlocked), v = today[ri+"|"+i];
+      const unit = exMeta(ex).unit==="s" ? "seconds" : "reps", tg = plan.tg[ri+"|"+i], v = today[ri+"|"+i];
       h += `<div class="cx-row"><div class="grow"><div class="b">${esc(ex)}</div><button class="linkbtn" data-a="tips" data-id="${id}" data-day="${day}" data-ex="${esc(ex)}">Form tips ›</button></div>
         <div class="cx-box"><div class="xs muted">Target: ${tg} ${unit}</div><input id="cx-${ri}-${i}" inputmode="numeric" data-tg="${tg}" value="${v==null?"":v}" placeholder="${tg}" aria-label="${esc(ex)} ${unit}"><div class="xs muted">${unit}</div></div></div>`;
     });
