@@ -221,6 +221,13 @@ function migrate(st){
     if(!sp.builtin && !sp.orig) sp.orig = cloneParts(sp.parts);
     if(sp.start && !sp.startLog) sp.startLog = [["0000-01-01", sp.start]];
   });
+  if(!st.activeLog){
+    const ev = [];
+    st.splits.forEach(sp => (sp.startLog || (sp.start ? [["0000-01-01", sp.start]] : [])).forEach(([from, start]) => ev.push([from==="0000-01-01" ? start : from, sp.id])));
+    ev.sort((a,b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+    if(st.active!=null && (!ev.length || ev[ev.length-1][1]!==st.active)) ev.push([iso(new Date()), st.active]);
+    st.activeLog = ev;
+  }
   delete st.exported; delete st.app;
   return st;
 }
@@ -235,7 +242,12 @@ const activeSplit = () => S.active ? splitById(S.active) : null;
 function setActive(id){
   const sp = splitById(id), today = iso(new Date()), st = iso(mondayOf(new Date()));
   sp.startLog = (sp.startLog || (sp.start ? [["0000-01-01", sp.start]] : [])).filter(e => e[0] < today);
-  sp.startLog.push([today, st]); sp.start = st; S.active = sp.id; save();
+  sp.startLog.push([today, st]); sp.start = st; S.active = sp.id;
+  S.activeLog = (S.activeLog||[]).filter(e => e[0] < today); S.activeLog.push([today, sp.id]); save();
+}
+function ownerOn(d){   // the split you were following on that date
+  const k = iso(d); let id = null; (S.activeLog||[]).forEach(([from, sid]) => { if(from <= k) id = sid; });
+  return id==null ? null : (splitById(id) || null);
 }
 function startFor(sp, d){
   const k = iso(d), log = sp.startLog || []; let s = log.length ? log[0][1] : sp.start;
@@ -605,6 +617,7 @@ VIEWS.split = (id,y,m) => {
     <b style="font-size:18px">${first.toLocaleDateString("en-GB",{month:"long",year:"numeric"})}</b>
     <button class="btn alt sm" data-a="month" data-id="${id}" data-y="${y}" data-m="${m}" data-d="1">›</button></div>
     <div class="cal${weeks?" w":""}">`;
+  const others = new Set();
   if(weeks) h += `<div></div>`;
   DAYS.forEach(d => h += `<div class="h">${d}</div>`);
   const lead = wdIdx(first), cells = Math.ceil((lead+lastDay)/7)*7;
@@ -614,7 +627,8 @@ VIEWS.split = (id,y,m) => {
     }
     const dnum = i-lead+1;
     if(dnum<1 || dnum>lastDay){ h += `<div></div>`; continue; }
-    const date = new Date(y,m-1,dnum), di = iso(date), ps = planned(sp,date);
+    const date = new Date(y,m-1,dnum), di = iso(date), own = ownerOn(date), ps = own ? planned(own,date) : [];
+    if(own && own.id!==sp.id) others.add(own.name);
     const names = new Set(); ps.forEach(p => p.exercises.forEach(e => names.add(e))); (extras[di]||[]).forEach(e => names.add(e));
     const done = [...names].some(e => logged.has(di+"|"+e));
     let sub = "&nbsp;", cls = "cell";
@@ -625,17 +639,22 @@ VIEWS.split = (id,y,m) => {
   }
   h += `</div><div class="legend"><span><i style="background:var(--dim)"></i>Workout</span><span><i style="background:var(--accent)"></i>Logged</span><span><i style="background:var(--card)"></i>Rest</span><span>● weight logged</span></div>`;
   if(weeks) h += `<div class="muted s">A / B on the left shows which week of the A/B rotation it is.</div>`;
+  const since = (S.activeLog||[]).filter(e => e[1]===sp.id).pop();
+  if(others.size && since) h += `<div class="muted s" style="margin-top:4px">Days before ${shortDay(parse(since[0]))} show the split you were following then (${[...others].map(esc).join(", ")}).</div>`;
   if((S.moveLog[sp.id]||[]).length) h += `<button class="btn alt" data-a="undo-move" data-id="${sp.id}">↶ Undo last postpone</button>`;
   h += `<button class="btn alt" data-a="edit-days" data-id="${id}" data-y="${y}" data-m="${m}">Change workout days</button><div class="muted s" style="text-align:center;margin:10px 0">Tap a day to open its workout and log your bodyweight.</div>`;
   return {title:sp.name, html:h};
 };
 
 VIEWS.day = (id,day) => {
-  const sp = splitById(id); if(!sp) return VIEWS.home();
-  const d = parse(day), parts = planned(sp,d), title = d.toLocaleDateString("en-GB",{weekday:"short",day:"2-digit",month:"short"});
+  let sp = splitById(id); if(!sp) return VIEWS.home();
+  const d = parse(day), own = ownerOn(d), viewing = sp;
+  if(own && own.id!==sp.id) sp = own;
+  const parts = own ? planned(sp,d) : [], title = d.toLocaleDateString("en-GB",{weekday:"short",day:"2-digit",month:"short"});
   const cur = S.bw[day], lat = latestBW();
   let h = `<div class="card" style="margin-top:12px"><div class="row sp"><b style="font-size:16px">Bodyweight</b><span class="s ${cur?"acc":"muted"}">${cur?"Logged: "+fmt(cur)+" kg":"Not logged"}</span></div>
     <div class="row" style="margin-top:8px"><input id="bw" inputmode="decimal" style="width:110px" value="${cur?fmt(cur):(lat?fmt(lat):"")}"><span class="muted">kg</span><span class="err" id="bwerr" style="margin:0"></span><span class="grow"></span><button class="btn sm" data-a="save-bw" data-day="${day}">Save</button></div></div>`;
+  if(sp!==viewing) h += `<div class="card" style="margin-top:8px;border-left:4px solid var(--blue)"><span class="s">You were following <b>${esc(sp.name)}</b> on this day.</span></div>`;
   const dayRows = S.sets.filter(x => x.day===day);
   const counts = {}; dayRows.forEach(x => (counts[x.ex]=counts[x.ex]||new Set()).add(x.grp));
   const circRounds = name => new Set(dayRows.filter(x => x.cname===name).map(x => x.grp)).size;
@@ -672,7 +691,8 @@ VIEWS.day = (id,day) => {
     ? `<div style="font-size:18px;font-weight:700;margin-top:20px">Also done on this day</div><div class="muted s" style="margin-bottom:6px">Logged on this date but not part of today's plan.</div>`
       + strayExtras.map(e => exCard(e.name, e.id)).join("") + strayLogged.map(n => exCard(n, null)).join("") : "";
   if(!parts.length){
-    return {title, html: h + `<div style="text-align:center;margin-top:30px"><div style="font-size:22px;font-weight:700">Rest day</div><div class="muted">Nothing scheduled in ${esc(sp.name)} for ${d.toLocaleDateString("en-GB",{weekday:"long"})}.</div><div class="muted s" style="margin-top:8px">Use 'Change workout days' on the calendar to schedule one.</div></div>` + strayHtml()};
+    return {title, html: h + `<div style="text-align:center;margin-top:30px">${own ? `<div style="font-size:22px;font-weight:700">Rest day</div><div class="muted">Nothing scheduled in ${esc(sp.name)} for ${d.toLocaleDateString("en-GB",{weekday:"long"})}.</div><div class="muted s" style="margin-top:8px">Use 'Change workout days' on the calendar to schedule one.</div>`
+      : `<div style="font-size:20px;font-weight:700">No split yet</div><div class="muted">You hadn't started a split on this day.</div>`}</div>` + strayHtml()};
   }
   parts.forEach(p => {
     const mine = S.extras.filter(e => e.day===day && e.partId===p.id);
@@ -807,6 +827,7 @@ VIEWS.create = () => {
 function offsetFor(sp, d){ const k = iso(d); let o = 0; (sp.shiftLog||[]).forEach(([from, off]) => { if(from <= k) o = off; }); return o; }
 function effDate(sp, d){ const o = offsetFor(sp, d); return o ? new Date(d.getFullYear(), d.getMonth(), d.getDate()-o) : d; }
 function planned(sp, d){
+  const o = ownerOn(d); if(!o || o.id!==sp.id) return [];
   const ov = S.moves[sp.id] && S.moves[sp.id][iso(d)];
   if(ov) return ov.map(id => sp.parts.find(p => p.id===id)).filter(Boolean);
   const e = effDate(sp, d);
