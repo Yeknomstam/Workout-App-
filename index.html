@@ -93,6 +93,7 @@ svg.chart,svg.art{width:100%;height:auto;display:block}
 .cx-box{width:96px;text-align:center}.cx-box input{text-align:center;font-size:20px;font-weight:700;padding:8px;margin:2px 0}
 .linkbtn{background:none;border:0;padding:2px 0;color:var(--blue);font:inherit;font-size:12.5px;font-weight:700}
 .rest-card{background:var(--bluebg);border:1px solid var(--blue)}
+.missed{margin-top:8px;border-left:4px solid var(--orange);gap:10px}
 </style>
 </head>
 <body>
@@ -549,8 +550,11 @@ VIEWS.home = () => {
   else {
     const today = new Date(), todays = planned(act,today);
     let sub = todays.length ? "Today: "+todays.map(p=>esc(p.name)).join(" + ") : "Rest day today";
-    if(usesWeeks(act.parts)) sub += " · Week "+weekLetter(startFor(act,today),today);
+    if(usesWeeks(act.parts)) sub += " · Week "+weekLetter(startFor(act,effDate(act,today)),effDate(act,today));
     h += `<div class="active" data-a="open-split" data-id="${act.id}"><div class="grow"><div class="n">${esc(act.name)}</div><div>${sub}</div></div><b class="acc">Open ›</b></div>`;
+    const miss = firstMissed(act);
+    if(miss) h += `<div class="card row sp missed"><span class="grow"><b>Missed ${esc(planned(act, parse(miss)).map(p => p.name).join(" + "))}</b><span class="muted s"> on ${shortDay(parse(miss))}</span></span>
+      <button class="btn sm" data-a="catchup" data-id="${act.id}" data-day="${miss}">Do it today</button></div>`;
   }
   h += `<h2>Progress</h2><div class="muted s" style="margin-bottom:6px">Pick an exercise to see your history and graphs.</div>${progressHtml()}`;
   h += `<h2>Choose a split</h2><div class="muted s" style="margin-bottom:8px">Popular, proven splits. Tap one to see what's in it, then start it.</div>`;
@@ -606,7 +610,7 @@ VIEWS.split = (id,y,m) => {
   const lead = wdIdx(first), cells = Math.ceil((lead+lastDay)/7)*7;
   for(let i=0;i<cells;i++){
     if(i%7===0 && weeks){
-      const mon = new Date(y,m-1,1-lead+i); h += `<div class="wk">${weekLetter(startFor(sp,mon),mon)}</div>`;
+      const mon = new Date(y,m-1,1-lead+i); h += `<div class="wk">${weekLetter(startFor(sp,effDate(sp,mon)),effDate(sp,mon))}</div>`;
     }
     const dnum = i-lead+1;
     if(dnum<1 || dnum>lastDay){ h += `<div></div>`; continue; }
@@ -684,6 +688,8 @@ VIEWS.day = (id,day) => {
   const doneN = [...all].filter(isDone).length, ck = sp.id+"|"+day;
   if(!doneN && !S.completed[ck] && day >= iso(new Date()))
     h += `<button class="btn alt" style="margin-top:12px" data-a="postpone" data-id="${sp.id}" data-day="${day}">⏭ Postpone this workout to tomorrow</button>`;
+  else if(canCatchUp(sp, day))
+    h += `<button class="btn alt" style="margin-top:12px" data-a="catchup" data-id="${sp.id}" data-day="${day}">⏭ Missed this? Do this workout today</button>`;
   if(S.completed[ck]) h += `<div class="card done-card">🏁 <b>Workout complete</b></div>`;
   else if(all.size && doneN===all.size) h += `<button class="btn complete" data-a="complete" data-id="${sp.id}" data-day="${day}">🏁 Complete workout</button>`;
   else if(all.size) h += `<div class="muted s" style="text-align:center;margin:16px 0 4px">${doneN} of ${all.size} exercises logged · log them all to complete the workout</div>`;
@@ -798,10 +804,47 @@ VIEWS.create = () => {
 };
 
 // ---------- postponing workouts ----------
+function offsetFor(sp, d){ const k = iso(d); let o = 0; (sp.shiftLog||[]).forEach(([from, off]) => { if(from <= k) o = off; }); return o; }
+function effDate(sp, d){ const o = offsetFor(sp, d); return o ? new Date(d.getFullYear(), d.getMonth(), d.getDate()-o) : d; }
 function planned(sp, d){
   const ov = S.moves[sp.id] && S.moves[sp.id][iso(d)];
   if(ov) return ov.map(id => sp.parts.find(p => p.id===id)).filter(Boolean);
-  return partsOn(sp.parts, d, startFor(sp, d));
+  const e = effDate(sp, d);
+  return partsOn(sp.parts, e, startFor(sp, e));
+}
+function lastWorkoutBefore(dayIso){
+  let last = ""; S.sets.forEach(x => { if(x.day < dayIso && x.day > last) last = x.day; }); return last;
+}
+function canCatchUp(sp, dayIso){
+  // a missed past workout: after your last logged workout, within the last 4 weeks, and nothing logged on it
+  const t = iso(new Date()), floor = new Date(); floor.setDate(floor.getDate()-28);
+  return dayIso < t && dayIso > lastWorkoutBefore(t) && dayIso >= iso(floor) && planned(sp, parse(dayIso)).length > 0
+    && !S.sets.some(x => x.day===dayIso);
+}
+function firstMissed(sp){
+  const d = new Date(); d.setDate(d.getDate()-28);
+  for(const t = iso(new Date()); iso(d) < t; d.setDate(d.getDate()+1)) if(canCatchUp(sp, iso(d))) return iso(d);
+  return null;
+}
+function catchUpPlan(sp, dayIso){
+  const t = iso(new Date()), today = parse(t), miss = parse(dayIso);
+  const days = Math.round((today - miss) / 864e5);
+  const newOff = offsetFor(sp, miss) + days;          // today now follows the pattern of the missed day
+  const out = {};                                      // missed days up to yesterday are marked as moved
+  for(const d = new Date(miss); iso(d) < t; d.setDate(d.getDate()+1)) out[iso(d)] = [];
+  const preview = [];                                  // how the next week will look
+  const clean = Object.fromEntries(Object.entries(S.moves[sp.id]||{}).filter(([k]) => k < t));
+  const trial = Object.assign({}, sp, {shiftLog: (sp.shiftLog||[]).filter(e => e[0] < t).concat([[t, newOff]])});
+  const keepMoves = S.moves[sp.id]; S.moves[sp.id] = clean;
+  for(let i=0; i<8; i++){ const d = new Date(today); d.setDate(d.getDate()+i);
+    preview.push(`${i===0 ? "Today" : d.toLocaleDateString("en-GB",{weekday:"short"})}: ${planned(trial, d).map(p => p.name).join(" + ") || "rest"}`); }
+  S.moves[sp.id] = keepMoves;
+  return {out, newOff, preview, name: planned(sp, miss).map(p => p.name).join(" + ")};
+}
+function snapshot(sp){ return JSON.stringify({moves: S.moves[sp.id]||{}, shift: sp.shiftLog||[]}); }
+function applyMoves(sp, out){
+  (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp));
+  S.moves[sp.id] = Object.assign(S.moves[sp.id]||{}, out); save();
 }
 function shiftPlan(sp, dayIso){
   // dayIso becomes a rest day; each following workout moves one day later until a rest day absorbs the last one
@@ -880,7 +923,7 @@ function updateSug(inp){
 // ---------- dialogs ----------
 function ask(msg, yes, onYes){
   const ov = document.createElement("div"); ov.className = "mod";
-  ov.innerHTML = `<div><div style="font-size:16px;margin-bottom:4px">${esc(msg)}</div><button class="btn" data-m="yes">${esc(yes)}</button><button class="btn alt" data-m="no">Cancel</button></div>`;
+  ov.innerHTML = `<div><div style="font-size:16px;margin-bottom:4px;white-space:pre-line">${esc(msg)}</div><button class="btn" data-m="yes">${esc(yes)}</button><button class="btn alt" data-m="no">Cancel</button></div>`;
   ov.addEventListener("click", e => { const m = e.target.dataset.m; if(e.target===ov || m==="no") ov.remove(); else if(m==="yes"){ ov.remove(); onYes(); } });
   document.body.appendChild(ov);
 }
@@ -1180,12 +1223,25 @@ const ACTIONS = {
     const sp = splitById(el.dataset.id), day = el.dataset.day, names = planned(sp, parse(day)).map(p => p.name).join(" + ");
     const {out, until} = shiftPlan(sp, day), next = parse(day); next.setDate(next.getDate()+1);
     ask(`Move ${names} to ${shortDay(next)}? The workouts after it each move one day later${until ? `, using your rest day on ${shortDay(until)}` : ""}. Then your normal pattern carries on.`, "Postpone", () => {
-      (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(JSON.stringify(S.moves[sp.id]||{}));
-      S.moves[sp.id] = Object.assign(S.moves[sp.id]||{}, out); save();
-      history.replaceState(null, "", `#/day/${sp.id}/${iso(next)}`); render(false);
+      applyMoves(sp, out); history.replaceState(null, "", `#/day/${sp.id}/${iso(next)}`); render(false);
     });
   },
-  "undo-move": el => { const id = el.dataset.id, prev = S.moveLog[id].pop(); S.moves[id] = JSON.parse(prev); save(); rerender(); },
+  catchup: el => {
+    const sp = splitById(el.dataset.id), day = el.dataset.day, t = iso(new Date()), {out, newOff, preview, name} = catchUpPlan(sp, day);
+    ask(`Do ${name} today? Your split carries on from this workout in its normal order, rest days included, and keeps going in that order from now on.\n\n${preview.join("\n")}`,
+      "Do it today", () => {
+        (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp));
+        const moves = Object.fromEntries(Object.entries(S.moves[sp.id]||{}).filter(([k]) => k < t));   // old postpones no longer line up
+        S.moves[sp.id] = Object.assign(moves, out);
+        sp.shiftLog = (sp.shiftLog||[]).filter(e => e[0] < t).concat([[t, newOff]]);
+        save(); history.replaceState(null, "", `#/day/${sp.id}/${t}`); render(false);
+      });
+  },
+  "undo-move": el => {
+    const id = el.dataset.id, sp = splitById(id), prev = JSON.parse(S.moveLog[id].pop());
+    if(prev && prev.moves){ S.moves[id] = prev.moves; sp.shiftLog = prev.shift; } else S.moves[id] = prev;   // older undo entries held moves only
+    save(); rerender();
+  },
   circuit: el => go(`circuit/${el.dataset.id}/${el.dataset.day}/${slug(el.dataset.ex)}`),
   "save-circuit": el => {
     const {day, name} = el.dataset, c = DATA.CIRCUITS[name], err = $("#cxerr"); let bad = false;
