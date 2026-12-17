@@ -93,6 +93,11 @@ svg.chart,svg.art{width:100%;height:auto;display:block}
 .cx-box{width:96px;text-align:center}.cx-box input{text-align:center;font-size:20px;font-weight:700;padding:8px;margin:2px 0}
 .linkbtn{background:none;border:0;padding:2px 0;color:var(--blue);font:inherit;font-size:12.5px;font-weight:700}
 .rest-card{background:var(--bluebg);border:1px solid var(--blue)}
+.cx-box.two{width:150px;display:flex;gap:6px}.cx-box.two>div{flex:1}.cx-box.two input{font-size:17px;padding:8px 2px}
+.cx-tm{margin-top:2px;padding:4px 0;width:100%;font-size:12px}.cx-tm.on{background:var(--danger);color:#fff}
+.cbi{background:var(--field);border-radius:10px;padding:8px 10px;margin-top:8px}.cbi input,.cbi select{padding:7px 8px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}.seg button{border:0;border-radius:10px;padding:11px;font-weight:700;background:var(--field);color:var(--muted)}.seg button.on{background:var(--accent);color:var(--dark)}
+.trycard{border:1px dashed var(--accent);text-align:center}
 .missed{margin-top:8px;border-left:4px solid var(--orange);gap:10px}
 </style>
 </head>
@@ -899,6 +904,151 @@ const DATA = {
     "prog": "reps",
     "step": 2
    }
+  ],
+  "Rowing Machine": [
+   "Cardio",
+   [
+    "Strap your feet in so the strap sits over the widest part of your foot.",
+    "Drive with your legs first, then lean back slightly, then pull the handle to your lower ribs.",
+    "On the way back reverse it: arms out, lean forward from the hips, then bend your knees.",
+    "Keep your back straight and shoulders relaxed - don't hunch over the handle.",
+    "Aim for long, strong strokes rather than lots of quick, short ones."
+   ],
+   {
+    "prog": "dist",
+    "unit": "m",
+    "step": 0
+   }
+  ],
+  "Clean and Jerk": [
+   "Full body",
+   [
+    "Start with the bar over the middle of your feet, hips above knees and your back flat.",
+    "Drive through your legs and keep the bar close as it passes your knees and hips.",
+    "Extend your hips explosively, then pull yourself under and catch the bar on the front of your shoulders, elbows high.",
+    "Dip slightly at the knees and drive the bar overhead, stepping into a split or keeping feet planted.",
+    "Lock your arms out overhead with the bar over the middle of your feet, then lower it under control."
+   ],
+   {
+    "inc": 2.5,
+    "range": [
+     3,
+     6
+    ]
+   }
+  ],
+  "Burpees Over the Bar": [
+   "Full body",
+   [
+    "Stand side-on to a barbell on the floor.",
+    "Drop down so your chest touches the floor, then push back up.",
+    "Jump your feet in, then jump sideways over the bar with both feet.",
+    "Land softly with bent knees and go straight into the next rep on the other side."
+   ],
+   {
+    "prog": "reps",
+    "step": 1
+   }
+  ],
+  "Burpees": [
+   "Full body",
+   [
+    "From standing, squat down and put your hands on the floor.",
+    "Jump your feet back into a press-up position and lower your chest to the floor.",
+    "Push up, jump your feet back in towards your hands.",
+    "Jump up with your arms overhead and land softly."
+   ],
+   {
+    "prog": "reps",
+    "step": 1
+   }
+  ],
+  "Kettlebell Swing": [
+   "Legs",
+   [
+    "Stand with feet a little wider than your hips and the kettlebell slightly in front of you.",
+    "Hinge at the hips, keep your back flat and hike the bell back between your legs.",
+    "Snap your hips forward and squeeze your glutes - the bell floats up from the hip drive, not your arms.",
+    "Let it swing to about chest height, then hinge again as it comes back down."
+   ],
+   {
+    "inc": 2,
+    "range": [
+     12,
+     20
+    ]
+   }
+  ],
+  "Kettlebell Front Rack Reverse Lunge": [
+   "Legs",
+   [
+    "Hold the kettlebell at your chest in the front rack, elbow tucked in.",
+    "Step back with one leg and lower until your back knee nearly touches the floor.",
+    "Keep your chest up and your front knee over your foot.",
+    "Push through your front heel to stand back up. Alternate legs."
+   ],
+   {
+    "inc": 2,
+    "range": [
+     10,
+     20
+    ]
+   }
+  ],
+  "Plate Ground to Overhead": [
+   "Full body",
+   [
+    "Hold a plate by its edges on the floor in front of you, back flat and hips back.",
+    "Stand up explosively, bringing the plate up close to your body.",
+    "Flip it up to your chest, dip and drive it overhead with straight arms.",
+    "Lower it back to the floor under control, hinging at the hips."
+   ],
+   {
+    "inc": 5,
+    "range": [
+     20,
+     30
+    ]
+   }
+  ],
+  "Air Squat": [
+   "Legs",
+   [
+    "Stand with feet about shoulder-width apart, toes slightly out.",
+    "Push your hips back and bend your knees, reaching your arms forward for balance.",
+    "Go down until your hips are just below your knees, keeping your heels down and chest up.",
+    "Drive back up to standing and squeeze your glutes at the top."
+   ],
+   {
+    "prog": "reps",
+    "step": 2
+   }
+  ],
+  "Hand Release Press-Up": [
+   "Chest",
+   [
+    "Start in a press-up position with your hands under your shoulders.",
+    "Lower your chest all the way to the floor.",
+    "Lift your hands off the floor for a moment, then put them back down.",
+    "Press back up with your body in a straight line."
+   ],
+   {
+    "prog": "reps",
+    "step": 1
+   }
+  ],
+  "Mountain Climbers": [
+   "Core",
+   [
+    "Start in a press-up position with your hands under your shoulders.",
+    "Drive one knee towards your chest, then switch legs quickly.",
+    "Keep your hips level - don't let them bounce up.",
+    "Count each leg as one rep."
+   ],
+   {
+    "prog": "reps",
+    "step": 2
+   }
   ]
  },
  "BUILTIN": [
@@ -1306,6 +1456,54 @@ const DATA = {
       "Leg Curl",
       "Seated Calf Raise",
       "Plank"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Circuit Split",
+   "level": "Any level",
+   "desc": "Four circuit days a week - full body, legs, upper body and conditioning. Good for fitness, variety and short sessions.",
+   "parts": [
+    [
+     "Full Body Circuit",
+     [
+      0
+     ],
+     "AB",
+     [
+      "Circuit Full Body 1"
+     ]
+    ],
+    [
+     "Legs Circuit",
+     [
+      1
+     ],
+     "AB",
+     [
+      "Circuit Legs 1"
+     ]
+    ],
+    [
+     "Upper Body Circuit",
+     [
+      3
+     ],
+     "AB",
+     [
+      "Circuit Upper Body 1",
+      "Abs Circuit"
+     ]
+    ],
+    [
+     "Conditioning Circuit",
+     [
+      5
+     ],
+     "AB",
+     [
+      "Circuit Conditioning 1"
      ]
     ]
    ]
@@ -9256,6 +9454,954 @@ const DATA = {
      90
     ]
    }
+  },
+  "rower": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "lerp": true,
+   "gear": [
+    "wrist"
+   ],
+   "cables": [
+    [
+     [
+      142,
+      84
+     ],
+     "wrist"
+    ]
+   ],
+   "props": [
+    [
+     "line",
+     30,
+     102,
+     150,
+     102,
+     3
+    ],
+    [
+     "orect",
+     140,
+     72,
+     162,
+     104
+    ],
+    [
+     "circle",
+     142,
+     84
+    ],
+    [
+     "rect",
+     104,
+     84,
+     108,
+     100
+    ]
+   ],
+   "start": {
+    "head": [
+     107,
+     55
+    ],
+    "neck": [
+     102,
+     65
+    ],
+    "hip": [
+     84,
+     96
+    ],
+    "knee": [
+     92,
+     77
+    ],
+    "ankle": [
+     102,
+     92
+    ],
+    "toe": [
+     106,
+     86
+    ],
+    "elbow": [
+     114,
+     74
+    ],
+    "wrist": [
+     130,
+     80
+    ]
+   },
+   "end": {
+    "head": [
+     46,
+     51
+    ],
+    "neck": [
+     50,
+     62
+    ],
+    "hip": [
+     62,
+     96
+    ],
+    "knee": [
+     81,
+     94
+    ],
+    "ankle": [
+     102,
+     92
+    ],
+    "toe": [
+     106,
+     86
+    ],
+    "elbow": [
+     38,
+     74
+    ],
+    "wrist": [
+     56,
+     74
+    ]
+   }
+  },
+  "clean_jerk": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "hip",
+     "knee2"
+    ],
+    [
+     "knee2",
+     "ankle2"
+    ],
+    [
+     "ankle2",
+     "toe2"
+    ]
+   ],
+   "lerp": true,
+   "gear": [
+    "wrist"
+   ],
+   "start": {
+    "head": [
+     124,
+     44
+    ],
+    "neck": [
+     114,
+     50
+    ],
+    "hip": [
+     82,
+     70
+    ],
+    "knee": [
+     100,
+     84
+    ],
+    "ankle": [
+     96,
+     108
+    ],
+    "toe": [
+     106,
+     108
+    ],
+    "knee2": [
+     100,
+     84
+    ],
+    "ankle2": [
+     96,
+     108
+    ],
+    "toe2": [
+     106,
+     108
+    ],
+    "elbow": [
+     114,
+     68
+    ],
+    "wrist": [
+     114,
+     96
+    ]
+   },
+   "end": {
+    "head": [
+     100,
+     22
+    ],
+    "neck": [
+     100,
+     34
+    ],
+    "hip": [
+     100,
+     70
+    ],
+    "knee": [
+     114,
+     86
+    ],
+    "ankle": [
+     124,
+     108
+    ],
+    "toe": [
+     134,
+     108
+    ],
+    "knee2": [
+     88,
+     90
+    ],
+    "ankle2": [
+     74,
+     106
+    ],
+    "toe2": [
+     68,
+     108
+    ],
+    "elbow": [
+     102,
+     18
+    ],
+    "wrist": [
+     103,
+     0
+    ]
+   }
+  },
+  "burpee": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "lerp": true,
+   "start": {
+    "head": [
+     134,
+     70
+    ],
+    "neck": [
+     122,
+     74
+    ],
+    "hip": [
+     88,
+     84
+    ],
+    "knee": [
+     58,
+     92
+    ],
+    "ankle": [
+     26,
+     104
+    ],
+    "toe": [
+     22,
+     106
+    ],
+    "elbow": [
+     122,
+     90
+    ],
+    "wrist": [
+     122,
+     106
+    ]
+   },
+   "end": {
+    "head": [
+     100,
+     14
+    ],
+    "neck": [
+     100,
+     26
+    ],
+    "hip": [
+     100,
+     62
+    ],
+    "knee": [
+     102,
+     82
+    ],
+    "ankle": [
+     100,
+     100
+    ],
+    "toe": [
+     110,
+     102
+    ],
+    "elbow": [
+     102,
+     10
+    ],
+    "wrist": [
+     104,
+     -6
+    ]
+   }
+  },
+  "burpee_bar": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "lerp": true,
+   "props": [
+    [
+     "circle",
+     132,
+     100,
+     7
+    ],
+    [
+     "line",
+     132,
+     93,
+     132,
+     107,
+     2
+    ]
+   ],
+   "start": {
+    "head": [
+     112,
+     70
+    ],
+    "neck": [
+     100,
+     74
+    ],
+    "hip": [
+     66,
+     84
+    ],
+    "knee": [
+     36,
+     92
+    ],
+    "ankle": [
+     8,
+     104
+    ],
+    "toe": [
+     4,
+     106
+    ],
+    "elbow": [
+     100,
+     90
+    ],
+    "wrist": [
+     100,
+     106
+    ]
+   },
+   "end": {
+    "head": [
+     156,
+     14
+    ],
+    "neck": [
+     156,
+     26
+    ],
+    "hip": [
+     156,
+     62
+    ],
+    "knee": [
+     158,
+     82
+    ],
+    "ankle": [
+     156,
+     100
+    ],
+    "toe": [
+     166,
+     102
+    ],
+    "elbow": [
+     158,
+     10
+    ],
+    "wrist": [
+     160,
+     -6
+    ]
+   }
+  },
+  "kb_swing": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "lerp": true,
+   "gear": [
+    "wrist"
+   ],
+   "start": {
+    "head": [
+     120,
+     44
+    ],
+    "neck": [
+     110,
+     50
+    ],
+    "hip": [
+     84,
+     68
+    ],
+    "knee": [
+     94,
+     88
+    ],
+    "ankle": [
+     94,
+     108
+    ],
+    "toe": [
+     104,
+     108
+    ],
+    "elbow": [
+     104,
+     65
+    ],
+    "wrist": [
+     94,
+     80
+    ]
+   },
+   "end": {
+    "head": [
+     100,
+     22
+    ],
+    "neck": [
+     100,
+     34
+    ],
+    "hip": [
+     100,
+     70
+    ],
+    "knee": [
+     102,
+     90
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     112,
+     108
+    ],
+    "elbow": [
+     116,
+     36
+    ],
+    "wrist": [
+     134,
+     38
+    ]
+   }
+  },
+  "lunge_rack": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "hip",
+     "knee2"
+    ],
+    [
+     "knee2",
+     "ankle2"
+    ],
+    [
+     "ankle2",
+     "toe2"
+    ]
+   ],
+   "gear": [
+    "wrist"
+   ],
+   "start": {
+    "head": [
+     100,
+     22
+    ],
+    "neck": [
+     100,
+     34
+    ],
+    "hip": [
+     100,
+     70
+    ],
+    "knee": [
+     102,
+     90
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     112,
+     108
+    ],
+    "knee2": [
+     98,
+     90
+    ],
+    "ankle2": [
+     98,
+     108
+    ],
+    "toe2": [
+     108,
+     108
+    ],
+    "elbow": [
+     110,
+     47
+    ],
+    "wrist": [
+     106,
+     32
+    ]
+   },
+   "end": {
+    "head": [
+     80,
+     36
+    ],
+    "neck": [
+     80,
+     48
+    ],
+    "hip": [
+     80,
+     84
+    ],
+    "knee": [
+     100,
+     86
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     112,
+     108
+    ],
+    "knee2": [
+     64,
+     102
+    ],
+    "ankle2": [
+     46,
+     104
+    ],
+    "toe2": [
+     40,
+     108
+    ],
+    "elbow": [
+     90,
+     61
+    ],
+    "wrist": [
+     86,
+     46
+    ]
+   },
+   "lerp": true
+  },
+  "air_squat": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "start": {
+    "head": [
+     100,
+     22
+    ],
+    "neck": [
+     100,
+     34
+    ],
+    "hip": [
+     100,
+     70
+    ],
+    "knee": [
+     102,
+     90
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     112,
+     108
+    ],
+    "elbow": [
+     116,
+     36
+    ],
+    "wrist": [
+     134,
+     38
+    ]
+   },
+   "end": {
+    "head": [
+     96,
+     41
+    ],
+    "neck": [
+     92,
+     52
+    ],
+    "hip": [
+     80,
+     84
+    ],
+    "knee": [
+     116,
+     80
+    ],
+    "ankle": [
+     102,
+     108
+    ],
+    "toe": [
+     114,
+     108
+    ],
+    "elbow": [
+     108,
+     54
+    ],
+    "wrist": [
+     126,
+     56
+    ]
+   }
+  },
+  "mountain": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "hip",
+     "knee2"
+    ],
+    [
+     "knee2",
+     "ankle2"
+    ],
+    [
+     "ankle2",
+     "toe2"
+    ]
+   ],
+   "start": {
+    "head": [
+     134,
+     70
+    ],
+    "neck": [
+     122,
+     74
+    ],
+    "hip": [
+     88,
+     84
+    ],
+    "knee": [
+     58,
+     92
+    ],
+    "ankle": [
+     26,
+     104
+    ],
+    "toe": [
+     22,
+     106
+    ],
+    "knee2": [
+     58,
+     92
+    ],
+    "ankle2": [
+     26,
+     104
+    ],
+    "toe2": [
+     22,
+     106
+    ],
+    "elbow": [
+     122,
+     90
+    ],
+    "wrist": [
+     122,
+     106
+    ]
+   },
+   "end": {
+    "head": [
+     134,
+     70
+    ],
+    "neck": [
+     122,
+     74
+    ],
+    "hip": [
+     88,
+     84
+    ],
+    "knee": [
+     58,
+     92
+    ],
+    "ankle": [
+     26,
+     104
+    ],
+    "toe": [
+     22,
+     106
+    ],
+    "knee2": [
+     106,
+     96
+    ],
+    "ankle2": [
+     90,
+     104
+    ],
+    "toe2": [
+     86,
+     106
+    ],
+    "elbow": [
+     122,
+     90
+    ],
+    "wrist": [
+     122,
+     106
+    ]
+   }
   }
  },
  "ART_MAP": {
@@ -9319,7 +10465,17 @@ const DATA = {
   "Sit-Ups": "situp",
   "Crunches": "crunch_floor",
   "Lying Leg Raise": "legraise_lying",
-  "Bicycle Crunches": "bicycle"
+  "Bicycle Crunches": "bicycle",
+  "Rowing Machine": "rower",
+  "Clean and Jerk": "clean_jerk",
+  "Burpees Over the Bar": "burpee_bar",
+  "Burpees": "burpee",
+  "Kettlebell Swing": "kb_swing",
+  "Kettlebell Front Rack Reverse Lunge": "lunge_rack",
+  "Plate Ground to Overhead": "clean_jerk",
+  "Air Squat": "air_squat",
+  "Hand Release Press-Up": "pushup",
+  "Mountain Climbers": "mountain"
  },
  "ACTIVITY": {
   "Sedentary (little exercise)": 1.2,
@@ -9343,73 +10499,332 @@ const DATA = {
  },
  "CIRCUITS": {
   "Abs Circuit": {
+   "type": "Core",
    "rest": 60,
-   "rounds": [
-    [
-     [
-      "Bicycle Crunches",
-      20
-     ],
-     [
-      "Sit-Ups",
-      15
-     ],
-     [
-      "Plank",
-      30
+   "desc": "Builds from 2 rounds up to 4.",
+   "blocks": [
+    {
+     "label": "Round 1",
+     "rounds": 1,
+     "items": [
+      {
+       "ex": "Bicycle Crunches",
+       "r": 20,
+       "rStep": 2,
+       "rCap": 30,
+       "rReset": 20
+      },
+      {
+       "ex": "Sit-Ups",
+       "r": 15,
+       "rStep": 2,
+       "rCap": 30,
+       "rReset": 20
+      },
+      {
+       "ex": "Plank",
+       "r": 30,
+       "rStep": 5,
+       "rCap": 60,
+       "rReset": 30
+      }
      ]
-    ],
-    [
-     [
-      "Sit-Ups",
-      15
-     ],
-     [
-      "Crunches",
-      20
-     ],
-     [
-      "Plank",
-      30
+    },
+    {
+     "label": "Round 2",
+     "rounds": 1,
+     "items": [
+      {
+       "ex": "Sit-Ups",
+       "r": 15,
+       "rStep": 2,
+       "rCap": 30,
+       "rReset": 20
+      },
+      {
+       "ex": "Crunches",
+       "r": 20,
+       "rStep": 2,
+       "rCap": 30,
+       "rReset": 20
+      },
+      {
+       "ex": "Plank",
+       "r": 30,
+       "rStep": 5,
+       "rCap": 60,
+       "rReset": 30
+      }
      ]
-    ],
-    [
-     [
-      "Hanging Leg Raise",
-      10
-     ],
-     [
-      "Bicycle Crunches",
-      20
-     ],
-     [
-      "Plank",
-      30
+    },
+    {
+     "label": "Round 3",
+     "rounds": 1,
+     "locked": true,
+     "reset": true,
+     "items": [
+      {
+       "ex": "Hanging Leg Raise",
+       "r": 10,
+       "rStep": 1,
+       "rCap": 20,
+       "rReset": 10
+      },
+      {
+       "ex": "Bicycle Crunches",
+       "r": 20,
+       "rStep": 2,
+       "rCap": 30,
+       "rReset": 20
+      },
+      {
+       "ex": "Plank",
+       "r": 30,
+       "rStep": 5,
+       "rCap": 60,
+       "rReset": 30
+      }
      ]
-    ]
+    },
+    {
+     "label": "Round 4",
+     "rounds": 1,
+     "locked": true,
+     "reset": false,
+     "items": [
+      {
+       "ex": "Hanging Leg Raise",
+       "r": 10,
+       "rStep": 1,
+       "rCap": 20
+      },
+      {
+       "ex": "Cable Crunch",
+       "r": 15,
+       "w": 20,
+       "wStep": 2.5
+      }
+     ]
+    }
    ],
    "tips": [
     "Do each round back-to-back with little or no rest between exercises.",
     "Rest for about 60 seconds between rounds.",
     "Keep every rep slow and controlled - quality beats speed.",
-    "You start with 2 rounds. Each target goes up when you hit it, until it reaches 30 reps or a 60-second plank.",
-    "Hit 30 reps and a 60-second plank in both rounds and round 3 is unlocked, with hanging leg raises. All the targets then drop back to 20 reps and 30 seconds and build up again."
+    "Your targets only go up when you hit every target in the circuit.",
+    "Start with 2 rounds. Reach 30 reps and a 60-second plank in both and round 3 is unlocked - all targets then drop back to 20 reps and 30 seconds.",
+    "Max out all 3 rounds and round 4 is unlocked: hanging leg raises and cable crunches, where the cable crunch weight keeps going up."
+   ]
+  },
+  "Circuit Full Body 1": {
+   "type": "Full body",
+   "rest": 60,
+   "desc": "Row, 3 rounds of leg raises, clean and jerks and bar burpees, then row again.",
+   "blocks": [
+    {
+     "label": "Row",
+     "rounds": 1,
+     "items": [
+      {
+       "ex": "Rowing Machine",
+       "r": 500
+      }
+     ]
+    },
+    {
+     "label": "Main circuit",
+     "rounds": 3,
+     "items": [
+      {
+       "ex": "Hanging Leg Raise",
+       "r": 10,
+       "rStep": 1,
+       "rCap": 21
+      },
+      {
+       "ex": "Clean and Jerk",
+       "r": 6,
+       "w": 20,
+       "wStep": 2.5,
+       "wCap": 60
+      },
+      {
+       "ex": "Burpees Over the Bar",
+       "r": 5,
+       "rStep": 1,
+       "rCap": 10
+      }
+     ]
+    },
+    {
+     "label": "Row",
+     "rounds": 1,
+     "items": [
+      {
+       "ex": "Rowing Machine",
+       "r": 500
+      }
+     ]
+    }
    ],
-   "start": 2,
-   "caps": {
-    "Bicycle Crunches": 30,
-    "Sit-Ups": 30,
-    "Crunches": 30,
-    "Plank": 60,
-    "Hanging Leg Raise": 20
-   },
-   "reset": {
-    "Bicycle Crunches": 20,
-    "Sit-Ups": 20,
-    "Crunches": 20,
-    "Plank": 30,
-    "Hanging Leg Raise": 10
-   }
+   "tips": [
+    "Row at a strong, steady pace - you've got the whole circuit to get through.",
+    "Move straight from one exercise to the next inside a round and rest about 60 seconds between rounds.",
+    "The clean and jerk weight is a suggestion - drop it if your form breaks down.",
+    "Your targets only go up when you hit every target in the circuit."
+   ]
+  },
+  "Circuit Legs 1": {
+   "type": "Legs",
+   "rest": 60,
+   "desc": "Kettlebell swings and lunges, plate ground to overhead with air squats, then a press-up and burpee finisher.",
+   "blocks": [
+    {
+     "label": "Kettlebells",
+     "rounds": 2,
+     "restAfter": 120,
+     "items": [
+      {
+       "ex": "Kettlebell Swing",
+       "r": 20,
+       "w": 12,
+       "wStep": 2,
+       "wCap": 30
+      },
+      {
+       "ex": "Kettlebell Front Rack Reverse Lunge",
+       "r": 20,
+       "w": 12,
+       "wSame": 0
+      }
+     ]
+    },
+    {
+     "label": "Plate and squats",
+     "rounds": 3,
+     "restAfter": 120,
+     "items": [
+      {
+       "ex": "Plate Ground to Overhead",
+       "r": 30,
+       "w": 5,
+       "wStep": 5,
+       "wCap": 20
+      },
+      {
+       "ex": "Air Squat",
+       "r": 30
+      }
+     ]
+    },
+    {
+     "label": "Finisher",
+     "rounds": 1,
+     "items": [
+      {
+       "ex": "Hand Release Press-Up",
+       "r": 5
+      },
+      {
+       "ex": "Burpees",
+       "r": 5
+      }
+     ]
+    }
+   ],
+   "tips": [
+    "Use the same kettlebell for the swings and the lunges.",
+    "Lunges: count each leg as one rep (10 each side).",
+    "Rest about 60 seconds between rounds and 2 minutes between parts.",
+    "Your targets only go up when you hit every target in the circuit."
+   ]
+  },
+  "Circuit Upper Body 1": {
+   "type": "Upper body",
+   "rest": 90,
+   "desc": "3 rounds of press-ups, rows, shoulder presses and a plank.",
+   "blocks": [
+    {
+     "label": "Upper body",
+     "rounds": 3,
+     "items": [
+      {
+       "ex": "Push-Ups",
+       "r": 10,
+       "rStep": 1,
+       "rCap": 20
+      },
+      {
+       "ex": "Single-Arm Dumbbell Row",
+       "r": 10,
+       "w": 10,
+       "wStep": 2,
+       "wCap": 30
+      },
+      {
+       "ex": "Seated Dumbbell Shoulder Press",
+       "r": 10,
+       "w": 8,
+       "wStep": 2,
+       "wCap": 20
+      },
+      {
+       "ex": "Plank",
+       "r": 30,
+       "rStep": 5,
+       "rCap": 60
+      }
+     ]
+    }
+   ],
+   "tips": [
+    "Do the four exercises back-to-back, then rest 90 seconds.",
+    "Rows: do 10 on each arm.",
+    "If you can't finish the press-ups, do the rest on your knees.",
+    "Your targets only go up when you hit every target in the circuit."
+   ]
+  },
+  "Circuit Conditioning 1": {
+   "type": "Conditioning",
+   "rest": 60,
+   "desc": "4 fast rounds of rowing, kettlebell swings, mountain climbers and burpees.",
+   "blocks": [
+    {
+     "label": "Conditioning",
+     "rounds": 4,
+     "items": [
+      {
+       "ex": "Rowing Machine",
+       "r": 250
+      },
+      {
+       "ex": "Kettlebell Swing",
+       "r": 15,
+       "w": 12,
+       "wStep": 2,
+       "wCap": 24
+      },
+      {
+       "ex": "Mountain Climbers",
+       "r": 20,
+       "rStep": 2,
+       "rCap": 40
+      },
+      {
+       "ex": "Burpees",
+       "r": 5,
+       "rStep": 1,
+       "rCap": 10
+      }
+     ]
+    }
+   ],
+   "tips": [
+    "Keep moving inside a round - this one is about getting your heart rate up.",
+    "Rest 60 seconds between rounds.",
+    "Mountain climbers: count each leg as one rep.",
+    "Your targets only go up when you hit every target in the circuit."
+   ]
   }
  },
  "OLD_BUILTIN": {
@@ -9793,26 +11208,77 @@ function daysPerWeek(parts){
   parts.forEach(p => p.days.forEach(d => { if(p.week!=="B") a.add(d); if(p.week!=="A") b.add(d); }));
   return Math.max(a.size, b.size);
 }
+// ---------- time off: lower targets after a break ----------
+// % to take off, by days since you last trained that muscle group. Based on:
+//  Bosquet 2013 meta-analysis (103 studies): strength mostly kept for ~4 weeks, losses speed up after that;
+//  Izquierdo 2007: 4 weeks off = 6-9% lower max strength in trained men;  McMaster 2013 review: ~7 weeks off = 14.5% lower;
+//  plus a small first-session-back buffer from 2 weeks (rule of thumb: ~20% lighter first week back after a layoff).
+//  Over 65s lose strength about twice as fast (Bosquet 2013), so the % is doubled when the macro calculator age is 65+.
+const DETRAIN = [[14,5],[28,10],[49,15],[84,20],[182,30],[365,40]];
+function detrainPct(days){
+  if(days < 14) return 0;
+  let p = 40;
+  for(let i=1; i<DETRAIN.length; i++){ const [d1,p1] = DETRAIN[i-1], [d2,p2] = DETRAIN[i]; if(days <= d2){ p = p1 + (p2-p1)*(days-d1)/(d2-d1); break; } }
+  if(Number(S.macro && S.macro.age) >= 65) p = Math.min(50, p*2);
+  return Math.round(p);
+}
+const ANY_GROUP = ["Full body","Cardio"];
+const groupOf = ex => DATA.EXERCISES[ex] ? DATA.EXERCISES[ex][0] : ex;
+function gapIndex(){   // muscle group -> sorted list of days it was trained (circuits included)
+  const m = {}, all = new Set();
+  S.sets.forEach(x => { const g = groupOf(x.ex); (m[g] = m[g] || new Set()).add(x.day); all.add(x.day); });
+  const out = {}; Object.keys(m).forEach(g => out[g] = [...m[g]].sort()); out["*"] = [...all].sort();
+  return out;
+}
+function gapInfo(ex, day, idx){
+  idx = idx || gapIndex();
+  const g = groupOf(ex), list = idx[ANY_GROUP.includes(g) ? "*" : g] || [];
+  let lo = 0, hi = list.length; while(lo < hi){ const mid = (lo+hi) >> 1; if(list[mid] < day) lo = mid+1; else hi = mid; }
+  if(!lo) return {pct:0, days:0, group:g};
+  const last = list[lo-1], days = Math.round((parse(day) - parse(last)) / 864e5);
+  return {pct: detrainPct(days), days, group:g, last};
+}
+const gapText = gi => { const w = Math.round(gi.days/7); const when = gi.days < 21 ? `${gi.days} days` : gi.days < 120 ? `${w} weeks` : `${Math.round(gi.days/30)} months`;
+  return `${when} since you last trained ${ANY_GROUP.includes(gi.group) ? "" : esc(gi.group.toLowerCase())+" "}`.replace(/ $/, ""); };
+
+// ---------- circuits ----------
+const CIRC_TYPES = ["Full body","Legs","Upper body","Core","Conditioning"];
+const DEFAULT_CTIPS = ["Go straight from one exercise to the next inside a round, then rest between rounds.",
+  "Keep every rep controlled - good form beats speed.",
+  "Your targets only go up when you hit every target in the circuit."];
+const getCircuit = n => (S && S.circuits && S.circuits[n]) || DATA.CIRCUITS[n] || null;
+const allCircuits = () => [...Object.keys(DATA.CIRCUITS), ...Object.keys((S && S.circuits) || {}).filter(n => !DATA.CIRCUITS[n])];
+function itemType(it){ if(it.type) return it.type; if(it.w!=null) return "load"; const u = exMeta(it.ex).unit; return u==="s" ? "time" : u==="m" ? "dist" : "reps"; }
+function flatRounds(c){
+  const out = [];
+  c.blocks.forEach((b, bi) => { const nm = b.label || "Part "+"ABCDEFGHIJ"[bi];
+    for(let k=0; k<b.rounds; k++) out.push({bi, k, b, label: b.rounds>1 ? `${nm} · round ${k+1} of ${b.rounds}` : nm}); });
+  return out;
+}
+const circuitItems = c => [...new Set(c.blocks.flatMap(b => b.items.map(i => i.ex)))];
+const itemTarget = (it, t) => { const ty = itemType(it);
+  return ty==="load" ? `${t.r} reps @ ${fmt(t.w)} kg` : ty==="time" ? `${t.r} s` : ty==="dist" ? `${t.r} m` : `${t.r} reps`; };
+const atTop = (it, t) => (!it.rStep || t.r >= (it.rCap ?? Infinity)) && (t.w==null || it.wSame!=null || !it.wStep || t.w >= (it.wCap ?? Infinity));
 function tipsFor(ex){
   if (DATA.EXERCISES[ex]) return DATA.EXERCISES[ex];
-  if (DATA.CIRCUITS[ex]) return ["Core · circuit", DATA.CIRCUITS[ex].tips];
+  const c = getCircuit(ex); if (c) return [(c.type||"Circuit")+" · circuit", c.tips && c.tips.length ? c.tips : DEFAULT_CTIPS];
   return ["Custom exercise", ["Warm up with a lighter set first.","Control the lowering phase - about 2 seconds down.","Use a full range of motion you can own.","Keep your core braced and your breathing steady.","Stop the set when your form starts to break down."]];
 }
 function exMeta(ex){
   // prog: "load" = double progression (reps up to the top of the range, then add weight); "reps" / "time" = bodyweight, add reps or seconds
   const e = DATA.EXERCISES[ex], m = (e && e[2]) || {}, prog = m.prog || "load";
-  return {prog, bw: prog!=="load", range: m.range || [6,10], step: m.step || (prog==="time" ? 5 : 1), unit: m.unit || "reps", inc: m.inc || incrementFor(ex)};
+  return {prog, bw: prog!=="load", range: m.range || [6,10], step: m.step ?? (prog==="time" ? 5 : 1), unit: m.unit || "reps", inc: m.inc || incrementFor(ex)};
 }
 function fmtSet(ex, w, r){
-  const m = exMeta(ex), rr = r + (m.unit==="s" ? " s" : "");
-  return (m.bw && !w) ? (m.unit==="s" ? rr : rr+" reps") : `${fmt(w)} kg × ${rr}`;
+  const m = exMeta(ex), rr = r + (m.unit==="s" ? " s" : m.unit==="m" ? " m" : "");
+  return (m.bw && !w) ? (m.unit==="reps" ? rr+" reps" : rr) : `${fmt(w)} kg × ${rr}`;
 }
 
 // ---------- state ----------
 let S;
 const cloneParts = parts => parts.map(p => ({name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}));
 function seed(){
-  const st = {v:3,nid:1,splits:[],active:null,sets:[],bw:{},extras:[],macro:{},notes:{},noteLib:{},pairs:{},completed:{},moves:{},moveLog:{},customEx:[]};
+  const st = {v:3,nid:1,splits:[],active:null,sets:[],bw:{},extras:[],macro:{},notes:{},noteLib:{},pairs:{},completed:{},moves:{},moveLog:{},customEx:[],circuits:{},guest:{}};
   DATA.BUILTIN.forEach((b,i) => {
     st.splits.push({id:st.nid++,name:b.name,desc:b.desc,level:b.level,builtin:true,start:null,sort:i,
       parts:b.parts.map(p => ({id:st.nid++,name:p[0],days:p[1].slice(),week:p[2],exercises:p[3].slice()}))});
@@ -9865,7 +11331,11 @@ function migrate(st){
   }
   if(st.v===2){ upgradeBuiltins(st); st.v = 3; }
   if(st.v!==3) return null;
-  ["notes","noteLib","pairs","bw","macro","completed","moves","moveLog"].forEach(k => st[k] = st[k]||{});
+  ["notes","noteLib","pairs","bw","macro","completed","moves","moveLog","circuits","guest"].forEach(k => st[k] = st[k]||{});
+  // new default splits (e.g. the Circuit Split) appear for existing users too
+  DATA.BUILTIN.forEach((b, i) => { if(!st.splits.some(s => s.builtin && s.name===b.name))
+    st.splits.push({id:st.nid++, name:b.name, desc:b.desc, level:b.level, builtin:true, start:null, sort:i,
+      parts:b.parts.map(p => ({id:st.nid++, name:p[0], days:p[1].slice(), week:p[2], exercises:p[3].slice()}))}); });
   ["extras","sets","customEx"].forEach(k => st[k] = st[k]||[]);
   st.splits.forEach(sp => {
     const nb = sp.builtin && DATA.BUILTIN.find(b => b.name===sp.name); if(nb){ sp.desc = nb.desc; sp.level = nb.level; }
@@ -9905,21 +11375,21 @@ function startFor(sp, d){
   log.forEach(([from, st]) => { if(from <= k) s = st; });
   return s;
 }
-function rememberEx(name){ if(name && !DATA.EXERCISES[name] && !DATA.CIRCUITS[name] && !S.customEx.includes(name)) S.customEx.push(name); }
+function rememberEx(name){ if(name && !DATA.EXERCISES[name] && !getCircuit(name) && !S.customEx.includes(name)) S.customEx.push(name); }
 function knownExercises(){
-  const set = new Set([...Object.keys(DATA.EXERCISES), ...Object.keys(DATA.CIRCUITS), ...(S.customEx||[])]);
+  const set = new Set([...Object.keys(DATA.EXERCISES), ...allCircuits(), ...(S.customEx||[])]);
   S.splits.forEach(s => s.parts.forEach(p => p.exercises.forEach(e => set.add(e))));
   S.sets.forEach(x => set.add(x.ex)); S.extras.forEach(x => set.add(x.name));
   return [...set].sort((a,b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 }
 function muscleList(){
   const ms = [...new Set(Object.values(DATA.EXERCISES).map(v => v[0]))];
-  return ["All", ...ms, ...(knownExercises().some(e => !DATA.EXERCISES[e] && !DATA.CIRCUITS[e]) ? ["My exercises"] : [])];
+  return ["All", ...ms, "Circuits", ...(knownExercises().some(e => !DATA.EXERCISES[e] && !getCircuit(e)) ? ["My exercises"] : [])];
 }
 function exOptions(f){
   let list = knownExercises();
-  if(f && f!=="All") list = list.filter(e => f==="My exercises" ? (!DATA.EXERCISES[e] && !DATA.CIRCUITS[e])
-                                        : DATA.EXERCISES[e] ? DATA.EXERCISES[e][0]===f : (DATA.CIRCUITS[e] && f==="Core"));
+  if(f && f!=="All") list = list.filter(e => f==="My exercises" ? (!DATA.EXERCISES[e] && !getCircuit(e))
+                                        : f==="Circuits" ? !!getCircuit(e) : (DATA.EXERCISES[e] && DATA.EXERCISES[e][0]===f));
   return list.map(e => `<option>${esc(e)}</option>`).join("");
 }
 const filterSel = target => `<select data-c="exfilter" data-target="${target}">${muscleList().map(m => `<option>${esc(m)}</option>`).join("")}</select>`;
@@ -10262,7 +11732,7 @@ VIEWS.split = (id,y,m) => {
   const weeks = usesWeeks(sp.parts), today = new Date();
   const first = new Date(y,m-1,1), lastDay = new Date(y,m,0).getDate();
   const f = iso(first), l = iso(new Date(y,m,lastDay));
-  const logged = new Set(S.sets.filter(x=>x.day>=f&&x.day<=l).map(x=>x.day+"|"+x.ex));
+  const logged = new Set(); S.sets.filter(x=>x.day>=f&&x.day<=l).forEach(x => { logged.add(x.day+"|"+x.ex); if(x.cname) logged.add(x.day+"|"+x.cname); });
   const extras = {}; S.extras.filter(x=>x.day>=f&&x.day<=l).forEach(x => (extras[x.day]=extras[x.day]||[]).push(x.name));
   let h = `<div class="row sp" style="margin:12px 0 8px"><button class="btn alt sm" data-a="month" data-id="${id}" data-y="${y}" data-m="${m}" data-d="-1">‹</button>
     <b style="font-size:18px">${first.toLocaleDateString("en-GB",{month:"long",year:"numeric"})}</b>
@@ -10283,6 +11753,9 @@ VIEWS.split = (id,y,m) => {
     const names = new Set(); ps.forEach(p => p.exercises.forEach(e => names.add(e))); (extras[di]||[]).forEach(e => names.add(e));
     const done = [...names].some(e => logged.has(di+"|"+e));
     let sub = "&nbsp;", cls = "cell";
+    const gs = S.guest[di] || [];
+    if(!ps.length && gs.length){ const gn = new Set(); gs.forEach(g => g.exercises.forEach(e => gn.add(e))); const gd = [...gn].some(e => logged.has(di+"|"+e));
+      cls += gd?" d":" s"; sub = (gd?"✓ ":"★ ")+esc(gs[0].name.slice(0,5)); }
     if(ps.length){ cls += done?" d":" s"; const nm = ps[0].name; sub = done ? "✓ "+esc(nm.slice(0,5)) : esc(nm.slice(0,7))+((ps.length>1||nm.length>7)?"+":""); }
     const mv = S.moves[sp.id] && S.moves[sp.id][di]; if(mv) sub = mv.length ? "↷"+sub : "moved";
     if(di===iso(today)) cls += " t";
@@ -10309,13 +11782,13 @@ VIEWS.day = (id,day) => {
   const dayRows = S.sets.filter(x => x.day===day);
   const counts = {}; dayRows.forEach(x => (counts[x.ex]=counts[x.ex]||new Set()).add(x.grp));
   const circRounds = name => new Set(dayRows.filter(x => x.cname===name).map(x => x.grp)).size;
-  const isDone = name => DATA.CIRCUITS[name] ? circRounds(name)>0 : !!counts[name];
+  const isDone = name => getCircuit(name) ? circRounds(name)>0 : !!counts[name];
   const exCard = (ex,extraId) => {
     const a = `data-id="${sp.id}" data-day="${day}" data-ex="${esc(ex)}"`, note = S.notes[day+"|"+ex];
-    if(DATA.CIRCUITS[ex]){
-      const n = circRounds(ex), c = DATA.CIRCUITS[ex];
+    if(getCircuit(ex)){
+      const n = circRounds(ex), c = getCircuit(ex), pn = circuitPlan(ex, day).n;
       return `<div class="ex" data-a="toggle"><div class="b" style="font-size:16px">${esc(ex)}</div>
-        <div class="s ${n?"acc":"muted"}">Core · ${circuitPlan(ex, day).n} rounds of ${c.rounds[0].length}${n?` · ${n} round${n===1?"":"s"} logged`:""}</div>
+        <div class="s ${n?"acc":"muted"}">${esc(c.type||"Circuit")} circuit · ${pn} round${pn===1?"":"s"}${n?` · ${n} round${n===1?"":"s"} logged`:""}</div>
         ${note?`<div class="s muted notesnip">📝 ${esc(note)}</div>`:""}
         <div class="acts"><button class="btn" data-a="circuit" ${a}>Open circuit</button><button class="btn alt" data-a="notes" ${a}>Notes</button>
         ${extraId?`<button class="btn alt" style="color:var(--danger)" data-a="del-extra" data-eid="${extraId}">Remove</button>`:""}</div></div>`;
@@ -10333,17 +11806,38 @@ VIEWS.day = (id,day) => {
   // everything planned for the day
   const all = new Set(), partIds = new Set(parts.map(p => p.id));
   parts.forEach(p => { p.exercises.forEach(e => all.add(e)); S.extras.filter(e => e.day===day && e.partId===p.id).forEach(e => all.add(e.name)); });
+  const guests = parts.length ? [] : (S.guest[day] || []);
+  guests.forEach(g => g.exercises.forEach(e => all.add(e)));
   // anything done on this day that the current plan doesn't show (moved workouts, restarted splits, other splits)
   const strayExtras = S.extras.filter(e => e.day===day && !partIds.has(e.partId) && !all.has(e.name));
-  const inCircuit = new Set(); parts.forEach(p => p.exercises.forEach(e => { if(DATA.CIRCUITS[e]) DATA.CIRCUITS[e].rounds.flat().forEach(([x]) => inCircuit.add(x)); }));
+  const inCircuit = new Set(); [...all].forEach(e => { const c = getCircuit(e); if(c) circuitItems(c).forEach(x => inCircuit.add(x)); });
   const strayLogged = [...new Set(dayRows.filter(x => !x.cname || !all.has(x.cname)).map(x => x.cname && !all.has(x.cname) ? x.cname : x.ex))]
     .filter(n => !all.has(n) && !strayExtras.some(e => e.name===n) && !(inCircuit.has(n) && !dayRows.some(x => x.ex===n && !x.cname)));
   const strayHtml = () => (strayExtras.length || strayLogged.length)
     ? `<div style="font-size:18px;font-weight:700;margin-top:20px">Also done on this day</div><div class="muted s" style="margin-bottom:6px">Logged on this date but not part of today's plan.</div>`
       + strayExtras.map(e => exCard(e.name, e.id)).join("") + strayLogged.map(n => exCard(n, null)).join("") : "";
   if(!parts.length){
-    return {title, html: h + `<div style="text-align:center;margin-top:30px">${own ? `<div style="font-size:22px;font-weight:700">Rest day</div><div class="muted">Nothing scheduled in ${esc(sp.name)} for ${d.toLocaleDateString("en-GB",{weekday:"long"})}.</div><div class="muted s" style="margin-top:8px">Use 'Change workout days' on the calendar to schedule one.</div>`
-      : `<div style="font-size:20px;font-weight:700">No split yet</div><div class="muted">You hadn't started a split on this day.</div>`}</div>` + strayHtml()};
+    h += `<div style="text-align:center;margin-top:24px">${own ? `<div style="font-size:22px;font-weight:700">Rest day</div><div class="muted">Nothing scheduled in ${esc(sp.name)} for ${d.toLocaleDateString("en-GB",{weekday:"long"})}.</div>`
+      : `<div style="font-size:20px;font-weight:700">No split yet</div><div class="muted">You hadn't started a split on this day.</div>`}</div>`;
+    guests.forEach(g => {
+      h += `<div style="font-size:22px;font-weight:700;margin-top:16px">${esc(g.name)}</div>
+        <div class="muted s" style="margin-bottom:6px">Just for this day${g.from?` · from ${esc(g.from)}`:""} · <button class="linkbtn" style="color:var(--danger)" data-a="del-guest" data-day="${day}" data-gid="${g.id}">Remove</button></div>`;
+      g.exercises.forEach(ex => h += exCard(ex, null));
+    });
+    const a = `data-id="${sp.id}" data-day="${day}"`;
+    h += `<div class="card trycard" style="margin-top:16px"><button class="btn ghost" style="margin:0;white-space:normal;line-height:1.35" data-a="try-open">${guests.length
+        ? "Want to add something else? Try a circuit or a different workout"
+        : "Rest day - but still feel fresh? Or want to try something new? Try a circuit or a different workout"}</button>
+      <div id="try-opts" class="hidden"><div class="muted s" style="margin:8px 0">It's just for this day - your split carries on as normal afterwards.</div>
+      <div class="g2"><button class="btn" data-a="try-circuit" ${a}>Try a circuit</button><button class="btn alt" data-a="try-workout" ${a}>Try a different workout</button></div></div></div>`;
+    h += strayHtml();
+    if(guests.length){
+      const doneG = [...all].filter(isDone).length, ck = sp.id+"|"+day;
+      if(S.completed[ck]) h += `<div class="card done-card">🏁 <b>Workout complete</b></div>`;
+      else if(doneG===all.size) h += `<button class="btn complete" data-a="complete" data-id="${sp.id}" data-day="${day}">🏁 Complete workout</button>`;
+      else h += `<div class="muted s" style="text-align:center;margin:16px 0 4px">${doneG} of ${all.size} logged · log them all to complete the workout</div>`;
+    }
+    return {title, html: h + `<div style="height:16px"></div>`};
   }
   parts.forEach(p => {
     const mine = S.extras.filter(e => e.day===day && e.partId===p.id);
@@ -10396,7 +11890,7 @@ VIEWS.log = (id,day,ex) => {
     w = sg.w===0 ? "" : (sg.warmW>0 ? fmt(sg.warmW) : ""); r = String(sg.warmR); pre = "Pre-filled with your warm-up set";
   }
   const mt = exMeta(ex), wLab = mt.bw ? "Added weight (kg, optional)" : "Weight (kg)", rLab = mt.unit==="s" ? "Seconds" : "Reps";
-  const partners = knownExercises().filter(e => e!==ex && !DATA.CIRCUITS[e]);
+  const partners = knownExercises().filter(e => e!==ex && !getCircuit(e));
   if(pair && !partners.includes(pair)) partners.unshift(pair);
   const lp = pair ? lastRowOf(pair, day) : null;
   const [muscle,tips] = tipsFor(ex);
@@ -10450,10 +11944,11 @@ let D = null;
 const newDraft = () => ({name:"", partName:"Day 1", days:[], week:"AB", exs:[], parts:[], filter:"All", err:"", ferr:""});
 VIEWS.create = () => {
   if(!D) D = newDraft();
-  const muscles = ["All",...new Set(Object.values(DATA.EXERCISES).map(v=>v[0]))];
-  const lib = Object.keys(DATA.EXERCISES).filter(n => D.filter==="All" || DATA.EXERCISES[n][0]===D.filter);
+  const muscles = ["All",...new Set(Object.values(DATA.EXERCISES).map(v=>v[0])),"Circuits"];
+  const lib = [...Object.keys(DATA.EXERCISES).filter(n => D.filter==="All" || DATA.EXERCISES[n][0]===D.filter), ...(["All","Circuits"].includes(D.filter) ? allCircuits() : [])];
   const opt = (list,cur) => list.map(o => `<option${o===cur?" selected":""}>${esc(o)}</option>`).join("");
-  let h = `<label class="l">Split name</label><input id="cs-name" data-d="name" value="${esc(D.name)}">
+  let h = `<div class="seg"><button class="on">New split</button><button data-a="nav" data-to="circuits">Circuits</button></div>
+    <label class="l">Split name</label><input id="cs-name" data-d="name" value="${esc(D.name)}">
     <div class="card" style="margin-top:14px"><b style="font-size:17px">${esc(D.partName||"New day")}</b>
     <label class="l">Day name</label><input id="cs-pname" data-d="partName" value="${esc(D.partName)}">
     <label class="l">Which days of the week?</label><div class="tog">${DAYS.map((d,i)=>`<button data-a="cs-day" data-i="${i}" class="${D.days.includes(i)?"on":""}">${d}</button>`).join("")}</div>
@@ -10544,29 +12039,34 @@ function suggestion(ex, day){
   const [pd, prev] = lastSession(ex, day), m = exMeta(ex);
   const work = prev.filter(x => x.kind==="main" || x.kind==="superset" || (m.bw && x.kind==="circuit"));
   if(!work.length) return null;
+  const gi = gapInfo(ex, day), cut = gi.pct/100;
   if(m.bw){
-    const best = Math.max(...work.map(x => x.r)), w = Math.max(...work.map(x => x.w)), u = m.unit==="s" ? "seconds" : "reps";
-    return {pd, m, topW:w, topR:best, w, r:best+m.step, inc:0, why:`Add ${m.step} ${u} to your best set each session.`,
+    const best = Math.max(...work.map(x => x.r)), w = Math.max(...work.map(x => x.w)), u = m.unit==="s" ? "seconds" : m.unit==="m" ? "metres" : "reps";
+    if(cut && m.unit!=="m") return {pd, m, topW:w, topR:best, w, r:Math.max(1, Math.round(best*(1-cut))), inc:0, gap:gi,
+      why:`Eased back ${gi.pct}% after your break - build back up from here.`, warmW:0, warmR:Math.max(m.unit==="s" ? 10 : 5, Math.round(best*(1-cut)/2))};
+    return {pd, m, topW:w, topR:best, w, r:best+m.step, inc:0, why: m.step ? `Add ${m.step} ${u} to your best set each session.` : `Keep the same distance and try to beat your time.`,
             warmW:0, warmR:Math.max(m.unit==="s" ? 10 : 5, Math.round(best/2))};
   }
   const [lo, hi] = m.range, inc = m.inc;
   const topW = Math.max(...work.map(x=>x.w)), topR = Math.max(...work.filter(x=>x.w===topW).map(x=>x.r));
   let w, r, why;
-  if(topR >= hi){ w = topW+inc; r = lo; why = `You hit ${topR} reps, so add ${fmt(inc)} kg and go back to ${lo} reps.`; }
+  if(cut && topW > 0){ w = Math.max(inc, roundTo(topW*(1-cut), inc)); r = Math.max(lo, Math.min(topR, hi)); why = `About ${gi.pct}% lighter than last time after your break. Progress as normal from here.`; }
+  else if(topR >= hi){ w = topW+inc; r = lo; why = `You hit ${topR} reps, so add ${fmt(inc)} kg and go back to ${lo} reps.`; }
   else { w = topW; r = topR+1; why = `Same weight, one more rep. Once you reach ${hi} reps, add ${fmt(inc)} kg.`; }
-  return {pd, m, topW, topR, w, r, inc, why, warmW: w>0 ? roundTo(w*0.5, Math.min(inc,5)) : 0, warmR: w>0 ? 10 : 5};
+  return {pd, m, topW, topR, w, r, inc, why, gap: cut ? gi : null, warmW: w>0 ? roundTo(w*0.5, Math.min(inc,5)) : 0, warmR: w>0 ? 10 : 5};
 }
 function suggestionHtml(sg, ex){
   const m = sg ? sg.m : exMeta(ex);
   if(!sg){
-    const first = m.prog==="time" ? "Hold for as long as you can with good form." : m.prog==="reps" ? "Do as many good reps as you can." :
+    const first = m.prog==="dist" ? "Go at a strong, steady pace." : m.prog==="time" ? "Hold for as long as you can with good form." : m.prog==="reps" ? "Do as many good reps as you can." :
       `Warm up with about half your working weight for 10 reps, then pick a weight you can lift for ${m.range[0]}–${m.range[1]} good reps.`;
     return `<div class="card sugg"><b>Progression</b><div class="muted s" style="margin-top:4px">No history yet. ${first} From next session you'll get a suggested warm-up and working set here.</div></div>`;
   }
   const set = (w, r) => fmtSet(ex, w, r);
-  const head = m.bw ? `+${m.step} ${m.unit==="s"?"s":"reps"} each session` : `${m.range[0]}–${m.range[1]} reps · +${fmt(sg.inc)} kg steps`;
+  const head = m.bw ? (m.step ? `+${m.step} ${m.unit==="s"?"s":"reps"} each session` : "Same distance each time") : `${m.range[0]}–${m.range[1]} reps · +${fmt(sg.inc)} kg steps`;
   const warm = m.bw ? set(0, sg.warmR) : (sg.warmW>0 ? set(sg.warmW, sg.warmR) : `Light weight × ${sg.warmR}`);
   return `<div class="card sugg"><div class="row sp"><b>Today's suggestion</b><span class="muted xs">${head}</span></div>
+    ${sg.gap ? `<div class="s" style="margin:6px 0;padding:6px 8px;border-radius:8px;background:var(--bluebg);color:var(--text)">${gapText(sg.gap)}, so today's targets are <b>${sg.gap.pct}% lower</b>. Research shows strength drops after a few weeks off - easing back in avoids failed sets and soreness.</div>` : ""}
     <div class="kv"><span>Example warm-up set</span><b style="color:var(--text)">${warm}</b></div>
     <div class="kv"><span>Suggested working set</span><b>${set(sg.w, sg.r)}</b></div>
     <div class="muted xs" style="margin-top:4px">Last time (${parse(sg.pd).toLocaleDateString("en-GB",{weekday:"short",day:"2-digit",month:"short"})}): best set ${set(sg.topW, sg.topR)}. ${sg.why}</div>
@@ -10724,63 +12224,225 @@ VIEWS.edit = id => {
   return {title:"Edit split", html:h};
 };
 
-// Rounds build up: start with c.start rounds. Each target rises by the exercise's step when hit, up to c.caps.
-// When every target in every round is at its cap and hit, the next round is unlocked and all targets go back to c.reset.
+// Circuit progression, replayed from your history:
+// - targets only go up when you hit EVERY target in the circuit that session (each up to its cap)
+// - locked blocks (e.g. Abs rounds 3 and 4) unlock when every target is at its cap and hit; block.reset sends the others back to their reset values
 function circuitPlan(name, day){
-  const c = DATA.CIRCUITS[name], max = c.rounds.length, caps = c.caps || {}, rs = c.reset || {};
-  const cap = ex => caps[ex]==null ? Infinity : caps[ex];
-  let n = Math.min(max, c.start || max), unlocked = false; const tg = {};
-  const setRound = (ri, reset) => c.rounds[ri].forEach(([ex, b], i) => tg[ri+"|"+i] = (reset && rs[ex]!=null) ? rs[ex] : b);
-  for(let ri=0; ri<n; ri++) setRound(ri, false);
-  const rows = S.sets.filter(x => x.cname===name);
-  const grow = upto => { while(n < Math.min(upto, max)) setRound(n++, false); };
+  const c = getCircuit(name), fr = flatRounds(c), tg = {};
+  const lockedB = c.blocks.map((b, i) => b.locked ? i : -1).filter(i => i>=0);
+  const open = new Set(c.blocks.map((b, i) => i).filter(i => !c.blocks[i].locked));
+  let unlocked = null;
+  const setRound = (ri, reset) => fr[ri].b.items.forEach((it, i) =>
+    tg[ri+"|"+i] = {r: (reset && it.rReset!=null) ? it.rReset : it.r, w: it.w==null ? null : ((reset && it.wReset!=null) ? it.wReset : it.w)});
+  const link = () => fr.forEach((f, ri) => f.b.items.forEach((it, i) => { const a = tg[ri+"|"+i], b = tg[ri+"|"+it.wSame]; if(it.wSame!=null && a && b) a.w = b.w; }));
+  const openBlock = bi => { open.add(bi); fr.forEach((f, ri) => { if(f.bi===bi) setRound(ri, false); }); };
+  const active = () => fr.map((f, ri) => Object.assign({ri}, f)).filter(f => open.has(f.bi));
+  fr.forEach((f, ri) => { if(open.has(f.bi)) setRound(ri, false); }); link();
+  const rows = S.sets.filter(x => x.cname===name), gidx = gapIndex();
+  // after a break, the targets for that session are eased back; progression then carries on from the lower numbers
+  const ease = d => { const cuts = {}, restore = [];
+    fr.forEach((f, ri) => { if(!open.has(f.bi)) return; f.b.items.forEach((it, i) => { const ty = itemType(it), t = tg[ri+"|"+i]; if(ty==="dist") return;
+      const gi = gapInfo(it.ex, d, gidx); if(!gi.pct) return; const c = gi.pct/100; cuts[it.ex] = gi;
+      // targets that progress carry on from the lower number; fixed targets go back to normal after the session
+      if(ty==="load"){ if(it.wSame!=null) return; const st = it.wStep || 2.5; if(!it.wStep) restore.push([t, "w", t.w]); t.w = Math.max(st, Math.round(t.w*(1-c)/st)*st); }
+      else { if(!it.rStep) restore.push([t, "r", t.r]); t.r = Math.max(1, Math.round(t.r*(1-c))); } }); });
+    link(); cuts.restore = restore; return cuts; };
+  const openLogged = list => { list.forEach(x => { const f = fr[x.rd]; if(f && !open.has(f.bi)) openBlock(f.bi); }); link(); };
   [...new Set(rows.filter(x => x.day<day).map(x => x.day))].sort().forEach(d => {
-    const sess = rows.filter(x => x.day===d); unlocked = false;
-    grow(Math.max(...sess.map(x => x.rd)) + 1);
-    let top = true;
-    for(let ri=0; ri<n; ri++) c.rounds[ri].forEach(([ex], i) => {
-      const k = ri+"|"+i, t = tg[k], row = sess.find(x => x.rd===ri && x.ci===i), hit = !!row && row.r >= t;
-      if(!(hit && t >= cap(ex))) top = false;
-      if(hit) tg[k] = Math.min(cap(ex), t + exMeta(ex).step);
-    });
-    if(top && n < max){ n++; for(let ri=0; ri<n; ri++) setRound(ri, true); unlocked = true; }
+    const sess = rows.filter(x => x.day===d); unlocked = null; openLogged(sess);
+    const back = ease(d).restore; session(d, sess); back.forEach(([t, k, v]) => t[k] = v); link();
   });
-  const today = rows.filter(x => x.day===day);
-  if(today.length) grow(Math.max(...today.map(x => x.rd)) + 1);
-  const maxed = n===max && c.rounds.every((round, ri) => round.every(([ex], i) => tg[ri+"|"+i] >= cap(ex)));
-  return {n, max, tg, unlocked, maxed};
+  function session(d, sess){
+    const act = active(); let allHit = true, top = true;
+    act.forEach(f => f.b.items.forEach((it, i) => {
+      const t = tg[f.ri+"|"+i], row = sess.find(x => x.rd===f.ri && x.ci===i);
+      if(!(row && row.r >= t.r && (t.w==null || (row.w||0) >= t.w))) allHit = false;
+      if(!atTop(it, t)) top = false;
+    }));
+    if(!allHit) return;
+    const next = lockedB.find(bi => !open.has(bi));
+    if(top && next!=null){
+      if(c.blocks[next].reset) fr.forEach((f, ri) => { if(open.has(f.bi)) setRound(ri, true); });
+      openBlock(next); link(); unlocked = next; return;
+    }
+    act.forEach(f => f.b.items.forEach((it, i) => { const t = tg[f.ri+"|"+i];
+      if(it.rStep) t.r = Math.min(it.rCap ?? Infinity, t.r + it.rStep);
+      if(t.w!=null && it.wStep && it.wSame==null) t.w = Math.min(it.wCap ?? Infinity, Math.round((t.w + it.wStep)*100)/100); }));
+    link();
+  }
+  openLogged(rows.filter(x => x.day===day));
+  const cuts = ease(day); delete cuts.restore;
+  const act = active(), nextLocked = lockedB.find(bi => !open.has(bi));
+  const maxed = nextLocked==null && act.every(f => f.b.items.every((it, i) => atTop(it, tg[f.ri+"|"+i])));
+  return {rounds: act, n: act.length, tg, unlocked, nextLocked, maxed, cuts};
 }
-const capText = c => { const cp = c.caps || {}; return `${cp["Sit-Ups"]||30} reps and a ${cp.Plank||60}-second plank`; };
 let REST = null;
+let CXT = null;   // running plank / timed-hold stopwatch on the circuit page
+function stopCxTimer(){ if(CXT){ clearInterval(CXT.iv); const b = document.querySelector(`[data-a=cx-timer][data-k="${CXT.k}"]`); if(b){ b.textContent = "▶ Start"; b.classList.remove("on"); } CXT = null; } }
 VIEWS.circuit = (id, day, name) => {
-  const c = DATA.CIRCUITS[name]; if(!c) return VIEWS.home();
-  const today = {}; S.sets.filter(x => x.day===day && x.cname===name).forEach(x => today[x.rd+"|"+x.ci] = x.r);
-  const plan = circuitPlan(name, day), max = c.rounds.length;
+  const c = getCircuit(name); if(!c) return VIEWS.home();
+  const today = {}; S.sets.filter(x => x.day===day && x.cname===name).forEach(x => today[x.rd+"|"+x.ci] = x);
+  const plan = circuitPlan(name, day);
   let h = `<h2 style="margin:14px 0 0">${esc(name)}</h2><div class="muted">${esc(longDate(parse(day)))}</div>
-    <div class="muted s" style="margin-top:6px">Go straight from one exercise to the next, then rest ${c.rest} seconds between rounds.
-    ${plan.n < max ? `Targets go up each time you hit them. Reach ${capText(c)} in ${plan.n===2?"both":"all "+plan.n} rounds to unlock round ${plan.n+1}.`
-      : plan.maxed ? "You're on the top targets for every round - keep hitting them." : `Targets go up each time you hit them, up to ${capText(c)}.`}</div>`;
-  if(plan.unlocked) h += `<div class="card" style="margin-top:10px;border-left:4px solid var(--accent)"><b>Round ${plan.n} unlocked 💪</b>
-    <div class="s muted">You hit the top targets in every round last time. Today there's an extra round, and all the targets start again from ${(c.reset||{})["Sit-Ups"]||20} reps and ${(c.reset||{}).Plank||30} seconds.</div></div>`;
-  c.rounds.slice(0, plan.n).forEach((round, ri) => {
-    h += `<h3>Round ${ri+1}</h3><div class="card">`;
-    round.forEach(([ex, base], i) => {
-      const unit = exMeta(ex).unit==="s" ? "seconds" : "reps", tg = plan.tg[ri+"|"+i], v = today[ri+"|"+i];
-      h += `<div class="cx-row"><div class="grow"><div class="b">${esc(ex)}</div><button class="linkbtn" data-a="tips" data-id="${id}" data-day="${day}" data-ex="${esc(ex)}">Form tips ›</button></div>
-        <div class="cx-box"><div class="xs muted">Target: ${tg} ${unit}</div><input id="cx-${ri}-${i}" inputmode="numeric" data-tg="${tg}" value="${v==null?"":v}" placeholder="${tg}" aria-label="${esc(ex)} ${unit}"><div class="xs muted">${unit}</div></div></div>`;
+    <div class="muted s" style="margin-top:6px">Go straight from one exercise to the next, then rest between rounds. Targets only go up when you hit <b>every</b> target in the circuit.
+    ${plan.nextLocked!=null ? ` Get every target to its top level and hit them all to unlock <b>${esc(c.blocks[plan.nextLocked].label||"the next round")}</b>.` : plan.maxed ? " You're on the top targets - keep hitting them." : ""}</div>`;
+  if(plan.unlocked!=null){ const ub = c.blocks[plan.unlocked];
+    h += `<div class="card" style="margin-top:10px;border-left:4px solid var(--accent)"><b>${esc(ub.label||"New round")} unlocked 💪</b>
+    <div class="s muted">You hit the top target on everything last time, so there's an extra round today.${ub.reset ? " All the other targets start again from their lower numbers and build back up." : " Your other targets stay at the top."}</div></div>`; }
+  const cut = Object.entries(plan.cuts);
+  if(cut.length) h += `<div class="card" style="margin-top:10px;border-left:4px solid var(--blue)"><b>Eased back after a break</b>
+    <div class="s muted">${cut.map(([ex, gi]) => `${esc(ex)}: ${gi.pct}% lower (${gapText(gi)})`).join("<br>")}</div>
+    <div class="xs muted" style="margin-top:4px">Research shows strength drops after a few weeks off, so these targets start lower and build back up.</div></div>`;
+  h += `<button class="btn alt sm" style="margin-top:10px" data-a="cx-fill">Fill in all targets</button>`;
+  plan.rounds.forEach((f, idx) => {
+    h += `<h3>${esc(f.label)}</h3><div class="card">`;
+    f.b.items.forEach((it, i) => {
+      const k = f.ri+"-"+i, t = plan.tg[f.ri+"|"+i], ty = itemType(it), v = today[f.ri+"|"+i];
+      const unit = ty==="time" ? "seconds" : ty==="dist" ? "metres" : "reps";
+      const tips = `<button class="linkbtn" data-a="tips" data-id="${id}" data-day="${day}" data-ex="${esc(it.ex)}">Form tips ›</button>`;
+      const box = ty==="load"
+        ? `<div class="cx-box two"><div><div class="xs muted">kg</div><input id="cxw-${k}" inputmode="decimal" data-t="${t.w}" value="${v && v.w ? fmt(v.w) : ""}" placeholder="${fmt(t.w)}" aria-label="${esc(it.ex)} kg"></div>
+            <div><div class="xs muted">reps</div><input id="cx-${k}" inputmode="numeric" data-t="${t.r}" value="${v ? v.r : ""}" placeholder="${t.r}" aria-label="${esc(it.ex)} reps"></div></div>`
+        : `<div class="cx-box"><input id="cx-${k}" inputmode="numeric" data-t="${t.r}" value="${v ? v.r : ""}" placeholder="${t.r}" aria-label="${esc(it.ex)} ${unit}"><div class="xs muted">${unit}</div>
+            ${ty==="time" ? `<button class="btn alt sm cx-tm" data-a="cx-timer" data-k="${k}">▶ Start</button>` : ""}</div>`;
+      h += `<div class="cx-row"><div class="grow"><div class="b">${esc(it.ex)}</div><div class="xs muted">Target: ${esc(itemTarget(it, t))}${it.wSame!=null ? " (same weight as " + esc(f.b.items[it.wSame].ex) + ")" : ""}</div>${tips}</div>${box}</div>`;
     });
     h += `</div>`;
-    if(ri < plan.n-1) h += `<div class="card row sp rest-card"><span><b>Rest</b> <span class="muted">· ${c.rest} seconds</span></span><button class="btn alt sm" data-a="rest-timer" data-s="${c.rest}">Start timer</button></div>`;
+    const nx = plan.rounds[idx+1];
+    if(nx){ const r = nx.bi===f.bi ? (f.b.rest ?? c.rest) : (f.b.restAfter ?? c.rest);
+      if(r) h += `<div class="card row sp rest-card"><span><b>Rest</b> <span class="muted">· ${r} seconds</span></span><button class="btn alt sm" data-a="rest-timer" data-s="${r}">Start timer</button></div>`; }
   });
   h += `<div class="err" id="cxerr"></div><button class="btn" data-a="save-circuit" data-day="${day}" data-name="${esc(name)}">Save circuit</button>`;
   if(Object.keys(today).length) h += `<div class="muted s" style="margin-top:6px;text-align:center">Saved for this day - saving again replaces it.</div>`;
+  const tips = c.tips && c.tips.length ? c.tips : DEFAULT_CTIPS;
   h += `<div class="hintbox"><button class="hintbtn" id="hint-open" data-a="hints">💡 Show hints</button>
     <div id="hint-body" class="hidden"><b style="color:var(--blue)">Circuit hints</b>
-    ${c.tips.map((t,i) => `<div class="tip" style="margin-top:8px"><span class="nn">${i+1}</span><span>${esc(t)}</span></div>`).join("")}
+    ${tips.map((t,i) => `<div class="tip" style="margin-top:8px"><span class="nn">${i+1}</span><span>${esc(t)}</span></div>`).join("")}
     <button class="hintbtn" data-a="hints" style="margin-top:8px">Close hints</button></div></div><div style="height:12px"></div>`;
-  return {title:"Abs circuit", html:h};
+  return {title: "Circuit", html:h};
 };
 
+// ---------- try something on a rest day ----------
+const circLine = c => c.blocks.map(b => `${b.rounds>1 ? b.rounds+" rounds: " : ""}${b.items.map(i => esc(i.ex)).join(", ")}`).join(" · then ");
+VIEWS.trycircuit = (id, day) => {
+  let h = `<div class="muted s" style="margin:12px 0 8px">Pick a circuit to do on ${esc(longDate(parse(day)))}. It's added for this day only.</div>`;
+  allCircuits().forEach(n => { const c = getCircuit(n);
+    h += `<div class="card tap" data-a="try-add" data-kind="circuit" data-name="${esc(n)}" data-day="${day}" data-back="1"><div class="row sp"><b style="font-size:16px">${esc(n)}</b><b class="acc">Add ›</b></div>
+      <div class="acc s b">${esc(c.type||"Circuit")}</div>${c.desc?`<div class="s">${esc(c.desc)}</div>`:""}<div class="muted s">${circLine(c)}</div></div>`; });
+  h += `<button class="btn ghost" data-a="nav" data-to="circuits">Create your own circuit</button>`;
+  return {title:"Try a circuit", html:h};
+};
+VIEWS.tryworkout = (id, day, sid) => {
+  const t = sid ? splitById(sid) : null;
+  if(!t){
+    let h = `<div class="muted s" style="margin:12px 0 8px">Pick a split, then choose one of its days. It's added to ${esc(longDate(parse(day)))} only - you don't change split.</div>`;
+    S.splits.forEach(sp => h += `<div class="card tap" data-a="try-split" data-id="${id}" data-day="${day}" data-sid="${sp.id}"><div class="row sp"><b style="font-size:16px">${esc(sp.name)}</b><b class="acc">›</b></div>
+      <div class="muted s">${sp.parts.map(p => esc(p.name)).join(" · ")}</div></div>`);
+    return {title:"Try a different workout", html:h};
+  }
+  let h = `<h2 style="margin-top:14px">${esc(t.name)}</h2><div class="muted s" style="margin-bottom:8px">Tap a day to do it on ${esc(longDate(parse(day)))}.</div>`;
+  t.parts.forEach(p => h += `<div class="card tap" data-a="try-add" data-kind="part" data-sid="${t.id}" data-pid="${p.id}" data-day="${day}" data-back="2">
+    <div class="row sp"><b style="font-size:16px">${esc(p.name)}</b><b class="acc">Add ›</b></div><div class="muted s">${p.exercises.map(esc).join(" · ")}</div></div>`);
+  return {title:"Pick a day", html:h};
+};
+
+// ---------- circuits on the Create page ----------
+const circCard = (n, mine) => { const c = getCircuit(n);
+  return `<div class="card"><b style="font-size:16px">${esc(n)}</b><div class="acc s b">${esc(c.type||"Circuit")} · ${flatRounds(c).length} round${flatRounds(c).length===1?"":"s"}</div>
+    ${c.desc?`<div class="s">${esc(c.desc)}</div>`:""}
+    ${c.blocks.map(b => `<div class="s" style="margin-top:4px"><b>${esc(b.label||"Part")}</b>${b.rounds>1?` · ${b.rounds} rounds`:""}${b.locked?` <span class="muted">(unlocks later)</span>`:""}<div class="muted">${b.items.map(it => esc(it.ex)+" "+esc(itemTarget(it, {r:it.r, w:it.w}))).join(" · ")}</div></div>`).join("")}
+    <div class="row" style="margin-top:10px">${mine
+      ? `<button class="btn alt sm" data-a="cb-edit" data-name="${esc(n)}">✎ Edit</button><button class="btn alt sm" style="color:var(--danger)" data-a="cb-del" data-name="${esc(n)}">🗑 Delete</button>`
+      : `<button class="btn alt sm" data-a="cb-copy" data-name="${esc(n)}">Copy and edit</button>`}</div></div>`; };
+VIEWS.circuits = () => {
+  let h = `<div class="seg"><button data-a="nav" data-to="create">New split</button><button class="on">Circuits</button></div>
+    <div class="muted s" style="margin:10px 0 8px">A circuit is a set of exercises done back-to-back in rounds. Add one to any day of a split like an exercise, or try one on a rest day.</div>
+    <button class="btn" data-a="cb-new">+ Create a circuit</button>`;
+  const mine = Object.keys(S.circuits);
+  if(mine.length){ h += `<h3>My circuits</h3>`; mine.forEach(n => h += circCard(n, true)); }
+  h += `<h3>Built-in circuits</h3>`; Object.keys(DATA.CIRCUITS).forEach(n => h += circCard(n, false));
+  return {title:"Circuits", html: h + `<div style="height:16px"></div>`};
+};
+let CB = null;
+const newBlock = () => ({label:"", rounds:3, items:[]});
+function defaultItem(name){
+  const m = exMeta(name);
+  if(m.unit==="s") return {ex:name, type:"time", r:30, rStep:5, rCap:60};
+  if(m.unit==="m") return {ex:name, type:"dist", r:500};
+  if(m.bw) return {ex:name, type:"reps", r:10, rStep:m.step||1, rCap:20};
+  return {ex:name, type:"load", r:10, w:20, wStep:m.inc};
+}
+const numIn = (path, v, label) => `<div><label class="l" style="margin-top:4px">${label}</label><input data-cb="${path}" inputmode="decimal" value="${v==null?"":v}"></div>`;
+VIEWS.cbuild = () => {
+  if(!CB) return VIEWS.circuits();
+  const TY = {reps:"Reps", time:"Time (seconds)", dist:"Distance (metres)", load:"Weight and reps"};
+  let h = `<label class="l">Circuit name</label><input data-cb="name" value="${esc(CB.name)}" placeholder="e.g. Saturday Burner">
+    <div class="g2"><div><label class="l">Type</label><select data-cb="type">${CIRC_TYPES.map(t => `<option${t===CB.type?" selected":""}>${t}</option>`).join("")}</select></div>
+    ${numIn("rest", CB.rest, "Rest between rounds (s)")}</div>
+    <label class="l">Description (optional)</label><input data-cb="desc" value="${esc(CB.desc||"")}">`;
+  CB.blocks.forEach((b, bi) => {
+    const L = "ABCDEFGHIJ"[bi], last = bi===CB.blocks.length-1;
+    h += `<div class="card" style="margin-top:14px"><div class="row sp"><b style="font-size:17px">Part ${L}</b>${CB.blocks.length>1?`<button class="btn x" data-a="cb-rmblock" data-bi="${bi}" aria-label="Delete part">🗑</button>`:""}</div>
+      <div class="g2"><div><label class="l" style="margin-top:4px">Name (optional)</label><input data-cb="blocks.${bi}.label" value="${esc(b.label||"")}" placeholder="Part ${L}"></div>${numIn(`blocks.${bi}.rounds`, b.rounds, "Rounds")}</div>
+      ${last ? "" : numIn(`blocks.${bi}.restAfter`, b.restAfter, "Rest after this part (s)")}
+      ${b.locked!=null ? `<label class="chk"><input type="checkbox" data-cb="blocks.${bi}.locked"${b.locked?" checked":""}>Unlock later (once every earlier target is at its top)</label>` : ""}`;
+    b.items.forEach((it, i) => { const p = `blocks.${bi}.items.${i}`, ty = itemType(it);
+      h += `<div class="cbi"><div class="row sp"><b class="grow">${esc(it.ex)}</b>
+        <button class="btn x" style="color:var(--text)" data-a="cb-mv" data-bi="${bi}" data-i="${i}" data-d="-1" aria-label="Move up">▲</button>
+        <button class="btn x" style="color:var(--text)" data-a="cb-mv" data-bi="${bi}" data-i="${i}" data-d="1" aria-label="Move down">▼</button>
+        <button class="btn x" data-a="cb-rmitem" data-bi="${bi}" data-i="${i}" aria-label="Remove">✕</button></div>
+        <select data-cb="${p}.type">${Object.keys(TY).map(k => `<option value="${k}"${k===ty?" selected":""}>${TY[k]}</option>`).join("")}</select>
+        ${ty==="load"
+          ? `<div class="g2">${numIn(p+".r", it.r, "Reps")}${numIn(p+".w", it.w, "Starting kg")}${numIn(p+".wStep", it.wStep, "Add kg each time")}${numIn(p+".wCap", it.wCap, "Up to kg")}</div>`
+          : ty==="dist" ? `<div class="g2">${numIn(p+".r", it.r, "Metres")}</div>`
+          : `<div class="g3">${numIn(p+".r", it.r, ty==="time" ? "Seconds" : "Reps")}${numIn(p+".rStep", it.rStep, "Go up by")}${numIn(p+".rCap", it.rCap, "Up to")}</div>`}
+        ${ty==="dist" ? "" : `<div class="muted xs" style="margin-top:4px">Leave "${ty==="load" ? "add kg" : "go up by"}" empty to keep it the same every time.</div>`}</div>`; });
+    h += `<label class="l">Add an exercise</label>${filterSel("cb-lib-"+bi)}<select id="cb-lib-${bi}" style="margin-top:6px"><option value="">Choose from the list…</option>${exOptions("All").replace(/<option>([^<]*)<\/option>/g, (m, n) => getCircuit(n.replace(/&amp;/g,"&")) ? "" : m)}</select>
+      <label class="l">…or type your own</label>${ownBox("cb-own-"+bi, "cb-lib-"+bi, "Your own exercise")}
+      <button class="btn ghost" data-a="cb-additem" data-bi="${bi}">+ Add to Part ${L}</button></div>`;
+  });
+  h += `<button class="btn ghost" data-a="cb-addblock">+ Add another part</button><div class="muted xs">Parts let you do, say, 2 rounds of one set of exercises, rest, then 3 rounds of another.</div>
+    <div class="err" id="cberr">${esc(CB.err||"")}</div><button class="btn" style="font-size:17px;padding:15px" data-a="cb-save">Save circuit</button><div style="height:16px"></div>`;
+  return {title: CB.orig ? "Edit circuit" : "Create circuit", html:h};
+};
+function cbSet(path, raw, el){
+  const ks = path.split("."), last = ks.pop(); let o = CB; ks.forEach(k => o = o[k]);
+  if(el && el.type==="checkbox"){ o[last] = el.checked; return false; }
+  if(["name","desc","label"].includes(last)){ o[last] = raw; return false; }
+  if(last==="type" && ks.length){ const ty = raw;
+    if(ty==="load"){ if(o.w==null){ o.w = 20; o.wStep = exMeta(o.ex).inc; } delete o.rStep; delete o.rCap; }
+    else { delete o.w; delete o.wStep; delete o.wCap; delete o.wSame;
+      if(ty==="time" && !o.rStep){ o.rStep = 5; o.rCap = 60; } if(ty==="dist"){ delete o.rStep; delete o.rCap; } }
+    o.type = ty; return true; }
+  if(last==="type"){ o.type = raw; return false; }
+  const v = String(raw).trim().replace(",", ".");
+  if(v===""){ delete o[last]; return false; }
+  const n = Number(v); if(isFinite(n) && n>=0) o[last] = n;
+  return false;
+}
+function renameCircuit(from, to){
+  S.sets.forEach(x => { if(x.cname===from) x.cname = to; });
+  S.splits.forEach(sp => { sp.parts.forEach(p => p.exercises = p.exercises.map(e => e===from ? to : e)); (sp.orig||[]).forEach(p => p.exercises = p.exercises.map(e => e===from ? to : e)); });
+  S.extras.forEach(x => { if(x.name===from) x.name = to; });
+  Object.values(S.guest).forEach(gs => gs.forEach(g => g.exercises = g.exercises.map(e => e===from ? to : e)));
+}
+function saveCircuit(){
+  const nm = (CB.name||"").trim(), lower = nm.toLowerCase(), fail = m => { CB.err = m; rerender(); };
+  if(!nm) return fail("Give your circuit a name.");
+  if(allCircuits().some(n => n.toLowerCase()===lower && n!==CB.orig) || Object.keys(DATA.EXERCISES).some(n => n.toLowerCase()===lower)) return fail(`"${nm}" is already used - pick another name.`);
+  if(CB.blocks.some(b => !b.items.length)) return fail("Every part needs at least one exercise (or delete the empty part).");
+  for(const b of CB.blocks){
+    if(!(Number.isInteger(b.rounds) && b.rounds>=1 && b.rounds<=20)) return fail("Rounds must be a whole number from 1 to 20.");
+    for(const it of b.items){
+      if(!(Number.isInteger(it.r) && it.r>0)) return fail(`${it.ex}: enter a whole number for the target.`);
+      if(itemType(it)==="load" && !(it.w>0)) return fail(`${it.ex}: enter a starting weight.`);
+    }
+  }
+  const def = {type: CB.type, rest: CB.rest ?? 60, desc: (CB.desc||"").trim(), custom: true, tips: CB.tips || DEFAULT_CTIPS,
+    blocks: CB.blocks.map(b => JSON.parse(JSON.stringify(b)))};
+  if(CB.orig && CB.orig!==nm){ renameCircuit(CB.orig, nm); delete S.circuits[CB.orig]; }
+  S.circuits[nm] = def; save(); CB = null; history.back();
+}
 // ---------- router ----------
 let lastRoute = null;
 function render(keepScroll){
@@ -10801,7 +12463,7 @@ function go(path){ location.hash = "#/"+path; }
 
 $("#nav").innerHTML = [["home","Home"],["progress","Progress"],["macros","Macros"],["create","Create"]].map(([k,t]) => `<button data-to="${k}" data-a="nav">${t}</button>`).join("");
 $("#backbtn").addEventListener("click", () => history.back());
-window.addEventListener("hashchange", () => { HINTS = false; if(REST){ clearInterval(REST); REST = null; } render(false); });
+window.addEventListener("hashchange", () => { HINTS = false; if(REST){ clearInterval(REST); REST = null; } stopCxTimer(); render(false); });
 
 // ---------- actions ----------
 function saveSet(el){
@@ -10856,8 +12518,8 @@ function importData(file){
     let j = null, when = ""; try { const raw = JSON.parse(fr.result); when = raw.exported ? new Date(raw.exported).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}) : ""; j = migrate(raw); } catch(e){}
     if(!j) return tell("That doesn't look like a Split & Lift backup.");
     const mine = j.splits.filter(s => !s.builtin).length, sessions = new Set(j.sets.map(x => x.day)).size;
-    const custom = new Set([...(j.customEx||[]), ...j.splits.flatMap(s => s.parts.flatMap(p => p.exercises)), ...j.sets.map(x => x.ex), ...j.extras.map(x => x.name)].filter(e => !DATA.EXERCISES[e] && !DATA.CIRCUITS[e])).size;
-    ask(`Backup${when ? " from "+when : ""}: ${mine} of your own split${mine===1?"":"s"}, ${custom} custom exercise${custom===1?"":"s"}, ${j.sets.length} logged sets over ${sessions} day${sessions===1?"":"s"}, plus notes, bodyweight and extra exercises. Replace everything on this device with it?`,
+    const custom = new Set([...(j.customEx||[]), ...j.splits.flatMap(s => s.parts.flatMap(p => p.exercises)), ...j.sets.map(x => x.ex), ...j.extras.map(x => x.name)].filter(e => !DATA.EXERCISES[e] && !DATA.CIRCUITS[e] && !(j.circuits||{})[e])).size, circs = Object.keys(j.circuits||{}).length;
+    ask(`Backup${when ? " from "+when : ""}: ${mine} of your own split${mine===1?"":"s"}, ${custom} custom exercise${custom===1?"":"s"}, ${circs} of your own circuit${circs===1?"":"s"}, ${j.sets.length} logged sets over ${sessions} day${sessions===1?"":"s"}, plus notes, bodyweight and extra exercises. Replace everything on this device with it?`,
       "Replace my data", () => { S = j; save(); PG.ex = null; rerender(); });
   };
   fr.readAsText(file);
@@ -10940,19 +12602,59 @@ const ACTIONS = {
   },
   circuit: el => go(`circuit/${el.dataset.id}/${el.dataset.day}/${slug(el.dataset.ex)}`),
   "save-circuit": el => {
-    const {day, name} = el.dataset, c = DATA.CIRCUITS[name], err = $("#cxerr"); let bad = false;
-    const rounds = c.rounds.map((round, ri) => round.map(([ex], i) => {
-      const inp = document.getElementById(`cx-${ri}-${i}`); if(!inp) return null;
-      const v = inp.value.trim(); if(!v) return null;
-      const r = parseR(v); if(r===null){ bad = true; return null; } return {ex, r, ci:i, tg:Number(inp.dataset.tg)};
-    }).filter(Boolean));
-    if(bad){ err.textContent = "Enter whole numbers only."; return; }
-    if(!rounds.some(r => r.length)){ err.textContent = "Fill in at least one exercise."; return; }
+    const {day, name} = el.dataset, err = $("#cxerr"), plan = circuitPlan(name, day), out = []; let bad = "";
+    const num = v => /^\d+$/.test(v) && Number(v)>0 && Number(v)<=100000 ? Number(v) : null;
+    stopCxTimer();
+    plan.rounds.forEach(f => f.b.items.forEach((it, i) => {
+      const k = f.ri+"-"+i, ri = document.getElementById("cx-"+k), wi = document.getElementById("cxw-"+k); if(!ri) return;
+      const rv = ri.value.trim(), wv = wi ? wi.value.trim() : "";
+      if(!rv && !wv) return;
+      const r = num(rv); if(r===null){ bad = "Enter whole numbers for reps, seconds and metres."; return; }
+      let w = 0; if(wi && wv!==""){ w = parseW(wv); if(w===null){ bad = "Enter a valid weight in kg."; return; } }
+      const t = plan.tg[f.ri+"|"+i]; out.push({ri: f.ri, ex: it.ex, r, w, ci: i, tg: t.r, tw: t.w});
+    }));
+    if(bad){ err.textContent = bad; return; }
+    if(!out.length){ err.textContent = "Fill in at least one exercise."; return; }
     S.sets = S.sets.filter(x => !(x.day===day && x.cname===name));
-    rounds.forEach((rows, ri) => { if(!rows.length) return; const grp = nextId();
-      rows.forEach(o => S.sets.push({id:nextId(), day, grp, kind:"circuit", ex:o.ex, w:0, r:o.r, cname:name, rd:ri, ci:o.ci, tg:o.tg})); });
+    [...new Set(out.map(o => o.ri))].forEach(ri => { const grp = nextId();
+      out.filter(o => o.ri===ri).forEach(o => S.sets.push({id:nextId(), day, grp, kind:"circuit", ex:o.ex, w:o.w, r:o.r, cname:name, rd:ri, ci:o.ci, tg:o.tg, tw:o.tw})); });
     save(); history.back();
   },
+  "cx-fill": () => $$("input[data-t]").forEach(i => { if(!i.value.trim()) i.value = i.dataset.t==="null" ? "" : fmt(Number(i.dataset.t)); }),
+  "cx-timer": el => {
+    const k = el.dataset.k, inp = document.getElementById("cx-"+k);
+    if(CXT && CXT.k===k){ stopCxTimer(); return; }
+    stopCxTimer();
+    const t0 = Date.now(); CXT = {k, iv: setInterval(() => { if(!inp.isConnected) return stopCxTimer(); inp.value = Math.floor((Date.now()-t0)/1000); }, 250)};
+    inp.value = 0; el.textContent = "■ Stop"; el.classList.add("on");
+  },
+  "try-open": () => $("#try-opts").classList.toggle("hidden"),
+  "try-circuit": el => go(`trycircuit/${el.dataset.id}/${el.dataset.day}`),
+  "try-workout": el => go(`tryworkout/${el.dataset.id}/${el.dataset.day}`),
+  "try-split": el => go(`tryworkout/${el.dataset.id}/${el.dataset.day}/${el.dataset.sid}`),
+  "try-add": el => {
+    const {day, kind} = el.dataset; let g;
+    if(kind==="circuit") g = {id:nextId(), name:el.dataset.name, from:"", exercises:[el.dataset.name]};
+    else { const sp = splitById(el.dataset.sid), p = sp.parts.find(x => String(x.id)===el.dataset.pid); g = {id:nextId(), name:p.name, from:sp.name, exercises:p.exercises.slice()}; }
+    (S.guest[day] = S.guest[day] || []).push(g); save(); history.go(-Number(el.dataset.back));
+  },
+  "del-guest": el => { const day = el.dataset.day; S.guest[day] = (S.guest[day]||[]).filter(g => g.id!==Number(el.dataset.gid)); if(!S.guest[day].length) delete S.guest[day]; save(); rerender(); },
+  "cb-new": () => { CB = {orig:null, name:"", type:"Full body", rest:60, desc:"", blocks:[newBlock()], err:""}; go("cbuild"); },
+  "cb-edit": el => { CB = Object.assign(JSON.parse(JSON.stringify(S.circuits[el.dataset.name])), {orig:el.dataset.name, name:el.dataset.name, err:""}); go("cbuild"); },
+  "cb-copy": el => { const n = el.dataset.name; let nm = n+" (my version)", k = 2; while(getCircuit(nm)) nm = `${n} (my version ${k++})`;
+    CB = Object.assign(JSON.parse(JSON.stringify(DATA.CIRCUITS[n])), {orig:null, name:nm, err:""}); go("cbuild"); },
+  "cb-del": el => { const n = el.dataset.name; ask(`Delete "${n}"? It's also taken out of any splits that use it. Your logged rounds are kept.`, "Delete circuit", () => {
+    delete S.circuits[n]; S.splits.forEach(sp => sp.parts.forEach(p => p.exercises = p.exercises.filter(e => e!==n))); save(); rerender(); }); },
+  "cb-addblock": () => { CB.blocks.push(newBlock()); rerender(); },
+  "cb-rmblock": el => { CB.blocks.splice(Number(el.dataset.bi), 1); rerender(); },
+  "cb-additem": el => { const bi = Number(el.dataset.bi), nm = canon(val("cb-own-"+bi).trim() || val("cb-lib-"+bi).trim());
+    if(!nm){ CB.err = "Choose an exercise or type one."; return rerender(); }
+    if(getCircuit(nm)){ CB.err = "A circuit can't contain another circuit."; return rerender(); }
+    CB.err = ""; rememberEx(nm); CB.blocks[bi].items.push(defaultItem(nm)); rerender(); },
+  "cb-rmitem": el => { CB.blocks[Number(el.dataset.bi)].items.splice(Number(el.dataset.i), 1); rerender(); },
+  "cb-mv": el => { const its = CB.blocks[Number(el.dataset.bi)].items, i = Number(el.dataset.i), j = i+Number(el.dataset.d);
+    if(j>=0 && j<its.length){ [its[i], its[j]] = [its[j], its[i]]; its.forEach(x => delete x.wSame); rerender(); } },
+  "cb-save": saveCircuit,
   "rest-timer": el => {
     if(REST) clearInterval(REST);
     let left = Number(el.dataset.s); el.textContent = left+" s";
@@ -11019,11 +12721,13 @@ document.addEventListener("click", e => {
 document.addEventListener("input", e => {
   if(e.target.dataset && e.target.dataset.sug) updateSug(e.target);
   if(e.target.dataset && e.target.dataset.nd==="name") ND.name = e.target.value;
+  if(e.target.dataset && e.target.dataset.cb && CB && e.target.type!=="checkbox" && e.target.tagName==="INPUT") cbSet(e.target.dataset.cb, e.target.value, e.target);
   const k = e.target.dataset && e.target.dataset.d;
   if(k && D && (k==="name"||k==="partName")) D[k] = e.target.value;
 });
 document.addEventListener("change", e => {
   const t = e.target, c = t.dataset && t.dataset.c, d = t.dataset && t.dataset.d;
+  if(t.dataset && t.dataset.cb && CB){ if(cbSet(t.dataset.cb, t.value, t)) rerender(); return; }
   if(c==="exfilter"){ const sel = document.getElementById(t.dataset.target); sel.innerHTML = `<option value="">Choose from the list…</option>` + exOptions(t.value); delete sel.dataset.all; return; }
   if(c==="ed-pname"){ const p = partOf(t), v = t.value.trim(); if(v){ p.name = v; save(); } else t.value = p.name; return; }
   if(c==="ed-week"){ partOf(t).week = WEEK_CHOICES[t.value]; save(); rerender(); return; }
