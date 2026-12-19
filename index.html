@@ -203,6 +203,18 @@ const DATA = {
     "inc": 2.5
    }
   ],
+  "Decline Dumbbell Press": [
+   "Chest",
+   [
+    "Hook your feet under the pads and lie back with the dumbbells held close to your chest.",
+    "Lower them to the sides of your lower chest, elbows about 45\u00b0 from your body.",
+    "Press up until the dumbbells are over your shoulders, without clanking them together.",
+    "Keep your shoulder blades pinched. Ask someone to pass you heavy dumbbells."
+   ],
+   {
+    "inc": 2
+   }
+  ],
   "Pec Deck": [
    "Chest",
    [
@@ -341,6 +353,55 @@ const DATA = {
     ]
    }
   ],
+  "45-Degree Dumbbell Raise": [
+   "Shoulders",
+   [
+    "Stand tall with a dumbbell in each hand, thumbs pointing forwards.",
+    "Raise your arms halfway between straight out to the side and straight in front, about 45\u00b0.",
+    "Keep a slight bend in your elbows and stop at shoulder height.",
+    "Keep your thumbs pointing up a little and your shoulders away from your ears.",
+    "Lower slowly - don't swing."
+   ],
+   {
+    "inc": 1,
+    "range": [
+     10,
+     15
+    ]
+   }
+  ],
+  "Dumbbell Front Raise": [
+   "Shoulders",
+   [
+    "Stand tall with the dumbbells in front of your thighs, palms facing you.",
+    "Raise straight in front of you to shoulder height with a slight bend in your elbows.",
+    "Squeeze your glutes and brace your abs so you don't lean back.",
+    "Lower slowly. You can do both arms together or one at a time."
+   ],
+   {
+    "inc": 1,
+    "range": [
+     10,
+     15
+    ]
+   }
+  ],
+  "Dumbbell Shrug": [
+   "Shoulders",
+   [
+    "Stand tall with a dumbbell at each side and your arms straight.",
+    "Lift your shoulders straight up towards your ears - don't roll them.",
+    "Hold the top for a second, then lower slowly to a full stretch.",
+    "Keep your elbows straight and your chin level."
+   ],
+   {
+    "inc": 2,
+    "range": [
+     10,
+     15
+    ]
+   }
+  ],
   "Cable Lateral Raise": [
    "Shoulders",
    [
@@ -376,7 +437,7 @@ const DATA = {
    [
     "Set the pulley at shoulder height and stand side-on, holding the handle in your far hand.",
     "Start with your arm across your body, then sweep it out and back in a wide arc.",
-    "Keep a soft bend in your elbow and lead with your elbow, not your hand.",
+    "Keep your arm almost straight, with the same slight elbow bend from start to finish. The movement comes from your shoulder.",
     "Pause and squeeze the back of your shoulder, then return slowly without letting the stack touch down."
    ],
    {
@@ -492,7 +553,25 @@ const DATA = {
     "Lower fully each rep, don't kip."
    ],
    {
-    "home": "Pull-up bar"
+    "home": "Pull-up bar",
+    "prog": "reps",
+    "step": 1,
+    "next": "Chin-Ups"
+   }
+  ],
+  "Chin-Ups": [
+   "Back",
+   [
+    "Grip the bar underhand, palms facing you, about shoulder width apart.",
+    "Start from a dead hang, then pull your shoulder blades down before you bend your arms.",
+    "Drive your elbows down and in towards your ribs until your chin is over the bar.",
+    "Lower all the way under control. Don't swing or kick.",
+    "Too hard? Loop a band over the bar and under your knee, or jump to the top and lower for 3-5 seconds."
+   ],
+   {
+    "home": "Pull-up bar",
+    "prog": "reps",
+    "step": 1
    }
   ],
   "Wide Grip Lat Pulldown": [
@@ -520,6 +599,22 @@ const DATA = {
     "Pull the handle to your belly button, squeezing shoulder blades together.",
     "Don't rock back and forth with your lower back.",
     "Let your shoulders stretch forward slightly on the return."
+   ],
+   {
+    "range": [
+     8,
+     12
+    ]
+   }
+  ],
+  "Single-Arm Cable Row": [
+   "Back",
+   [
+    "Sit tall with a single handle in one hand and the other hand resting on your thigh.",
+    "Let your shoulder reach forward at the start for a full stretch, without rounding your lower back.",
+    "Pull the handle to the side of your waist, driving your elbow back close to your body.",
+    "Keep your chest facing forward - don't twist to finish the rep.",
+    "Do all reps on your weaker side first, then match them on the other."
    ],
    {
     "range": [
@@ -608,6 +703,38 @@ const DATA = {
     "Use full range - arms fully straight at the bottom."
    ],
    {
+    "range": [
+     8,
+     12
+    ]
+   }
+  ],
+  "EZ-Bar Curl": [
+   "Biceps",
+   [
+    "Stand tall and grip the angled parts of the bar, hands about shoulder width.",
+    "Keep your elbows by your sides and curl the bar up in an arc.",
+    "Squeeze at the top, then lower for 2-3 seconds until your arms are straight.",
+    "Don't lean back or swing. If you have to, the weight is too heavy."
+   ],
+   {
+    "inc": 2.5,
+    "range": [
+     8,
+     12
+    ]
+   }
+  ],
+  "Narrow Grip Curl": [
+   "Biceps",
+   [
+    "Use an EZ bar or straight bar with your hands inside shoulder width.",
+    "Keep your elbows close to your sides, just in front of your ribs.",
+    "Curl up without letting your elbows drift forward, and squeeze at the top.",
+    "Lower slowly until your arms are straight. Use the EZ bar if your wrists ache."
+   ],
+   {
+    "inc": 2.5,
     "range": [
      8,
      12
@@ -704,6 +831,23 @@ const DATA = {
     "Keep your lower back and glutes in contact with the seat."
    ]
   ],
+  "Single-Leg Leg Press": [
+   "Legs",
+   [
+    "Put one foot in the middle of the platform and rest the other on the floor.",
+    "Start with about half of what you'd use for two legs, or a little less.",
+    "Lower until your knee is at about 90 degrees, keeping your hips level and flat on the seat.",
+    "Keep your knee in line with your toes - don't let it fall inwards.",
+    "Push through your whole foot and stop just short of locking your knee."
+   ],
+   {
+    "inc": 5,
+    "range": [
+     8,
+     12
+    ]
+   }
+  ],
   "Leg Curl": [
    "Legs",
    [
@@ -740,7 +884,8 @@ const DATA = {
     "Take a long enough stance that your front shin stays near vertical.",
     "Lean slightly forward to bias the glutes, upright for quads.",
     "Lower straight down; keep your front heel planted.",
-    "Keep your weight mostly on the front leg."
+    "Keep your weight mostly on the front leg.",
+    "Balance: set your feet hip-width apart, not in one line like a tightrope. Rest the top of your back foot lightly on the bench, fix your eyes on one spot ahead and brace your core. Still wobbly? Hold a rack with one hand or start without weights."
    ],
    {
     "range": [
@@ -803,6 +948,23 @@ const DATA = {
     "Use a slow, controlled tempo rather than heavy bounces."
    ],
    {
+    "range": [
+     10,
+     15
+    ]
+   }
+  ],
+  "Leg Press Calf Press": [
+   "Legs",
+   [
+    "Put the balls of your feet on the bottom edge of the platform, heels hanging off.",
+    "Keep your legs almost straight with a soft bend in your knees - don't lock them.",
+    "Leave the safety catches in place so the platform can't drop if your feet slip.",
+    "Let your toes come back towards you for a full stretch, then push through your big toes.",
+    "Pause for a beat at the top and bottom of every rep."
+   ],
+   {
+    "inc": 5,
     "range": [
      10,
      15
@@ -1562,6 +1724,20 @@ const DATA = {
     "warm": true
    }
   ],
+  "Hip Circles": [
+   "Warm-up",
+   [
+    "Stand with your feet just wider than your hips and your hands on your hips.",
+    "Push your hips forward, round to one side, back and round to the other side in one smooth circle.",
+    "Keep your shoulders roughly over your feet and your knees soft, so your hips do the moving.",
+    "Start small and make each circle a little bigger. Do all reps one way, then swap direction."
+   ],
+   {
+    "prog": "reps",
+    "step": 1,
+    "warm": true
+   }
+  ],
   "Thoracic Rotation": [
    "Warm-up",
    [
@@ -1569,6 +1745,21 @@ const DATA = {
     "Put one hand behind your head, elbow pointing out.",
     "Turn your upper back to bring that elbow down towards your other wrist, then rotate the other way to point the elbow up at the ceiling, following it with your eyes.",
     "Keep your hips still - the twist comes from the middle of your back. Do all reps one side, then swap."
+   ],
+   {
+    "prog": "reps",
+    "step": 1,
+    "warm": true
+   }
+  ],
+  "Thread the Needle": [
+   "Warm-up",
+   [
+    "Start on all fours, hands under your shoulders and knees under your hips.",
+    "Slide one arm underneath you, palm up, reaching as far across as you can. Let that shoulder drop towards the floor.",
+    "Then sweep the same arm out and up to the ceiling as high as you can, following your hand with your eyes.",
+    "Keep your hips still and over your knees, so the twist comes from your upper back.",
+    "Do 5 slow reps, then swap sides."
    ],
    {
     "prog": "reps",
@@ -1922,12 +2113,15 @@ const DATA = {
      "B",
      [
       "Pull-Ups",
-      "Single-Arm Dumbbell Row",
-      "Chest-Supported Row",
-      "Rear Delt Fly",
-      "Incline Dumbbell Curl",
-      "Preacher Curl"
-     ]
+      "Barbell Row",
+      "Single-Arm Cable Row",
+      "Cable Rear Delt Fly",
+      "Preacher Curl",
+      "Incline Dumbbell Curl"
+     ],
+     {
+      "Pull-Ups": "Chin-Ups"
+     }
     ],
     [
      "Legs B",
@@ -2186,6 +2380,72 @@ const DATA = {
       "Glute Bridge",
       "Pike Push-Up",
       "Plank"
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "4-Day Rolling Split",
+   "level": "Intermediate to advanced",
+   "desc": "Four workouts rolling over five training days a week. Each week picks up where the last one stopped, and the variation exercises change each time round.",
+   "roll": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "parts": [
+    [
+     "Chest & Triceps",
+     [],
+     "AB",
+     [
+      "Flat chest press variation",
+      "Incline press variation",
+      "Decline press variation",
+      "Pec Deck",
+      "Low Incline Close-Grip Dumbbell Press",
+      "Dumbbell Pullover"
+     ]
+    ],
+    [
+     "Back",
+     [],
+     "AB",
+     [
+      "Lat pulldown variation",
+      "Row variation 1",
+      "Landmine Row",
+      "Row variation 2",
+      "Dumbbell Pullover"
+     ]
+    ],
+    [
+     "Legs",
+     [],
+     "AB",
+     [
+      "Calf raise variation",
+      "Single-Leg Leg Press",
+      "Hack Squat",
+      "Leg Press Calf Press",
+      "Walking Lunge",
+      "Leg Extension",
+      "Leg Curl"
+     ]
+    ],
+    [
+     "Shoulders & Biceps",
+     [],
+     "AB",
+     [
+      "Shoulder press variation",
+      "Dumbbell raises (2 of 3)",
+      "Rear Delt Fly",
+      "Dumbbell Shrug",
+      "EZ-Bar Curl",
+      "Biceps curls (2 of 4)"
      ]
     ]
    ]
@@ -6701,210 +6961,371 @@ const DATA = {
    }
   },
   "cable_rear": {
-   "bones": [
-    [
-     "neck",
-     "hip"
-    ],
-    [
-     "lsh",
-     "rsh"
-    ],
-    [
-     "lsh",
-     "lel"
-    ],
-    [
-     "lel",
-     "lwr"
-    ],
-    [
-     "rsh",
-     "rel"
-    ],
-    [
-     "rel",
-     "rwr"
-    ],
-    [
-     "lhp",
-     "rhp"
-    ],
-    [
-     "lhp",
-     "lkn"
-    ],
-    [
-     "lkn",
-     "lan"
-    ],
-    [
-     "rhp",
-     "rkn"
-    ],
-    [
-     "rkn",
-     "ran"
-    ]
-   ],
-   "label": "Rear view",
-   "gear": [
-    "rwr"
-   ],
-   "cables": [
-    [
-     [
-      26,
-      32
+   "views": [
+    {
+     "bones": [
+      [
+       "neck",
+       "hip"
+      ],
+      [
+       "lsh",
+       "rsh"
+      ],
+      [
+       "lsh",
+       "lel"
+      ],
+      [
+       "lel",
+       "lwr"
+      ],
+      [
+       "rsh",
+       "rel"
+      ],
+      [
+       "rel",
+       "rwr"
+      ],
+      [
+       "lhp",
+       "rhp"
+      ],
+      [
+       "lhp",
+       "lkn"
+      ],
+      [
+       "lkn",
+       "lan"
+      ],
+      [
+       "rhp",
+       "rkn"
+      ],
+      [
+       "rkn",
+       "ran"
+      ]
      ],
-     "rwr"
-    ]
-   ],
-   "props": [
-    [
-     "orect",
-     8,
-     0,
-     22,
-     110
-    ],
-    [
-     "rect",
-     11,
-     84,
-     19,
-     106
-    ],
-    [
-     "circle",
-     26,
-     32
-    ]
-   ],
-   "start": {
-    "head": [
-     100,
-     18
-    ],
-    "neck": [
-     100,
-     30
-    ],
-    "hip": [
-     100,
-     66
-    ],
-    "lsh": [
-     86,
-     32
-    ],
-    "rsh": [
-     114,
-     32
-    ],
-    "lel": [
-     82,
-     50
-    ],
-    "lwr": [
-     80,
-     68
-    ],
-    "rel": [
-     97,
-     38
-    ],
-    "rwr": [
-     80,
-     36
-    ],
-    "lhp": [
-     93,
-     66
-    ],
-    "rhp": [
-     107,
-     66
-    ],
-    "lkn": [
-     92,
-     88
-    ],
-    "lan": [
-     90,
-     108
-    ],
-    "rkn": [
-     108,
-     88
-    ],
-    "ran": [
-     110,
-     108
-    ]
-   },
-   "end": {
-    "head": [
-     100,
-     18
-    ],
-    "neck": [
-     100,
-     30
-    ],
-    "hip": [
-     100,
-     66
-    ],
-    "lsh": [
-     86,
-     32
-    ],
-    "rsh": [
-     114,
-     32
-    ],
-    "lel": [
-     82,
-     50
-    ],
-    "lwr": [
-     80,
-     68
-    ],
-    "rel": [
-     131,
-     33
-    ],
-    "rwr": [
-     148,
-     35
-    ],
-    "lhp": [
-     93,
-     66
-    ],
-    "rhp": [
-     107,
-     66
-    ],
-    "lkn": [
-     92,
-     88
-    ],
-    "lan": [
-     90,
-     108
-    ],
-    "rkn": [
-     108,
-     88
-    ],
-    "ran": [
-     110,
-     108
-    ]
-   }
+     "label": "Rear view",
+     "gear": [
+      "rwr"
+     ],
+     "cables": [
+      [
+       [
+        26,
+        32
+       ],
+       "rwr"
+      ]
+     ],
+     "props": [
+      [
+       "orect",
+       8,
+       0,
+       22,
+       110
+      ],
+      [
+       "rect",
+       11,
+       84,
+       19,
+       106
+      ],
+      [
+       "circle",
+       26,
+       32
+      ]
+     ],
+     "start": {
+      "head": [
+       100,
+       18
+      ],
+      "neck": [
+       100,
+       30
+      ],
+      "hip": [
+       100,
+       66
+      ],
+      "lsh": [
+       86,
+       32
+      ],
+      "rsh": [
+       114,
+       32
+      ],
+      "lel": [
+       82,
+       50
+      ],
+      "lwr": [
+       80,
+       68
+      ],
+      "rel": [
+       97.5,
+       27.7
+      ],
+      "rwr": [
+       79.9,
+       24.5
+      ],
+      "lhp": [
+       93,
+       66
+      ],
+      "rhp": [
+       107,
+       66
+      ],
+      "lkn": [
+       92,
+       88
+      ],
+      "lan": [
+       90,
+       108
+      ],
+      "rkn": [
+       108,
+       88
+      ],
+      "ran": [
+       110,
+       108
+      ]
+     },
+     "end": {
+      "head": [
+       100,
+       18
+      ],
+      "neck": [
+       100,
+       30
+      ],
+      "hip": [
+       100,
+       66
+      ],
+      "lsh": [
+       86,
+       32
+      ],
+      "rsh": [
+       114,
+       32
+      ],
+      "lel": [
+       82,
+       50
+      ],
+      "lwr": [
+       80,
+       68
+      ],
+      "rel": [
+       132.6,
+       33.8
+      ],
+      "rwr": [
+       151.5,
+       34.4
+      ],
+      "lhp": [
+       93,
+       66
+      ],
+      "rhp": [
+       107,
+       66
+      ],
+      "lkn": [
+       92,
+       88
+      ],
+      "lan": [
+       90,
+       108
+      ],
+      "rkn": [
+       108,
+       88
+      ],
+      "ran": [
+       110,
+       108
+      ]
+     },
+     "sweep": {
+      "sh": "rsh",
+      "el": "rel",
+      "wr": "rwr",
+      "a0": 150,
+      "a1": -12,
+      "l1": 19,
+      "l2": 19,
+      "bend": 8,
+      "tilt": 0.45
+     }
+    },
+    {
+     "bones": [
+      [
+       "lsh",
+       "rsh"
+      ],
+      [
+       "lsh",
+       "lel"
+      ],
+      [
+       "lel",
+       "lwr"
+      ],
+      [
+       "rsh",
+       "rel"
+      ],
+      [
+       "rel",
+       "rwr"
+      ]
+     ],
+     "label": "Top view",
+     "ground": false,
+     "gear": [
+      "rwr"
+     ],
+     "cables": [
+      [
+       [
+        28,
+        50
+       ],
+       "rwr"
+      ]
+     ],
+     "props": [
+      [
+       "orect",
+       8,
+       36,
+       24,
+       64
+      ],
+      [
+       "rect",
+       11,
+       42,
+       21,
+       58
+      ],
+      [
+       "circle",
+       28,
+       50
+      ],
+      [
+       "line",
+       88,
+       66,
+       112,
+       66,
+       13
+      ],
+      [
+       "line",
+       100,
+       52,
+       100,
+       57,
+       3
+      ]
+     ],
+     "sweep": {
+      "sh": "rsh",
+      "el": "rel",
+      "wr": "rwr",
+      "a0": 150,
+      "a1": -12,
+      "l1": 19,
+      "l2": 19,
+      "bend": 8,
+      "tilt": 1
+     },
+     "start": {
+      "head": [
+       100,
+       66
+      ],
+      "lsh": [
+       84,
+       66
+      ],
+      "rsh": [
+       116,
+       66
+      ],
+      "lel": [
+       76,
+       76
+      ],
+      "lwr": [
+       86,
+       78
+      ],
+      "rel": [
+       99.5,
+       56.5
+      ],
+      "rwr": [
+       81.9,
+       49.4
+      ]
+     },
+     "end": {
+      "head": [
+       100,
+       66
+      ],
+      "lsh": [
+       84,
+       66
+      ],
+      "rsh": [
+       116,
+       66
+      ],
+      "lel": [
+       76,
+       76
+      ],
+      "lwr": [
+       86,
+       78
+      ],
+      "rel": [
+       134.6,
+       70.0
+      ],
+      "rwr": [
+       153.5,
+       71.3
+      ]
+     }
+    }
+   ]
   },
   "incline_curl": {
    "bones": [
@@ -15986,6 +16407,2402 @@ const DATA = {
      50
     ]
    }
+  },
+  "bulgarian": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "hip",
+     "knee2"
+    ],
+    [
+     "knee2",
+     "ankle2"
+    ],
+    [
+     "ankle2",
+     "toe2"
+    ]
+   ],
+   "root": "hip",
+   "ik": [
+    [
+     "hip",
+     "knee",
+     "ankle"
+    ],
+    [
+     "hip",
+     "knee2",
+     "ankle2"
+    ]
+   ],
+   "gear": [
+    "wrist"
+   ],
+   "props": [
+    [
+     "rect",
+     28,
+     82,
+     64,
+     88
+    ],
+    [
+     "line",
+     33,
+     88,
+     33,
+     110,
+     3
+    ],
+    [
+     "line",
+     59,
+     88,
+     59,
+     110,
+     3
+    ]
+   ],
+   "start": {
+    "head": [
+     102,
+     14
+    ],
+    "neck": [
+     101,
+     27
+    ],
+    "hip": [
+     98,
+     62
+    ],
+    "knee": [
+     116.9,
+     81.9
+    ],
+    "ankle": [
+     124,
+     108
+    ],
+    "toe": [
+     135,
+     108
+    ],
+    "knee2": [
+     84.1,
+     85.1
+    ],
+    "ankle2": [
+     56,
+     78
+    ],
+    "toe2": [
+     47,
+     80
+    ],
+    "elbow": [
+     101,
+     45
+    ],
+    "wrist": [
+     101,
+     63
+    ]
+   },
+   "end": {
+    "head": [
+     104,
+     37
+    ],
+    "neck": [
+     101,
+     49
+    ],
+    "hip": [
+     93,
+     83
+    ],
+    "knee": [
+     120.4,
+     81.2
+    ],
+    "ankle": [
+     124,
+     108
+    ],
+    "toe": [
+     135,
+     108
+    ],
+    "knee2": [
+     73.2,
+     101.4
+    ],
+    "ankle2": [
+     56,
+     78
+    ],
+    "toe2": [
+     47,
+     80
+    ],
+    "elbow": [
+     101,
+     67
+    ],
+    "wrist": [
+     101,
+     85
+    ]
+   }
+  },
+  "db_row": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "hip",
+     "knee2"
+    ],
+    [
+     "knee2",
+     "ankle2"
+    ],
+    [
+     "ankle2",
+     "toe2"
+    ],
+    [
+     "neck",
+     "elbow2"
+    ],
+    [
+     "elbow2",
+     "wrist2"
+    ]
+   ],
+   "gear": [
+    "wrist"
+   ],
+   "props": [
+    [
+     "rect",
+     50,
+     82,
+     148,
+     88
+    ],
+    [
+     "line",
+     58,
+     88,
+     58,
+     110,
+     3
+    ],
+    [
+     "line",
+     140,
+     88,
+     140,
+     110,
+     3
+    ]
+   ],
+   "start": {
+    "head": [
+     131,
+     44
+    ],
+    "neck": [
+     119,
+     50
+    ],
+    "hip": [
+     80,
+     56
+    ],
+    "knee": [
+     76,
+     83
+    ],
+    "ankle": [
+     72,
+     108
+    ],
+    "toe": [
+     82,
+     108
+    ],
+    "knee2": [
+     86,
+     78
+    ],
+    "ankle2": [
+     63,
+     78
+    ],
+    "toe2": [
+     56,
+     79
+    ],
+    "elbow2": [
+     128,
+     64
+    ],
+    "wrist2": [
+     132,
+     79
+    ],
+    "elbow": [
+     114,
+     69
+    ],
+    "wrist": [
+     112,
+     89
+    ]
+   },
+   "end": {
+    "head": [
+     131,
+     44
+    ],
+    "neck": [
+     119,
+     50
+    ],
+    "hip": [
+     80,
+     56
+    ],
+    "knee": [
+     76,
+     83
+    ],
+    "ankle": [
+     72,
+     108
+    ],
+    "toe": [
+     82,
+     108
+    ],
+    "knee2": [
+     86,
+     78
+    ],
+    "ankle2": [
+     63,
+     78
+    ],
+    "toe2": [
+     56,
+     79
+    ],
+    "elbow2": [
+     128,
+     64
+    ],
+    "wrist2": [
+     132,
+     79
+    ],
+    "elbow": [
+     100,
+     44
+    ],
+    "wrist": [
+     99,
+     64
+    ]
+   }
+  },
+  "chinup": {
+   "views": [
+    {
+     "label": "Side",
+     "bones": [
+      [
+       "neck",
+       "hip"
+      ],
+      [
+       "neck",
+       "elbow"
+      ],
+      [
+       "elbow",
+       "wrist"
+      ],
+      [
+       "hip",
+       "knee"
+      ],
+      [
+       "knee",
+       "ankle"
+      ],
+      [
+       "ankle",
+       "toe"
+      ]
+     ],
+     "ground": false,
+     "ik": [
+      [
+       "neck",
+       "elbow",
+       "wrist"
+      ]
+     ],
+     "props": [
+      [
+       "circle",
+       114,
+       20,
+       4
+      ]
+     ],
+     "start": {
+      "head": [
+       104,
+       42
+      ],
+      "neck": [
+       102,
+       54
+      ],
+      "hip": [
+       98,
+       88
+      ],
+      "knee": [
+       102,
+       106
+      ],
+      "ankle": [
+       86,
+       113
+      ],
+      "toe": [
+       80,
+       116
+      ],
+      "elbow": [
+       110,
+       37.5
+      ],
+      "wrist": [
+       114,
+       20
+      ]
+     },
+     "end": {
+      "head": [
+       104,
+       10
+      ],
+      "neck": [
+       101,
+       23
+      ],
+      "hip": [
+       95,
+       57
+      ],
+      "knee": [
+       100,
+       75
+      ],
+      "ankle": [
+       84,
+       82
+      ],
+      "toe": [
+       78,
+       85
+      ],
+      "elbow": [
+       113,
+       38
+      ],
+      "wrist": [
+       114,
+       20
+      ]
+     }
+    },
+    {
+     "bones": [
+      [
+       "neck",
+       "hip"
+      ],
+      [
+       "lsh",
+       "rsh"
+      ],
+      [
+       "lsh",
+       "lel"
+      ],
+      [
+       "lel",
+       "lwr"
+      ],
+      [
+       "rsh",
+       "rel"
+      ],
+      [
+       "rel",
+       "rwr"
+      ],
+      [
+       "lhp",
+       "rhp"
+      ],
+      [
+       "lhp",
+       "lkn"
+      ],
+      [
+       "lkn",
+       "lan"
+      ],
+      [
+       "rhp",
+       "rkn"
+      ],
+      [
+       "rkn",
+       "ran"
+      ]
+     ],
+     "ground": false,
+     "props": [
+      [
+       "line",
+       60,
+       6,
+       140,
+       6
+      ]
+     ],
+     "start": {
+      "head": [
+       100,
+       26
+      ],
+      "neck": [
+       100,
+       38
+      ],
+      "hip": [
+       100,
+       72
+      ],
+      "lsh": [
+       87,
+       40
+      ],
+      "rsh": [
+       113,
+       40
+      ],
+      "lel": [
+       87,
+       24
+      ],
+      "lwr": [
+       88,
+       8
+      ],
+      "rel": [
+       113,
+       24
+      ],
+      "rwr": [
+       112,
+       8
+      ],
+      "lhp": [
+       94,
+       72
+      ],
+      "rhp": [
+       106,
+       72
+      ],
+      "lkn": [
+       94,
+       92
+      ],
+      "lan": [
+       94,
+       110
+      ],
+      "rkn": [
+       106,
+       92
+      ],
+      "ran": [
+       106,
+       110
+      ]
+     },
+     "end": {
+      "head": [
+       100,
+       12
+      ],
+      "neck": [
+       100,
+       24
+      ],
+      "hip": [
+       100,
+       58
+      ],
+      "lsh": [
+       87,
+       26
+      ],
+      "rsh": [
+       113,
+       26
+      ],
+      "lel": [
+       85,
+       40
+      ],
+      "lwr": [
+       88,
+       8
+      ],
+      "rel": [
+       115,
+       40
+      ],
+      "rwr": [
+       112,
+       8
+      ],
+      "lhp": [
+       94,
+       58
+      ],
+      "rhp": [
+       106,
+       58
+      ],
+      "lkn": [
+       94,
+       78
+      ],
+      "lan": [
+       94,
+       96
+      ],
+      "rkn": [
+       106,
+       78
+      ],
+      "ran": [
+       106,
+       96
+      ]
+     },
+     "lerp": true,
+     "label": "Front"
+    }
+   ]
+  },
+  "seatrow_single": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "neck",
+     "elbow2"
+    ],
+    [
+     "elbow2",
+     "wrist2"
+    ]
+   ],
+   "props": [
+    [
+     "rect",
+     52,
+     88,
+     86,
+     94
+    ],
+    [
+     "line",
+     112,
+     76,
+     112,
+     108
+    ],
+    [
+     "orect",
+     124,
+     40,
+     138,
+     110
+    ],
+    [
+     "rect",
+     127,
+     84,
+     135,
+     106
+    ],
+    [
+     "circle",
+     122,
+     72
+    ]
+   ],
+   "start": {
+    "head": [
+     70,
+     38
+    ],
+    "neck": [
+     70,
+     50
+    ],
+    "hip": [
+     68,
+     84
+    ],
+    "knee": [
+     98,
+     80
+    ],
+    "ankle": [
+     108,
+     104
+    ],
+    "toe": [
+     118,
+     104
+    ],
+    "elbow": [
+     88,
+     56
+    ],
+    "wrist": [
+     107,
+     61
+    ],
+    "elbow2": [
+     78,
+     68
+    ],
+    "wrist2": [
+     95,
+     77
+    ]
+   },
+   "end": {
+    "head": [
+     70,
+     38
+    ],
+    "neck": [
+     70,
+     50
+    ],
+    "hip": [
+     68,
+     84
+    ],
+    "knee": [
+     98,
+     80
+    ],
+    "ankle": [
+     108,
+     104
+    ],
+    "toe": [
+     118,
+     104
+    ],
+    "elbow": [
+     54,
+     60
+    ],
+    "wrist": [
+     73,
+     66
+    ],
+    "elbow2": [
+     78,
+     68
+    ],
+    "wrist2": [
+     95,
+     77
+    ]
+   },
+   "gear": [
+    "wrist"
+   ],
+   "cables": [
+    [
+     [
+      122,
+      72
+     ],
+     "wrist"
+    ]
+   ]
+  },
+  "hip_circles": {
+   "label": "Front",
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "lsh",
+     "rsh"
+    ],
+    [
+     "lsh",
+     "lel"
+    ],
+    [
+     "lel",
+     "lwr"
+    ],
+    [
+     "rsh",
+     "rel"
+    ],
+    [
+     "rel",
+     "rwr"
+    ],
+    [
+     "lhp",
+     "rhp"
+    ],
+    [
+     "lhp",
+     "lkn"
+    ],
+    [
+     "lkn",
+     "lan"
+    ],
+    [
+     "rhp",
+     "rkn"
+    ],
+    [
+     "rkn",
+     "ran"
+    ]
+   ],
+   "lerp": true,
+   "orbit": {
+    "hip": 4,
+    "lhp": 4,
+    "rhp": 4,
+    "lwr": 4,
+    "rwr": 4,
+    "lel": 2,
+    "rel": 2,
+    "lkn": 1.5,
+    "rkn": 1.5
+   },
+   "trace": [
+    "hip"
+   ],
+   "start": {
+    "head": [
+     102.8,
+     18
+    ],
+    "neck": [
+     102.8,
+     30
+    ],
+    "hip": [
+     89,
+     66
+    ],
+    "lsh": [
+     88.8,
+     32
+    ],
+    "rsh": [
+     116.8,
+     32
+    ],
+    "lel": [
+     60.3,
+     48
+    ],
+    "lwr": [
+     80,
+     62
+    ],
+    "rel": [
+     124.3,
+     48
+    ],
+    "rwr": [
+     98,
+     62
+    ],
+    "lhp": [
+     82,
+     66
+    ],
+    "rhp": [
+     96,
+     66
+    ],
+    "lkn": [
+     83.0,
+     88
+    ],
+    "lan": [
+     84,
+     108
+    ],
+    "rkn": [
+     107.0,
+     88
+    ],
+    "ran": [
+     116,
+     108
+    ]
+   },
+   "end": {
+    "head": [
+     97.2,
+     18
+    ],
+    "neck": [
+     97.2,
+     30
+    ],
+    "hip": [
+     111,
+     66
+    ],
+    "lsh": [
+     83.2,
+     32
+    ],
+    "rsh": [
+     111.2,
+     32
+    ],
+    "lel": [
+     75.7,
+     48
+    ],
+    "lwr": [
+     102,
+     62
+    ],
+    "rel": [
+     139.7,
+     48
+    ],
+    "rwr": [
+     120,
+     62
+    ],
+    "lhp": [
+     104,
+     66
+    ],
+    "rhp": [
+     118,
+     66
+    ],
+    "lkn": [
+     93.0,
+     88
+    ],
+    "lan": [
+     84,
+     108
+    ],
+    "rkn": [
+     117.0,
+     88
+    ],
+    "ran": [
+     116,
+     108
+    ]
+   }
+  },
+  "thread_needle": {
+   "views": [
+    {
+     "label": "Front",
+     "bones": [
+      [
+       "lsh",
+       "rsh"
+      ],
+      [
+       "lsh",
+       "lel"
+      ],
+      [
+       "lel",
+       "lwr"
+      ],
+      [
+       "rsh",
+       "rel"
+      ],
+      [
+       "rel",
+       "rwr"
+      ]
+     ],
+     "tuck": {
+      "sh": "rsh",
+      "el": "rel",
+      "wr": "rwr",
+      "k": 0.46
+     },
+     "props": [
+      [
+       "line",
+       91,
+       72,
+       90,
+       108,
+       5
+      ],
+      [
+       "line",
+       107,
+       72,
+       108,
+       108,
+       5
+      ],
+      [
+       "line",
+       91,
+       72,
+       107,
+       72,
+       7
+      ]
+     ],
+     "long": [
+      "rel",
+      "rwr"
+     ],
+     "root": "lwr",
+     "trace": [
+      "rwr"
+     ],
+     "start": {
+      "head": [
+       104,
+       84
+      ],
+      "lsh": [
+       84,
+       72
+      ],
+      "rsh": [
+       112,
+       84
+      ],
+      "lel": [
+       80,
+       90
+      ],
+      "lwr": [
+       82,
+       108
+      ],
+      "rel": [
+       92,
+       95
+      ],
+      "rwr": [
+       72,
+       103
+      ]
+     },
+     "end": {
+      "head": [
+       104,
+       66
+      ],
+      "lsh": [
+       84,
+       74
+      ],
+      "rsh": [
+       110,
+       60
+      ],
+      "lel": [
+       82,
+       91
+      ],
+      "lwr": [
+       82,
+       108
+      ],
+      "rel": [
+       119,
+       40
+      ],
+      "rwr": [
+       126,
+       20
+      ]
+     }
+    },
+    {
+     "label": "Side",
+     "bones": [
+      [
+       "neck",
+       "hip"
+      ],
+      [
+       "neck",
+       "elbow"
+      ],
+      [
+       "elbow",
+       "wrist"
+      ],
+      [
+       "hip",
+       "knee"
+      ],
+      [
+       "knee",
+       "ankle"
+      ],
+      [
+       "ankle",
+       "toe"
+      ],
+      [
+       "neck",
+       "elbow2"
+      ],
+      [
+       "elbow2",
+       "wrist2"
+      ]
+     ],
+     "lerp": true,
+     "trace": [
+      "wrist2"
+     ],
+     "start": {
+      "head": [
+       133,
+       88
+      ],
+      "neck": [
+       121,
+       82
+      ],
+      "hip": [
+       84,
+       86
+      ],
+      "knee": [
+       84,
+       106
+      ],
+      "ankle": [
+       62,
+       106
+      ],
+      "toe": [
+       58,
+       104
+      ],
+      "elbow": [
+       126,
+       95
+      ],
+      "wrist": [
+       122,
+       108
+      ],
+      "elbow2": [
+       108,
+       95
+      ],
+      "wrist2": [
+       92,
+       104
+      ]
+     },
+     "end": {
+      "head": [
+       131,
+       64
+      ],
+      "neck": [
+       121,
+       74
+      ],
+      "hip": [
+       84,
+       86
+      ],
+      "knee": [
+       84,
+       106
+      ],
+      "ankle": [
+       62,
+       106
+      ],
+      "toe": [
+       58,
+       104
+      ],
+      "elbow": [
+       122,
+       92
+      ],
+      "wrist": [
+       122,
+       108
+      ],
+      "elbow2": [
+       120,
+       54
+      ],
+      "wrist2": [
+       120,
+       34
+      ]
+     }
+    }
+   ]
+  },
+  "legpress_single": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "hip",
+     "knee2"
+    ],
+    [
+     "knee2",
+     "ankle2"
+    ],
+    [
+     "ankle2",
+     "toe2"
+    ]
+   ],
+   "root": "hip",
+   "ik": [
+    [
+     "hip",
+     "knee",
+     "ankle"
+    ]
+   ],
+   "gear": [
+    "ankle"
+   ],
+   "props": [
+    [
+     "line",
+     32,
+     62,
+     64,
+     96,
+     5
+    ],
+    [
+     "line",
+     62,
+     96,
+     84,
+     96,
+     5
+    ],
+    [
+     "line",
+     84,
+     86,
+     140,
+     30,
+     3
+    ],
+    [
+     "line",
+     92,
+     78,
+     92,
+     110,
+     3
+    ],
+    [
+     "line",
+     122,
+     48,
+     122,
+     110,
+     3
+    ]
+   ],
+   "links": [
+    {
+     "a": "ankle",
+     "oa": [
+      -6.4,
+      -10.6
+     ],
+     "b": "ankle",
+     "ob": [
+      10.6,
+      6.4
+     ],
+     "w": 4,
+     "c": "var(--prop2)"
+    },
+    {
+     "a": "ankle",
+     "oa": [
+      1.5,
+      -11.3
+     ],
+     "b": "ankle",
+     "ob": [
+      11.3,
+      -1.5
+     ],
+     "w": 9,
+     "c": "var(--prop)"
+    }
+   ],
+   "start": {
+    "head": [
+     35,
+     59
+    ],
+    "neck": [
+     42,
+     66
+    ],
+    "hip": [
+     66,
+     90
+    ],
+    "knee": [
+     61,
+     62.5
+    ],
+    "ankle": [
+     88.6,
+     67.4
+    ],
+    "toe": [
+     82.2,
+     61
+    ],
+    "elbow": [
+     52,
+     80
+    ],
+    "wrist": [
+     64,
+     94
+    ],
+    "knee2": [
+     90,
+     83
+    ],
+    "ankle2": [
+     98,
+     108
+    ],
+    "toe2": [
+     108,
+     108
+    ]
+   },
+   "end": {
+    "head": [
+     35,
+     59
+    ],
+    "neck": [
+     42,
+     66
+    ],
+    "hip": [
+     66,
+     90
+    ],
+    "knee": [
+     77,
+     64.2
+    ],
+    "ankle": [
+     102.8,
+     53.2
+    ],
+    "toe": [
+     96.4,
+     46.8
+    ],
+    "elbow": [
+     52,
+     80
+    ],
+    "wrist": [
+     64,
+     94
+    ],
+    "knee2": [
+     90,
+     83
+    ],
+    "ankle2": [
+     98,
+     108
+    ],
+    "toe2": [
+     108,
+     108
+    ]
+   }
+  },
+  "legpress_calf": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "root": "hip",
+   "props": [
+    [
+     "line",
+     32,
+     62,
+     64,
+     96,
+     5
+    ],
+    [
+     "line",
+     62,
+     96,
+     84,
+     96,
+     5
+    ],
+    [
+     "line",
+     84,
+     86,
+     140,
+     30,
+     3
+    ],
+    [
+     "line",
+     92,
+     78,
+     92,
+     110,
+     3
+    ],
+    [
+     "line",
+     122,
+     48,
+     122,
+     110,
+     3
+    ]
+   ],
+   "links": [
+    {
+     "a": "toe",
+     "oa": [
+      -5,
+      -7
+     ],
+     "b": "toe",
+     "ob": [
+      14,
+      12
+     ],
+     "w": 4,
+     "c": "var(--prop2)"
+    },
+    {
+     "a": "toe",
+     "oa": [
+      1,
+      -12
+     ],
+     "b": "toe",
+     "ob": [
+      20,
+      7
+     ],
+     "w": 9,
+     "c": "var(--prop)"
+    }
+   ],
+   "start": {
+    "head": [
+     35,
+     59
+    ],
+    "neck": [
+     42,
+     66
+    ],
+    "hip": [
+     66,
+     90
+    ],
+    "knee": [
+     84.5,
+     70
+    ],
+    "ankle": [
+     103,
+     53
+    ],
+    "toe": [
+     93.8,
+     45.2
+    ],
+    "elbow": [
+     52,
+     80
+    ],
+    "wrist": [
+     64,
+     94
+    ]
+   },
+   "end": {
+    "head": [
+     35,
+     59
+    ],
+    "neck": [
+     42,
+     66
+    ],
+    "hip": [
+     66,
+     90
+    ],
+    "knee": [
+     84.5,
+     70
+    ],
+    "ankle": [
+     103,
+     53
+    ],
+    "toe": [
+     101.9,
+     40.6
+    ],
+    "elbow": [
+     52,
+     80
+    ],
+    "wrist": [
+     64,
+     94
+    ]
+   }
+  },
+  "raise45": {
+   "views": [
+    {
+     "label": "Front",
+     "bones": [
+      [
+       "neck",
+       "hip"
+      ],
+      [
+       "lsh",
+       "rsh"
+      ],
+      [
+       "lsh",
+       "lel"
+      ],
+      [
+       "lel",
+       "lwr"
+      ],
+      [
+       "rsh",
+       "rel"
+      ],
+      [
+       "rel",
+       "rwr"
+      ],
+      [
+       "lhp",
+       "rhp"
+      ],
+      [
+       "lhp",
+       "lkn"
+      ],
+      [
+       "lkn",
+       "lan"
+      ],
+      [
+       "rhp",
+       "rkn"
+      ],
+      [
+       "rkn",
+       "ran"
+      ]
+     ],
+     "gear": [
+      "lwr",
+      "rwr"
+     ],
+     "start": {
+      "head": [
+       100,
+       18
+      ],
+      "neck": [
+       100,
+       30
+      ],
+      "hip": [
+       100,
+       66
+      ],
+      "lsh": [
+       86,
+       32
+      ],
+      "rsh": [
+       114,
+       32
+      ],
+      "lel": [
+       82,
+       50
+      ],
+      "lwr": [
+       80,
+       68
+      ],
+      "rel": [
+       118,
+       50
+      ],
+      "rwr": [
+       120,
+       68
+      ],
+      "lhp": [
+       93,
+       66
+      ],
+      "rhp": [
+       107,
+       66
+      ],
+      "lkn": [
+       92,
+       88
+      ],
+      "lan": [
+       90,
+       108
+      ],
+      "rkn": [
+       108,
+       88
+      ],
+      "ran": [
+       110,
+       108
+      ]
+     },
+     "end": {
+      "head": [
+       100,
+       18
+      ],
+      "neck": [
+       100,
+       30
+      ],
+      "hip": [
+       100,
+       66
+      ],
+      "lsh": [
+       86,
+       32
+      ],
+      "rsh": [
+       114,
+       32
+      ],
+      "lel": [
+       73,
+       34
+      ],
+      "lwr": [
+       59,
+       34
+      ],
+      "rel": [
+       127,
+       34
+      ],
+      "rwr": [
+       141,
+       34
+      ],
+      "lhp": [
+       93,
+       66
+      ],
+      "rhp": [
+       107,
+       66
+      ],
+      "lkn": [
+       92,
+       88
+      ],
+      "lan": [
+       90,
+       108
+      ],
+      "rkn": [
+       108,
+       88
+      ],
+      "ran": [
+       110,
+       108
+      ]
+     }
+    },
+    {
+     "label": "Top view",
+     "bones": [
+      [
+       "lsh",
+       "rsh"
+      ],
+      [
+       "lsh",
+       "lel"
+      ],
+      [
+       "lel",
+       "lwr"
+      ],
+      [
+       "rsh",
+       "rel"
+      ],
+      [
+       "rel",
+       "rwr"
+      ]
+     ],
+     "ground": false,
+     "lerp": true,
+     "gear": [
+      "lwr",
+      "rwr"
+     ],
+     "props": [
+      [
+       "line",
+       88,
+       78,
+       112,
+       78,
+       13
+      ],
+      [
+       "line",
+       100,
+       64,
+       100,
+       69,
+       3
+      ]
+     ],
+     "start": {
+      "head": [
+       100,
+       78
+      ],
+      "lsh": [
+       84,
+       78
+      ],
+      "rsh": [
+       116,
+       78
+      ],
+      "lel": [
+       80,
+       77
+      ],
+      "lwr": [
+       79,
+       75
+      ],
+      "rel": [
+       120,
+       77
+      ],
+      "rwr": [
+       121,
+       75
+      ]
+     },
+     "end": {
+      "head": [
+       100,
+       78
+      ],
+      "lsh": [
+       84,
+       78
+      ],
+      "rsh": [
+       116,
+       78
+      ],
+      "lel": [
+       70,
+       64
+      ],
+      "lwr": [
+       56,
+       50
+      ],
+      "rel": [
+       130,
+       64
+      ],
+      "rwr": [
+       144,
+       50
+      ]
+     }
+    }
+   ]
+  },
+  "front_raise": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "start": {
+    "head": [
+     100,
+     22
+    ],
+    "neck": [
+     100,
+     34
+    ],
+    "hip": [
+     100,
+     70
+    ],
+    "knee": [
+     102,
+     90
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     112,
+     108
+    ],
+    "elbow": [
+     100,
+     54
+    ],
+    "wrist": [
+     100,
+     72
+    ]
+   },
+   "end": {
+    "head": [
+     100,
+     22
+    ],
+    "neck": [
+     100,
+     34
+    ],
+    "hip": [
+     100,
+     70
+    ],
+    "knee": [
+     102,
+     90
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     112,
+     108
+    ],
+    "elbow": [
+     119,
+     37
+    ],
+    "wrist": [
+     137,
+     36
+    ]
+   },
+   "gear": [
+    "wrist"
+   ]
+  },
+  "shrug": {
+   "label": "Front",
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "lsh",
+     "rsh"
+    ],
+    [
+     "lsh",
+     "lel"
+    ],
+    [
+     "lel",
+     "lwr"
+    ],
+    [
+     "rsh",
+     "rel"
+    ],
+    [
+     "rel",
+     "rwr"
+    ],
+    [
+     "lhp",
+     "rhp"
+    ],
+    [
+     "lhp",
+     "lkn"
+    ],
+    [
+     "lkn",
+     "lan"
+    ],
+    [
+     "rhp",
+     "rkn"
+    ],
+    [
+     "rkn",
+     "ran"
+    ]
+   ],
+   "lerp": true,
+   "gear": [
+    "lwr",
+    "rwr"
+   ],
+   "start": {
+    "head": [
+     100,
+     18
+    ],
+    "neck": [
+     100,
+     30
+    ],
+    "hip": [
+     100,
+     66
+    ],
+    "lsh": [
+     86,
+     32
+    ],
+    "rsh": [
+     114,
+     32
+    ],
+    "lel": [
+     82,
+     50
+    ],
+    "lwr": [
+     80,
+     68
+    ],
+    "rel": [
+     118,
+     50
+    ],
+    "rwr": [
+     120,
+     68
+    ],
+    "lhp": [
+     93,
+     66
+    ],
+    "rhp": [
+     107,
+     66
+    ],
+    "lkn": [
+     92,
+     88
+    ],
+    "lan": [
+     90,
+     108
+    ],
+    "rkn": [
+     108,
+     88
+    ],
+    "ran": [
+     110,
+     108
+    ]
+   },
+   "end": {
+    "head": [
+     100,
+     18
+    ],
+    "neck": [
+     100,
+     30
+    ],
+    "hip": [
+     100,
+     66
+    ],
+    "lsh": [
+     86,
+     24
+    ],
+    "rsh": [
+     114,
+     24
+    ],
+    "lel": [
+     82,
+     42
+    ],
+    "lwr": [
+     80,
+     60
+    ],
+    "rel": [
+     118,
+     42
+    ],
+    "rwr": [
+     120,
+     60
+    ],
+    "lhp": [
+     93,
+     66
+    ],
+    "rhp": [
+     107,
+     66
+    ],
+    "lkn": [
+     92,
+     88
+    ],
+    "lan": [
+     90,
+     108
+    ],
+    "rkn": [
+     108,
+     88
+    ],
+    "ran": [
+     110,
+     108
+    ]
+   }
+  },
+  "curl_narrow": {
+   "label": "Front",
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "lsh",
+     "rsh"
+    ],
+    [
+     "lsh",
+     "lel"
+    ],
+    [
+     "lel",
+     "lwr"
+    ],
+    [
+     "rsh",
+     "rel"
+    ],
+    [
+     "rel",
+     "rwr"
+    ],
+    [
+     "lhp",
+     "rhp"
+    ],
+    [
+     "lhp",
+     "lkn"
+    ],
+    [
+     "lkn",
+     "lan"
+    ],
+    [
+     "rhp",
+     "rkn"
+    ],
+    [
+     "rkn",
+     "ran"
+    ]
+   ],
+   "lerp": true,
+   "bar": [
+    "lwr",
+    "rwr"
+   ],
+   "start": {
+    "head": [
+     100,
+     18
+    ],
+    "neck": [
+     100,
+     30
+    ],
+    "hip": [
+     100,
+     66
+    ],
+    "lsh": [
+     86,
+     32
+    ],
+    "rsh": [
+     114,
+     32
+    ],
+    "lel": [
+     84,
+     51
+    ],
+    "lwr": [
+     93,
+     68
+    ],
+    "rel": [
+     116,
+     51
+    ],
+    "rwr": [
+     107,
+     68
+    ],
+    "lhp": [
+     93,
+     66
+    ],
+    "rhp": [
+     107,
+     66
+    ],
+    "lkn": [
+     92,
+     88
+    ],
+    "lan": [
+     90,
+     108
+    ],
+    "rkn": [
+     108,
+     88
+    ],
+    "ran": [
+     110,
+     108
+    ]
+   },
+   "end": {
+    "head": [
+     100,
+     18
+    ],
+    "neck": [
+     100,
+     30
+    ],
+    "hip": [
+     100,
+     66
+    ],
+    "lsh": [
+     86,
+     32
+    ],
+    "rsh": [
+     114,
+     32
+    ],
+    "lel": [
+     84,
+     51
+    ],
+    "lwr": [
+     94,
+     38
+    ],
+    "rel": [
+     116,
+     51
+    ],
+    "rwr": [
+     106,
+     38
+    ],
+    "lhp": [
+     93,
+     66
+    ],
+    "rhp": [
+     107,
+     66
+    ],
+    "lkn": [
+     92,
+     88
+    ],
+    "lan": [
+     90,
+     108
+    ],
+    "rkn": [
+     108,
+     88
+    ],
+    "ran": [
+     110,
+     108
+    ]
+   }
   }
  },
  "ART_MAP": {
@@ -16007,7 +18824,7 @@ const DATA = {
   "Overhead Triceps Extension": "ohtri_cable",
   "Skull Crushers": "skull",
   "Barbell Row": "row",
-  "Single-Arm Dumbbell Row": "row",
+  "Single-Arm Dumbbell Row": "db_row",
   "Chest-Supported Row": "chest_row",
   "Pull-Ups": "pullup",
   "Seated Cable Row": "seatrow",
@@ -16023,7 +18840,7 @@ const DATA = {
   "Leg Press": "legpress",
   "Leg Curl": "legcurl",
   "Leg Extension": "legext",
-  "Bulgarian Split Squat": "lunge",
+  "Bulgarian Split Squat": "bulgarian",
   "Walking Lunge": "lunge",
   "Hip Thrust": "hipthrust",
   "Standing Calf Raise": "calf",
@@ -16086,7 +18903,7 @@ const DATA = {
   "Goblet Squat": "goblet_squat",
   "Kettlebell Deadlift": "hinge",
   "Kettlebell Overhead Press": "kb_press",
-  "Kettlebell Row": "row",
+  "Kettlebell Row": "db_row",
   "Chest Press Machine": "chest_press_machine",
   "Plate Raise Twist": "plate_twist",
   "Arm Circles": "arm_circles",
@@ -16099,7 +18916,19 @@ const DATA = {
   "Leg Swings": "leg_swing",
   "World's Greatest Stretch": "worlds_greatest",
   "Inchworm": "inchworm",
-  "Exercise Bike": "bike"
+  "Exercise Bike": "bike",
+  "Chin-Ups": "chinup",
+  "Single-Arm Cable Row": "seatrow_single",
+  "Hip Circles": "hip_circles",
+  "Thread the Needle": "thread_needle",
+  "Decline Dumbbell Press": "decline",
+  "Single-Leg Leg Press": "legpress_single",
+  "Leg Press Calf Press": "legpress_calf",
+  "45-Degree Dumbbell Raise": "raise45",
+  "Dumbbell Front Raise": "front_raise",
+  "Dumbbell Shrug": "shrug",
+  "EZ-Bar Curl": "curl",
+  "Narrow Grip Curl": "curl_narrow"
  },
  "ACTIVITY": {
   "Sedentary (little exercise)": 1.2,
@@ -16522,9 +19351,14 @@ const DATA = {
        "say": "10 forwards, 10 backwards"
       },
       {
-       "ex": "Cat-Cow",
-       "r": 8,
-       "say": "8 reps"
+       "ex": "Hip Circles",
+       "r": 20,
+       "say": "10 each way"
+      },
+      {
+       "ex": "Thread the Needle",
+       "r": 5,
+       "say": "5 each side"
       },
       {
        "ex": "Thoracic Rotation",
@@ -17010,6 +19844,84 @@ const DATA = {
     ]
    ]
   ]
+ },
+ "SLOTS": {
+  "Flat chest press variation": {
+   "pick": 1,
+   "of": [
+    "Barbell Bench Press",
+    "Dumbbell Bench Press",
+    "Chest Press Machine"
+   ]
+  },
+  "Incline press variation": {
+   "pick": 1,
+   "of": [
+    "Incline Barbell Bench Press",
+    "Incline Dumbbell Press"
+   ]
+  },
+  "Decline press variation": {
+   "pick": 1,
+   "of": [
+    "Decline Bench Press",
+    "Decline Dumbbell Press"
+   ]
+  },
+  "Lat pulldown variation": {
+   "pick": 1,
+   "of": [
+    "Wide Grip Lat Pulldown",
+    "Close Grip Lat Pulldown"
+   ]
+  },
+  "Row variation 1": {
+   "pick": 1,
+   "of": [
+    "Seated Cable Row",
+    "Chest-Supported Row",
+    "Single-Arm Cable Row"
+   ]
+  },
+  "Row variation 2": {
+   "pick": 1,
+   "of": [
+    "Barbell Row",
+    "Single-Arm Dumbbell Row"
+   ]
+  },
+  "Calf raise variation": {
+   "pick": 1,
+   "of": [
+    "Standing Calf Raise",
+    "Seated Calf Raise"
+   ]
+  },
+  "Shoulder press variation": {
+   "pick": 1,
+   "of": [
+    "Seated Dumbbell Shoulder Press",
+    "Machine Shoulder Press",
+    "Overhead Press"
+   ]
+  },
+  "Dumbbell raises (2 of 3)": {
+   "pick": 2,
+   "of": [
+    "45-Degree Dumbbell Raise",
+    "Lateral Raise",
+    "Dumbbell Front Raise"
+   ]
+  },
+  "Biceps curls (2 of 4)": {
+   "pick": 2,
+   "of": [
+    "Narrow Grip Curl",
+    "Incline Dumbbell Curl",
+    "Hammer Curl",
+    "Preacher Curl"
+   ]
+  }
  }
 };
 const KEY = "workout_logger_v1";
@@ -17049,6 +19961,76 @@ function daysPerWeek(parts){
   parts.forEach(p => p.days.forEach(d => { if(p.week!=="B") a.add(d); if(p.week!=="A") b.add(d); }));
   return Math.max(a.size, b.size);
 }
+// ---------- variation slots: one line in a workout, filled by a different exercise each time ----------
+const isSlot = n => !!DATA.SLOTS[n];
+function slotPicks(slot, cyc, day){
+  const own = S.picks[day] && S.picks[day][slot]; if(own) return own;
+  const {pick, of} = DATA.SLOTS[slot], n = of.length, at = (((cyc*pick)%n)+n)%n;
+  return Array.from({length:pick}, (_, i) => (at+i)%n).sort((a,b) => a-b).map(i => of[i]);
+}
+function withPicks(p, cyc, day){   // a copy of the day with its slots filled in
+  if(!p.exercises.some(isSlot)) return p;
+  const slotOf = {}, out = [];
+  p.exercises.forEach(e => { if(!isSlot(e)) out.push(e); else slotPicks(e, cyc, day).forEach(x => { out.push(x); slotOf[x] = e; }); });
+  return Object.assign({}, p, {exercises:[...new Set(out)], slotOf});
+}
+const weekNo = (start, d) => Math.round((mondayOf(d)-mondayOf(start ? parse(start) : new Date()))/(7*864e5));
+const exLabel = (e, p) => esc(e) + (p && p.pairs && p.pairs[e] ? ` <span style="color:var(--blue)">+ ${esc(p.pairs[e])} (superset)</span>` : "")
+  + (isSlot(e) ? ` <span class="muted xs">(${DATA.SLOTS[e].of.map(esc).join(" / ")})</span>` : "");
+
+// ---------- rolling splits: workouts run in order over the training days, so each week starts where the last one stopped ----------
+// sp.roll = {days:[weekdays you train]}; sp.rollLog = [{from, pos, days, order}] - from that date, workout number pos is next
+const dpw = sp => sp.roll ? sp.roll.days.length : daysPerWeek(sp.parts);
+const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate()+n);
+function rollAt(sp, d){
+  const k = iso(d); let e = null; (sp.rollLog||[]).forEach(x => { if(x.from <= k) e = x; }); if(!e) return null;
+  const f = parse(e.from), gap = Math.round((parse(k)-f)/864e5), wk = Math.floor(gap/7); let n = e.pos + wk*e.days.length;
+  for(let i=wk*7; i<gap; i++) if(e.days.includes(wdIdx(addDays(f, i)))) n++;
+  return {n, e};
+}
+function rollPosOn(sp, d){   // number of the workout on this day (a workout moved here counts just before the next one)
+  const ov = S.moves[sp.id] && S.moves[sp.id][iso(d)];
+  if(ov && ov.length){ const a = rollAt(sp, addDays(d, 1)); return a ? a.n-1 : 0; }
+  const a = rollAt(sp, d); return a ? a.n : 0;
+}
+const rollPart = (sp, e, n) => sp.parts.find(p => p.id===e.order[((n%e.order.length)+e.order.length)%e.order.length]);
+function rollMark(sp, from, pos){   // from this date on, carry on from workout number pos
+  sp.rollLog = (sp.rollLog||[]).filter(x => x.from < from).concat([{from, pos, days:sp.roll.days.slice(), order:sp.parts.map(p => p.id)}]);
+  const m = S.moves[sp.id]; if(m) Object.keys(m).forEach(k => { if(k >= from) delete m[k]; });
+}
+function rollDoOn(sp, day, n){   // do workout number n on this day; the next training day carries on from n+1
+  const id = rollPart(sp, rollAt(sp, parse(day)).e, n).id;
+  rollMark(sp, iso(addDays(parse(day), 1)), n+1); (S.moves[sp.id] = S.moves[sp.id]||{})[day] = [id];
+}
+function rollSync(sp){   // after changing training days or the order: keep the same workout next
+  if(!sp.roll || !(sp.rollLog||[]).length) return;
+  const now = new Date(), t = iso(now), busy = S.sets.some(x => x.day===t), d = busy ? addDays(now, 1) : now, a = rollAt(sp, d); if(!a) return;
+  const L = a.e.order.length, i = a.n%L, M = sp.parts.length, j = sp.parts.findIndex(p => p.id===a.e.order[i]);
+  rollMark(sp, iso(d), Math.floor(a.n/L)*M + (j<0 ? Math.min(i, M-1) : j));
+}
+function rollTry(sp, fn){   // preview a change, then put everything back
+  const snap = JSON.parse(snapshot(sp)), r = fn(); S.moves[sp.id] = snap.moves; sp.rollLog = snap.roll; return r;
+}
+const rollWeek = (sp, from) => Array.from({length:8}, (_, i) => { const d = addDays(from, i);
+  return `${i===0 ? (iso(d)===iso(new Date()) ? "Today" : shortDay(d)) : d.toLocaleDateString("en-GB",{weekday:"short"})}: ${planned(sp, d).map(p => p.name).join(" + ") || "rest"}`; });
+function rollPreview(names, days){   // the first few weeks, for the info and create pages
+  if(!names.length || !days.length) return "";
+  let n = 0, h = ""; for(let w=1; w<=3; w++) h += `<div class="s" style="margin-top:4px"><b>Week ${w}</b> <span class="muted">${days.map(d => `${DAYS[d]}: ${esc(names[n++ % names.length])}`).join(" · ")}</span></div>`;
+  return h;
+}
+
+// ---------- supersets built into a split's day (e.g. pull-ups + chin-ups on Pull B) ----------
+function dayPair(ex, id, day){
+  const sp = splitById(id), ps = [...(sp ? planned(sp, parse(day)) : []), ...(S.guest[day]||[])];
+  const p = ps.find(p => p.pairs && p.pairs[ex] && p.exercises.includes(ex)); return p ? p.pairs[ex] : null;
+}
+const pairFor = (ex, id, day) => S.pairs[ex] || dayPair(ex, id, day);
+function unpair(ex, id, day){
+  delete S.pairs[ex]; const sp = splitById(id);
+  if(sp) planned(sp, parse(day)).forEach(pl => { const p = sp.parts.find(x => x.id===pl.id); if(p && p.pairs) delete p.pairs[ex]; });
+  (S.guest[day]||[]).forEach(g => { if(g.pairs) delete g.pairs[ex]; });
+}
+
 // ---------- time off: lower targets after a break ----------
 // % to take off, by days since you last trained that muscle group. Based on:
 //  Bosquet 2013 meta-analysis (103 studies): strength mostly kept for ~4 weeks, losses speed up after that;
@@ -17096,6 +20078,16 @@ const fmtDur = secs => { secs = Math.max(0, Math.round(secs)); const h = Math.fl
 const durWords = secs => { const m = Math.round(secs/60); return m < 60 ? `${m} min` : `${Math.floor(m/60)} h ${m%60} min`; };
 let WOT = null;
 function tickWorkout(){ const el = document.getElementById("wo-time"); if(!el){ clearInterval(WOT); WOT = null; return; } el.textContent = fmtDur((Date.now() - Number(el.dataset.t0))/1000); }
+// logging the first set or warm-up starts the timer; removing the only thing logged cancels it again
+function autoStart(id, day){
+  const sp = splitById(id), ck = id+"|"+day;
+  if(!sp || day!==iso(new Date()) || S.completed[ck] || S.timers[ck] || !(planned(sp, parse(day)).length || (S.guest[day]||[]).length)) return;
+  S.timers[ck] = Date.now(); S.autoTimers[ck] = true;
+}
+function autoCancel(day){
+  if(S.sets.some(x => x.day===day) || (S.warmups[day]||[]).length) return;
+  Object.keys(S.autoTimers).forEach(ck => { if(ck.endsWith("|"+day)){ delete S.timers[ck]; delete S.autoTimers[ck]; } });
+}
 const isSkipped = (day, ex) => (S.skips[day] || []).includes(ex);
 
 // ---------- classes (Pilates, yoga, spin...) ----------
@@ -17198,7 +20190,7 @@ function tipsFor(ex){
 function exMeta(ex){
   // prog: "load" = double progression (reps up to the top of the range, then add weight); "reps" / "time" = bodyweight, add reps or seconds
   const e = DATA.EXERCISES[ex], m = (e && e[2]) || {}, prog = m.prog || "load";
-  return {prog, bw: prog!=="load", band: !!m.band, home: m.home || "", range: m.range || [6,10], step: m.step ?? (prog==="time" ? 5 : 1), unit: m.unit || "reps", inc: m.inc || incrementFor(ex)};
+  return {prog, bw: prog!=="load", band: !!m.band, home: m.home || "", range: m.range || [6,10], step: m.step ?? (prog==="time" ? 5 : 1), unit: m.unit || "reps", next: m.next || "", inc: m.inc || incrementFor(ex)};
 }
 function fmtSet(ex, w, r){
   const m = exMeta(ex), rr = r + (m.unit==="s" ? " s" : m.unit==="m" ? " m" : "");
@@ -17207,12 +20199,14 @@ function fmtSet(ex, w, r){
 
 // ---------- state ----------
 let S;
-const cloneParts = parts => parts.map(p => ({name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}));
+const cloneParts = parts => parts.map(p => Object.assign({name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}, p.pairs ? {pairs:Object.assign({}, p.pairs)} : {}));
+const fromData = p => Object.assign({name:p[0],days:p[1].slice(),week:p[2],exercises:p[3].slice()}, p[4] ? {pairs:Object.assign({}, p[4])} : {});   // DATA.BUILTIN day -> split day
+const rollOf = b => b.roll ? {roll:{days:b.roll.slice()}} : {};
 function seed(){
-  const st = {v:3,nid:1,splits:[],active:null,sets:[],bw:{},extras:[],macro:{},notes:{},noteLib:{},pairs:{},completed:{},moves:{},moveLog:{},customEx:[],circuits:{},guest:{},classes:{},classLib:DEFAULT_CLASSES.slice(),timers:{},durations:{},skips:{},warmups:{},stack:DEFAULT_STACK.slice(),rev:1};
+  const st = {v:3,nid:1,splits:[],active:null,sets:[],bw:{},extras:[],macro:{},notes:{},noteLib:{},pairs:{},completed:{},moves:{},moveLog:{},customEx:[],circuits:{},guest:{},classes:{},classLib:DEFAULT_CLASSES.slice(),timers:{},durations:{},skips:{},warmups:{},picks:{},autoTimers:{},stack:DEFAULT_STACK.slice(),rev:3};
   DATA.BUILTIN.forEach((b,i) => {
-    st.splits.push({id:st.nid++,name:b.name,desc:b.desc,level:b.level,builtin:true,start:null,sort:i,
-      parts:b.parts.map(p => ({id:st.nid++,name:p[0],days:p[1].slice(),week:p[2],exercises:p[3].slice()}))});
+    st.splits.push({id:st.nid++,name:b.name,desc:b.desc,level:b.level,builtin:true,start:null,sort:i,...rollOf(b),
+      parts:b.parts.map(p => ({id:st.nid++,...fromData(p)}))});
   });
   return st;
 }
@@ -17235,10 +20229,10 @@ function upgradeBuiltins(st){
     const prev = st.splits.find(x => x.builtin && x.name===b.name);
     const parts = b.parts.map(p => {
       const o = prev && prev.parts.find(q => q.name===p[0] && q.week===p[2]);
-      return {id: o ? o.id : st.nid++, name:p[0], days: o ? o.days.slice() : p[1].slice(), week:p[2], exercises:p[3].slice()};
+      return Object.assign({id: o ? o.id : st.nid++}, fromData(p), o ? {days:o.days.slice()} : {});
     });
     if(prev) keep.push(Object.assign(prev, {desc:b.desc, level:b.level, sort:i, parts}));
-    else keep.push({id:st.nid++, name:b.name, desc:b.desc, level:b.level, builtin:true, start:null, sort:i, parts});
+    else keep.push({id:st.nid++, name:b.name, desc:b.desc, level:b.level, builtin:true, start:null, sort:i, ...rollOf(b), parts});
   });
   st.splits = keep;
 }
@@ -17265,16 +20259,29 @@ function migrate(st){
   ["notes","noteLib","pairs","bw","macro","completed","moves","moveLog","circuits","guest"].forEach(k => st[k] = st[k]||{});
   // new default splits (e.g. the Circuit Split) appear for existing users too
   DATA.BUILTIN.forEach((b, i) => { if(!st.splits.some(s => s.builtin && s.name===b.name))
-    st.splits.push({id:st.nid++, name:b.name, desc:b.desc, level:b.level, builtin:true, start:null, sort:i,
-      parts:b.parts.map(p => ({id:st.nid++, name:p[0], days:p[1].slice(), week:p[2], exercises:p[3].slice()}))}); });
+    st.splits.push({id:st.nid++, name:b.name, desc:b.desc, level:b.level, builtin:true, start:null, sort:i, ...rollOf(b),
+      parts:b.parts.map(p => ({id:st.nid++, ...fromData(p)}))}); });
   ["extras","sets","customEx"].forEach(k => st[k] = st[k]||[]);
   st.classes = st.classes || {}; if(!Array.isArray(st.classLib)) st.classLib = DEFAULT_CLASSES.slice();
-  ["timers","durations","skips","warmups"].forEach(k => st[k] = st[k] || {});
+  ["timers","durations","skips","warmups","picks","autoTimers"].forEach(k => st[k] = st[k] || {});
   if(!Array.isArray(st.stack) || !st.stack.length) st.stack = DEFAULT_STACK.slice();
   if((st.rev||0) < 1){   // Push A: chest press machine first, landmine press instead of seated dumbbell shoulder press
     st.splits.forEach(sp => { if(!sp.builtin) return; sp.parts.forEach(p => { if(p.name!=="Push A") return;
       p.exercises = ["Chest Press Machine", ...p.exercises.filter(e => e!=="Chest Press Machine").map(e => e==="Seated Dumbbell Shoulder Press" ? "Landmine Press" : e)]; }); });
     st.rev = 1;
+  }
+  if(st.rev < 2){   // Pull B: pull-ups superset with chin-ups, barbell row, single-arm cable row, cable rear delt fly, curls (edited versions are left alone)
+    const was = JSON.stringify(["Pull-Ups","Single-Arm Dumbbell Row","Chest-Supported Row","Rear Delt Fly","Incline Dumbbell Curl","Preacher Curl"]);
+    const b = DATA.BUILTIN.find(x => x.name==="Push Pull Legs Upper Lower"), nw = b && b.parts.find(p => p[0]==="Pull B");
+    st.splits.forEach(sp => { if(!nw || !sp.builtin || sp.name!==b.name) return; sp.parts.forEach(p => {
+      if(p.name==="Pull B" && JSON.stringify(p.exercises)===was){ p.exercises = nw[3].slice(); p.pairs = Object.assign({}, nw[4]); } }); });
+    st.rev = 2;
+  }
+  if(st.rev < 3){   // 4-Day Rolling Split: "leg raises" meant leg extensions (edited versions are left alone)
+    const was = JSON.stringify(["Calf raise variation","Single-Leg Leg Press","Hack Squat","Leg Press Calf Press","Walking Lunge","Hanging Leg Raise","Leg Curl"]);
+    st.splits.forEach(sp => { if(sp.builtin && sp.name==="4-Day Rolling Split") sp.parts.forEach(p => {
+      if(JSON.stringify(p.exercises)===was) p.exercises = p.exercises.map(e => e==="Hanging Leg Raise" ? "Leg Extension" : e); }); });
+    st.rev = 3;
   }
   st.splits.forEach(sp => {
     const nb = sp.builtin && DATA.BUILTIN.find(b => b.name===sp.name); if(nb){ sp.desc = nb.desc; sp.level = nb.level; }
@@ -17301,6 +20308,7 @@ const splitById = id => S.splits.find(s => s.id===Number(id));
 const activeSplit = () => S.active ? splitById(S.active) : null;
 function setActive(id){
   const sp = splitById(id), today = iso(new Date()), st = iso(mondayOf(new Date()));
+  if(sp.roll) rollMark(sp, today, 0);   // a rolling split begins with its first workout on your next training day
   sp.startLog = (sp.startLog || (sp.start ? [["0000-01-01", sp.start]] : [])).filter(e => e[0] < today);
   sp.startLog.push([today, st]); sp.start = st; S.active = sp.id;
   S.activeLog = (S.activeLog||[]).filter(e => e[0] < today); S.activeLog.push([today, sp.id]); save();
@@ -17314,12 +20322,12 @@ function startFor(sp, d){
   log.forEach(([from, st]) => { if(from <= k) s = st; });
   return s;
 }
-function rememberEx(name){ if(name && !DATA.EXERCISES[name] && !getCircuit(name) && !S.customEx.includes(name)) S.customEx.push(name); }
+function rememberEx(name){ if(name && !DATA.EXERCISES[name] && !getCircuit(name) && !isSlot(name) && !S.customEx.includes(name)) S.customEx.push(name); }
 function knownExercises(){
   const set = new Set([...Object.keys(DATA.EXERCISES), ...allCircuits(), ...(S.customEx||[])]);
   S.splits.forEach(s => s.parts.forEach(p => p.exercises.forEach(e => set.add(e))));
   S.sets.forEach(x => set.add(x.ex)); S.extras.forEach(x => set.add(x.name));
-  return [...set].sort((a,b) => a.toLowerCase().localeCompare(b.toLowerCase()));
+  return [...set].filter(n => !isSlot(n)).sort((a,b) => a.toLowerCase().localeCompare(b.toLowerCase()));
 }
 function muscleList(){
   const ms = [...new Set(Object.values(DATA.EXERCISES).map(v => v[0]))];
@@ -17334,12 +20342,13 @@ function homeOptions(){   // bodyweight, band, kettlebell and pull-up bar exerci
 }
 function exOptions(f){
   if(f==="Home workout") return homeOptions();
+  if(f==="Variations") return Object.keys(DATA.SLOTS).map(e => `<option>${esc(e)}</option>`).join("");
   let list = knownExercises();
   if(f && f!=="All") list = list.filter(e => f==="My exercises" ? (!DATA.EXERCISES[e] && !getCircuit(e))
                                         : f==="Circuits" ? (!!getCircuit(e) && !isWarmup(e)) : f==="Warm-ups" ? isWarmup(e) : (DATA.EXERCISES[e] && DATA.EXERCISES[e][0]===f));
   return list.map(e => `<option>${esc(e)}</option>`).join("");
 }
-const filterSel = target => `<select data-c="exfilter" data-target="${target}">${muscleList().map(m => `<option>${esc(m)}</option>`).join("")}</select>`;
+const filterSel = (target, slots) => `<select data-c="exfilter" data-target="${target}">${[...muscleList(), ...(slots ? ["Variations"] : [])].map(m => `<option>${esc(m)}</option>`).join("")}</select>`;
 function loggedExercises(){ return [...new Set(S.sets.map(x => x.ex))].sort((a,b) => a.toLowerCase().localeCompare(b.toLowerCase())); }
 function groupsFor(day, ex){
   const ids = [...new Set(S.sets.filter(x => x.day===day && x.ex===ex).map(x => x.grp))].sort((a,b)=>a-b);
@@ -17426,7 +20435,18 @@ function solveIK(v, a, b, c, A, C){
   const ux = dx/d, uy = dy/d, x = (l1*l1 - l2*l2 + dc*dc)/(2*dc), h = Math.sqrt(Math.max(0, l1*l1 - x*x));
   return [A[0]+ux*x - uy*h*side, A[1]+uy*x + ux*h*side];
 }
-function poseAt(v, t){
+function poseAt(v, t, ph){
+  const P = poseBase(v, t);
+  if(v.sweep){   // arm swinging round the shoulder in one piece, elbow angle fixed (rear delt fly)
+    const w = v.sweep, a = (w.a0+(w.a1-w.a0)*t)*Math.PI/180, b = a+w.bend*Math.PI/180, s = P[w.sh];
+    const e = P[w.el] = [s[0]+w.l1*Math.cos(a), s[1]-w.l1*Math.sin(a)*w.tilt];
+    P[w.wr] = [e[0]+w.l2*Math.cos(b), e[1]-w.l2*Math.sin(b)*w.tilt];
+  }
+  if(v.tuck){ const w = v.tuck, s = P[w.sh], k = 1-w.k*Math.sin(Math.PI*t); [w.el, w.wr].forEach(j => P[j] = [s[0]+(P[j][0]-s[0])*k, s[1]+(P[j][1]-s[1])*k]); }   // elbow bends as the arm comes through
+  if(v.orbit && ph!=null) Object.keys(v.orbit).forEach(j => P[j] = [P[j][0], P[j][1]+v.orbit[j]*Math.sin(Math.PI*ph)]);   // hip circles
+  return P;
+}
+function poseBase(v, t){
   const st = v.start, en = v.end, P = {};
   if(v.lerp){ Object.keys(st).forEach(j => { if(j in en) P[j] = lerpPt(v, j, t); }); return P; }
   const {order, parent} = rigOf(v), ends = {}, mids = {};
@@ -17475,8 +20495,9 @@ function figSvg(v, P, col, wt, ghost){
 function pathPts(v){
   const tracks = (v.gear||[]).map(g => P => P[g]);
   if(v.bar) tracks.push(P => [(P[v.bar[0]][0]+P[v.bar[1]][0])/2, (P[v.bar[0]][1]+P[v.bar[1]][1])/2]);
+  (v.trace||[]).forEach(j => tracks.push(P => P[j]));
   if(!tracks.length) return [];
-  const poses = []; for(let i=0;i<=32;i++) poses.push(poseAt(v, i/32));
+  const poses = []; for(let i=0;i<=32;i++) poses.push(v.orbit ? poseAt(v, (1-Math.cos(Math.PI*i/16))/2, i/16) : poseAt(v, i/32));
   return tracks.map(f => poses.map(P => TT(f(P)).map(n => n.toFixed(1)).join(",")).join(" "));
 }
 function viewSvg(v){
@@ -17511,7 +20532,7 @@ function startAnim(wrap){
     if(!wrap.isConnected) return stopAnim();
     phase = (phase + (now-last)/1300) % 2; last = now; wrap.dataset.phase = phase;
     const x = phase<=1 ? phase : 2-phase, t = (1-Math.cos(Math.PI*x))/2;
-    vs.forEach((v,i) => figs[i].innerHTML = figSvg(v, poseAt(v,t), "var(--accent)", "var(--text)"));
+    vs.forEach((v,i) => figs[i].innerHTML = figSvg(v, poseAt(v,t,phase), "var(--accent)", "var(--text)"));
     a.raf = requestAnimationFrame(step);
   };
   a.raf = requestAnimationFrame(step); ANIM = a;
@@ -17646,13 +20667,12 @@ VIEWS.home = () => {
       <button class="btn sm" data-a="catchup" data-id="${act.id}" data-day="${miss}">Do it today</button></div>`;
   }
   h += `<h2>Progress</h2><div class="muted s" style="margin-bottom:6px">Pick an exercise to see your history and graphs.</div>${progressHtml()}`;
-  h += `<h2>Choose a split</h2><div class="muted s" style="margin-bottom:8px">Popular, proven splits. Tap one to see what's in it, then start it.</div>`;
+  const mine = S.splits.filter(s=>!s.builtin), defaultsHead = `<h2>Choose a split</h2><div class="muted s" style="margin-bottom:8px">Popular, proven splits. Tap one to see what's in it, then start it.</div>`;
   const row = (sp,del) => `<div class="card tap" data-a="info" data-id="${sp.id}"><div class="row"><div class="grow"><div><b style="font-size:16px">${esc(sp.name)}</b>${S.active===sp.id?'<span class="tag">ACTIVE</span>':""}${isModified(sp)?'<span class="tag" style="color:var(--blue)">EDITED</span>':""}</div>
-    <div class="acc s b">${daysPerWeek(sp.parts)} day${daysPerWeek(sp.parts)===1?"":"s"} a week${sp.level?` · ${esc(sp.level)}`:""}</div><div class="muted s">${esc(sp.desc||"")}</div></div>${del?`<button class="btn x" data-a="del-split" data-id="${sp.id}" aria-label="Delete split">✕</button>`:""}</div>
+    <div class="acc s b">${dpw(sp)} day${dpw(sp)===1?"":"s"} a week${sp.roll?" · rolling":""}${sp.level?` · ${esc(sp.level)}`:""}</div><div class="muted s">${esc(sp.desc||"")}</div></div>${del?`<button class="btn x" data-a="del-split" data-id="${sp.id}" aria-label="Delete split">✕</button>`:""}</div>
     <div class="row" style="margin-top:10px"><button class="btn alt sm" data-a="edit" data-id="${sp.id}">✎ Edit this split</button><button class="btn alt sm" data-a="reset-split" data-id="${sp.id}">↺ Reset to original</button></div></div>`;
-  S.splits.filter(s=>s.builtin).forEach(sp => h += row(sp,false));
-  const mine = S.splits.filter(s=>!s.builtin);
-  if(mine.length){ h += `<h3>My splits</h3>`; mine.forEach(sp => h += row(sp,true)); }
+  if(mine.length){ h += `<h2>My splits</h2>`; mine.forEach(sp => h += row(sp,true)); }
+  h += defaultsHead; S.splits.filter(s=>s.builtin).forEach(sp => h += row(sp,false));
   h += `<button class="btn ghost" data-a="nav" data-to="create">+ Create your own split</button>`;
   h += `<h2>Macro calculator</h2><div class="muted s" style="margin-bottom:6px">A rough daily guide for calories, protein and other nutrients.</div>${macroHtml()}`;
   h += `<h3>Backup</h3><div class="muted s">Your data is stored on this device. Save a backup file now and then.</div>
@@ -17670,15 +20690,18 @@ VIEWS.info = id => {
   const sp = splitById(id); if(!sp) return VIEWS.home();
   const isAct = S.active===sp.id, today = new Date();
   let h = `<h2 style="margin-top:14px">${esc(sp.name)}</h2><div class="muted">${esc(sp.desc||"")}</div>
-    <div class="acc b" style="margin:6px 0 10px">${daysPerWeek(sp.parts)} day${daysPerWeek(sp.parts)===1?"":"s"} a week${usesWeeks(sp.parts)?" · alternates Week A / Week B":""}</div>`;
+    <div class="acc b" style="margin:6px 0 10px">${dpw(sp)} day${dpw(sp)===1?"":"s"} a week${sp.roll?` · ${sp.parts.length} workouts, rolling`:""}${usesWeeks(sp.parts)?" · alternates Week A / Week B":""}</div>`;
   h += isAct ? `<button class="btn" data-a="open-split" data-id="${sp.id}">Open calendar</button>`
-    : `<button class="btn" data-a="start" data-id="${sp.id}">Start this split</button><div class="muted s" style="margin-top:6px">Week A begins this week. You can switch splits any time - your logs are kept.</div>`;
+    : `<button class="btn" data-a="start" data-id="${sp.id}">Start this split</button><div class="muted s" style="margin-top:6px">${sp.roll ? `Begins with ${esc(sp.parts[0].name)} on your next training day.` : "Week A begins this week."} You can switch splits any time - your logs are kept.</div>`;
   h += `<div class="g2"><button class="btn alt" data-a="edit" data-id="${sp.id}">✎ Edit this split</button><button class="btn alt" data-a="reset-split" data-id="${sp.id}">↺ Reset to original</button></div>`;
-  ["AB","A","B"].forEach(k => {
+  if(sp.roll){
+    h += `<h3>How it rolls</h3><div class="card">${rollPreview(sp.parts.map(p => p.name), sp.roll.days)}</div><h3>Workouts, in order</h3>`;
+    sp.parts.forEach((p, i) => h += `<div class="card"><b>${i+1}. ${esc(p.name)}</b><div class="muted s">${p.exercises.map(e => exLabel(e, p)).join(" · ")}</div></div>`);
+  } else ["AB","A","B"].forEach(k => {
     const grp = sp.parts.filter(p => p.week===k); if(!grp.length) return;
     h += `<h3>${usesWeeks(sp.parts)?WEEK_LABEL[k]:"Workouts"}</h3>`;
     grp.slice().sort((a,b)=>Math.min(...a.days)-Math.min(...b.days)).forEach(p => {
-      h += `<div class="card"><b>${esc(p.name)}</b><div class="acc s b">${p.days.map(d=>DAYS[d]).join(", ")}</div><div class="muted s">${p.exercises.map(esc).join(" · ")}</div></div>`;
+      h += `<div class="card"><b>${esc(p.name)}</b><div class="acc s b">${p.days.map(d=>DAYS[d]).join(", ")}</div><div class="muted s">${p.exercises.map(e => exLabel(e, p)).join(" · ")}</div></div>`;
     });
   });
   return {title:sp.name, html:h};
@@ -17726,7 +20749,7 @@ VIEWS.split = (id,y,m) => {
   const since = (S.activeLog||[]).filter(e => e[1]===sp.id).pop();
   if(others.size && since) h += `<div class="muted s" style="margin-top:4px">Days before ${shortDay(parse(since[0]))} show the split you were following then (${[...others].map(esc).join(", ")}).</div>`;
   if((S.moveLog[sp.id]||[]).length) h += `<button class="btn alt" data-a="undo-move" data-id="${sp.id}">↶ Undo last postpone</button>`;
-  h += `<button class="btn alt" data-a="edit-days" data-id="${id}" data-y="${y}" data-m="${m}">Change workout days</button><div class="muted s" style="text-align:center;margin:10px 0">Tap a day to open its workout and log your bodyweight.</div>`;
+  h += `<button class="btn alt" data-a="edit-days" data-id="${id}" data-y="${y}" data-m="${m}">${sp.roll ? "Change training days or order" : "Change workout days"}</button><div class="muted s" style="text-align:center;margin:10px 0">Tap a day to open its workout and log your bodyweight.</div>`;
   return {title:sp.name, html:h};
 };
 
@@ -17748,7 +20771,8 @@ VIEWS.day = (id,day) => {
     ? `<button class="btn alt sm skipb" data-a="unskip" data-day="${day}" data-ex="${esc(ex)}">Undo skip</button>`
     : `<button class="btn alt sm skipb" data-a="skip" data-day="${day}" data-ex="${esc(ex)}">Skip today</button>`;
   const skipLine = ex => isSkipped(day, ex) && !isDone(ex) ? `<div class="s muted">⤼ Skipped for today</div>` : "";
-  const exCard = (ex,extraId) => {
+  const slotNow = {}; parts.forEach(p => Object.entries(p.slotOf||{}).forEach(([e, s]) => (slotNow[s] = slotNow[s]||[]).push(e)));
+  const exCard = (ex,extraId,slot) => {
     const a = `data-id="${sp.id}" data-day="${day}" data-ex="${esc(ex)}"`, note = S.notes[day+"|"+ex];
     if(getCircuit(ex)){
       const n = circRounds(ex), c = getCircuit(ex), pn = circuitPlan(ex, day).n;
@@ -17758,10 +20782,11 @@ VIEWS.day = (id,day) => {
         <div class="acts"><button class="btn" data-a="circuit" ${a}>Open circuit</button><button class="btn alt" data-a="notes" ${a}>Notes</button>
         ${extraId?`<button class="btn alt" style="color:var(--danger)" data-a="del-extra" data-eid="${extraId}">Remove</button>`:""}</div></div>`;
     }
-    const n = counts[ex]?counts[ex].size:0, pair = S.pairs[ex];
+    const n = counts[ex]?counts[ex].size:0, pair = pairFor(ex, sp.id, day);
     return `<div class="ex${isSkipped(day,ex)&&!n?" skipped":""}" data-a="toggle"><div class="row sp" style="align-items:flex-start"><div class="b grow" style="font-size:16px">${esc(ex)}</div>${skipBtn(ex)}</div>${skipLine(ex)}
       <div class="s ${n?"acc":"muted"}">${esc(tipsFor(ex)[0])}${n?" · "+n+" set"+(n===1?"":"s")+" logged":""}${extraId?" · added for this day only":""}</div>
-      ${pair?`<div class="s" style="color:var(--blue)">Superset with ${esc(pair)}</div>`:""}
+      ${slot?`<div class="s muted">${esc(slot)}${n?"":` · <button class="linkbtn" data-a="swap" data-day="${day}" data-slot="${esc(slot)}" data-ex="${esc(ex)}" data-cur="${esc(JSON.stringify(slotNow[slot]))}">Swap ⇄</button>`}</div>`:""}
+      ${pair?`<div class="s" style="color:var(--blue)">Superset with ${esc(pair)} · <button class="linkbtn" data-a="tips" data-id="${sp.id}" data-day="${day}" data-ex="${esc(pair)}">Tips ›</button></div>`:""}
       ${note?`<div class="s muted notesnip">📝 ${esc(note)}</div>`:""}
       <div class="acts"><button class="btn" data-a="log" ${a}>Log exercise</button>
       <button class="btn alt" data-a="tips" ${a}>Tips</button>
@@ -17790,7 +20815,7 @@ VIEWS.day = (id,day) => {
   // anything done on this day that the current plan doesn't show (moved workouts, restarted splits, other splits)
   const strayExtras = S.extras.filter(e => e.day===day && !partIds.has(e.partId) && !all.has(e.name));
   const inCircuit = new Set(); [...all].forEach(e => { const c = getCircuit(e); if(c) circuitItems(c).forEach(x => inCircuit.add(x)); });
-  const strayLogged = [...new Set(dayRows.filter(x => !x.cname || !all.has(x.cname)).map(x => x.cname && !all.has(x.cname) ? x.cname : x.ex))]
+  const strayLogged = [...new Set(dayRows.filter(x => (!x.cname || !all.has(x.cname)) && !(x.kind==="superset" && dayRows.some(m => m.grp===x.grp && m.kind==="main" && all.has(m.ex)))).map(x => x.cname && !all.has(x.cname) ? x.cname : x.ex))]
     .filter(n => !all.has(n) && !strayExtras.some(e => e.name===n) && !(inCircuit.has(n) && !dayRows.some(x => x.ex===n && !x.cname)));
   const strayHtml = () => (strayExtras.length || strayLogged.length)
     ? `<div style="font-size:18px;font-weight:700;margin-top:20px">Also done on this day</div><div class="muted s" style="margin-bottom:6px">Logged on this date but not part of today's plan.</div>`
@@ -17827,13 +20852,13 @@ VIEWS.day = (id,day) => {
     h += `<div class="card tap daynote" data-a="part-notes" data-day="${day}" data-pid="${p.id}" data-name="${esc(p.name)}">${pn
       ? `<div style="white-space:pre-wrap">📝 ${esc(pn)}</div><div class="acc xs b" style="margin-top:4px">Edit ${esc(p.name)} note ›</div>`
       : `<div class="muted">📝 Add a note for ${esc(p.name)}…</div>`}</div>`;
-    p.exercises.forEach(ex => h += exCard(ex,null));
+    p.exercises.forEach(ex => h += exCard(ex,null,p.slotOf && p.slotOf[ex]));
     mine.forEach(e => h += exCard(e.name,e.id));
   });
   h += strayHtml();
   const doneN = [...all].filter(isDone).length, ck = sp.id+"|"+day;
   if(!doneN && !S.completed[ck] && day >= iso(new Date()))
-    h += `<button class="btn alt" style="margin-top:12px" data-a="postpone" data-id="${sp.id}" data-day="${day}">⏭ Postpone this workout to tomorrow</button>`;
+    h += `<button class="btn alt" style="margin-top:12px" data-a="postpone" data-id="${sp.id}" data-day="${day}">⏭ Postpone this workout to ${sp.roll ? "my next training day" : "tomorrow"}</button>`;
   else if(canCatchUp(sp, day))
     h += `<button class="btn alt" style="margin-top:12px" data-a="catchup" data-id="${sp.id}" data-day="${day}">⏭ Missed this? Do this workout today</button>`;
   h += completeArea([...all].filter(isDoneOrSkipped).length, all.size);
@@ -17859,7 +20884,7 @@ VIEWS.tips = (id,day,ex) => {
 let HINTS = false;
 VIEWS.log = (id,day,ex) => {
   const groups = groupsFor(day,ex), mains = groups.filter(g => g.rows[0].ex===ex);
-  const sg = suggestion(ex, day), pair = S.pairs[ex];
+  const sg = suggestion(ex, day), pair = pairFor(ex, id, day);
   let w = "", r = "";
   let pre = "";
   if(mains.length){
@@ -17875,7 +20900,8 @@ VIEWS.log = (id,day,ex) => {
   const lp = pair ? lastRowOf(pair, day) : null;
   const [muscle,tips] = tipsFor(ex);
   const a = `data-id="${id}" data-day="${day}" data-ex="${esc(ex)}"`;
-  const pairIn = (pa,pb,wv,rv) => `<div class="g2"><div><label class="l">Weight (kg)</label><input id="${pa}" inputmode="decimal" value="${esc(wv||"")}"></div><div><label class="l">Reps</label><input id="${pb}" inputmode="numeric" value="${esc(rv||"")}"></div></div>`;
+  const psg = pair ? suggestion(pair, day) : null, supLab = e => exMeta(e).bw ? "Added weight (kg, optional)" : "Weight (kg)";
+  const pairIn = (pa,pb,wv,rv,lab) => `<div class="g2"><div><label class="l" id="${pa}-lab">${lab||wLab}</label><input id="${pa}" inputmode="decimal" value="${esc(wv||"")}"></div><div><label class="l">Reps</label><input id="${pb}" inputmode="numeric" value="${esc(rv||"")}"></div></div>`;
   const skipped = isSkipped(day, ex) && !groups.some(g => g.rows.some(x => x.ex===ex));
   let h = `<div class="row sp" style="margin-top:14px;align-items:flex-start"><h2 style="margin:0" class="grow">${esc(ex)}</h2>${groups.some(g => g.rows.some(x => x.ex===ex)) ? ""
       : skipped ? `<button class="btn alt sm skipb" data-a="unskip" data-day="${day}" data-ex="${esc(ex)}">Undo skip</button>`
@@ -17889,9 +20915,12 @@ VIEWS.log = (id,day,ex) => {
     <div class="panel${pair?"":" hidden"}" id="p-sup"><b class="acc">Superset</b>
       <label class="l">Choose from the list</label><select id="sup-ex">${partners.map(e=>`<option${e===pair?" selected":""}>${esc(e)}</option>`).join("")}</select>
       <label class="l">…or type your own</label>${ownBox("sup-own","sup-ex","e.g. Band Pull-Apart")}
-      ${pairIn("sup-w","sup-r", lp?fmt(lp.w):"", lp?String(lp.r):"")}
+      ${pair && DATA.EXERCISES[pair] ? `<div style="margin-top:8px"><button class="linkbtn" data-a="wu-how" data-i="sup">How to do it ›</button><div id="wu-how-sup" class="hidden"><b class="s">${esc(pair)}</b>${artViews(pair) ? artSvg(pair) : ""}
+        ${tipsFor(pair)[1].map((t,i) => `<div class="tip s" style="margin-top:6px"><span class="nn">${i+1}</span><span>${esc(t)}</span></div>`).join("")}</div></div>` : ""}
+      ${psg ? `<div class="s" style="margin-top:6px">Target for ${esc(pair)}: <b class="acc">${fmtSet(psg.w ? "" : pair, psg.w, psg.r)}</b></div>` : ""}
+      ${pairIn("sup-w","sup-r", lp&&(lp.w||!exMeta(pair).bw)?fmt(lp.w):"", lp?String(lp.r):"", supLab(pair||partners[0]))}
       <label class="chk"><input type="checkbox" id="sup-save"${pair?" checked":""}>Superset with this in future workouts</label>
-      ${pair?`<div class="row sp" style="margin-top:6px"><span class="muted xs">Saved: ${esc(pair)} is ready every time you log ${esc(ex)}.</span><button class="btn alt sm" data-a="unpair" data-ex="${esc(ex)}">Stop pairing</button></div>`
+      ${pair?`<div class="row sp" style="margin-top:6px"><span class="muted xs">Saved: ${esc(pair)} is ready every time you log ${esc(ex)}.</span><button class="btn alt sm" data-a="unpair" data-id="${id}" data-day="${day}" data-ex="${esc(ex)}">Stop pairing</button></div>`
             :`<div class="muted xs">Ticked: this superset is set up and pre-filled every time you log ${esc(ex)}.</div>`}
     </div>
     <div class="panel hidden" id="p-drop"><b class="acc">Dropset</b><div class="muted xs">${isStack(ex) ? "Pre-filled 2 plates lighter on the stack." : "Pre-filled about 20% lighter."}</div>${pairIn("drop-w","drop-r")}</div>
@@ -17925,19 +20954,23 @@ VIEWS.log = (id,day,ex) => {
 
 // ---- create split ----
 let D = null;
-const newDraft = () => ({name:"", partName:"Day 1", days:[], week:"AB", exs:[], parts:[], filter:"All", err:"", ferr:""});
+const newDraft = () => ({name:"", partName:"Day 1", days:[], week:"AB", mode:"week", rollDays:[0,1,2,3,4], exs:[], parts:[], filter:"All", err:"", ferr:""});
 VIEWS.create = () => {
   if(!D) D = newDraft();
-  const muscles = ["All","Home workout",...new Set(Object.values(DATA.EXERCISES).map(v=>v[0])),"Circuits","Warm-ups"];
-  const lib = [...Object.keys(DATA.EXERCISES).filter(n => D.filter==="All" || DATA.EXERCISES[n][0]===D.filter || (D.filter==="Home workout" && isHome(n))), ...(D.filter==="All" ? allCircuits() : D.filter==="Circuits" ? workCircuits() : D.filter==="Warm-ups" ? allCircuits().filter(isWarmup) : [])];
+  const muscles = ["All","Home workout",...new Set(Object.values(DATA.EXERCISES).map(v=>v[0])),"Circuits","Warm-ups","Variations"];
+  const roll = D.mode==="roll", lib = D.filter==="Variations" ? Object.keys(DATA.SLOTS) : [...Object.keys(DATA.EXERCISES).filter(n => D.filter==="All" || DATA.EXERCISES[n][0]===D.filter || (D.filter==="Home workout" && isHome(n))), ...(D.filter==="All" ? allCircuits() : D.filter==="Circuits" ? workCircuits() : D.filter==="Warm-ups" ? allCircuits().filter(isWarmup) : [])];
   const opt = (list,cur) => list.map(o => `<option${o===cur?" selected":""}>${esc(o)}</option>`).join("");
   let h = `<div class="seg"><button class="on">New split</button><button data-a="nav" data-to="circuits">Circuits</button></div>
     <label class="l">Split name</label><input id="cs-name" data-d="name" value="${esc(D.name)}">
+    <label class="l">How does the split repeat?</label><select data-d="mode"><option value="week"${roll?"":" selected"}>Same days every week</option><option value="roll"${roll?" selected":""}>Rolling - carries on in order each week</option></select>
+    ${roll ? `<div class="card"><b>Which days do you train?</b><div class="tog" style="margin-top:8px">${DAYS.map((d,i)=>`<button data-a="cs-rday" data-i="${i}" class="${D.rollDays.includes(i)?"on":""}">${d}</button>`).join("")}</div>
+      <div class="muted xs" style="margin-top:6px">Your workouts run in order over these days, and each week starts where the last one stopped. For example, 4 workouts over 5 days: week 1 is 1-2-3-4-1, week 2 is 2-3-4-1-2.</div>${D.parts.length>1 ? rollPreview(D.parts.map(p => p.name), D.rollDays) : ""}</div>`
+      : `<div class="muted xs">Pick Rolling if you have more or fewer workouts than training days, like a 4-day split over 5 days.</div>`}
     <div class="card" style="margin-top:14px"><b style="font-size:17px">${esc(D.partName||"New day")}</b>
     <label class="l">Day name</label><input id="cs-pname" data-d="partName" value="${esc(D.partName)}">
-    <label class="l">Which days of the week?</label><div class="tog">${DAYS.map((d,i)=>`<button data-a="cs-day" data-i="${i}" class="${D.days.includes(i)?"on":""}">${d}</button>`).join("")}</div>
+    ${roll ? `<div class="muted s" style="margin-top:6px">Workout ${D.parts.length+1} in the order</div>` : `<label class="l">Which days of the week?</label><div class="tog">${DAYS.map((d,i)=>`<button data-a="cs-day" data-i="${i}" class="${D.days.includes(i)?"on":""}">${d}</button>`).join("")}</div>
     <label class="l">Which week?</label><select data-d="week">${Object.keys(WEEK_CHOICES).map(k=>`<option${WEEK_CHOICES[k]===D.week?" selected":""}>${k}</option>`).join("")}</select>
-    <div class="muted xs">Use Week A / Week B to alternate two different weeks of training.</div>
+    <div class="muted xs">Use Week A / Week B to alternate two different weeks of training.</div>`}
     <label class="l">Add exercises</label><select data-d="filter">${opt(muscles,D.filter)}</select>
     <select id="cs-lib" style="margin-top:6px">${lib.map(n=>`<option>${esc(n)}</option>`).join("")}</select>
     <label class="l">…or type your own</label>${ownBox("cs-own","cs-lib","Your own exercise")}
@@ -17947,7 +20980,7 @@ VIEWS.create = () => {
     <button class="btn ghost" data-a="cs-saveday" style="margin-top:12px">Save this day to the split</button></div>`;
   if(D.parts.length){
     h += `<h3>Days in this split</h3>`;
-    D.parts.forEach((p,i) => h += `<div class="card row sp"><div><b>${esc(p.name)}</b><div class="muted s">${p.week==="AB"?"":WEEK_LABEL[p.week]+" · "}${p.days.map(d=>DAYS[d]).join(", ")} · ${p.exercises.length} exercises</div></div><button class="btn x" data-a="cs-rmpart" data-i="${i}">✕</button></div>`);
+    D.parts.forEach((p,i) => h += `<div class="card row sp"><div><b>${roll?`${i+1}. `:""}${esc(p.name)}</b><div class="muted s">${roll?"":(p.week==="AB"?"":WEEK_LABEL[p.week]+" · ")+(p.days.map(d=>DAYS[d]).join(", ")||"no weekday")+" · "}${p.exercises.length} exercises</div></div><button class="btn x" data-a="cs-rmpart" data-i="${i}">✕</button></div>`);
   }
   h += `<div class="err">${esc(D.ferr)}</div><button class="btn" style="font-size:17px;padding:15px" data-a="cs-create">Create split</button><div style="height:16px"></div>`;
   return {title:"Create split", html:h};
@@ -17959,9 +20992,14 @@ function effDate(sp, d){ const o = offsetFor(sp, d); return o ? new Date(d.getFu
 function planned(sp, d){
   const o = ownerOn(d); if(!o || o.id!==sp.id) return [];
   const ov = S.moves[sp.id] && S.moves[sp.id][iso(d)];
-  if(ov) return ov.map(id => sp.parts.find(p => p.id===id)).filter(Boolean);
-  const e = effDate(sp, d);
-  return partsOn(sp.parts, e, startFor(sp, e));
+  if(sp.roll){
+    const a = rollAt(sp, d); if(!a) return [];
+    const n = rollPosOn(sp, d), ps = ov ? ov.map(id => sp.parts.find(p => p.id===id)) : a.e.days.includes(wdIdx(d)) ? [rollPart(sp, a.e, n)] : [];
+    return ps.filter(Boolean).map(p => withPicks(p, Math.floor(n/a.e.order.length), iso(d)));
+  }
+  const e = effDate(sp, d), st = startFor(sp, e), fill = p => withPicks(p, weekNo(st, e), iso(d));
+  if(ov) return ov.map(id => sp.parts.find(p => p.id===id)).filter(Boolean).map(fill);
+  return partsOn(sp.parts, e, st).map(fill);
 }
 function lastWorkoutBefore(dayIso){
   let last = ""; S.sets.forEach(x => { if(x.day < dayIso && x.day > last) last = x.day; }); return last;
@@ -17977,8 +21015,14 @@ function firstMissed(sp){
   for(const t = iso(new Date()); iso(d) < t; d.setDate(d.getDate()+1)) if(canCatchUp(sp, iso(d))) return iso(d);
   return null;
 }
+function rollCatchUp(sp, dayIso){   // the missed workout is done today and the order carries on from it
+  const t = iso(new Date()), n = rollPosOn(sp, parse(dayIso)), gone = [];
+  for(let d = parse(dayIso); iso(d) < t; d = addDays(d, 1)) if(planned(sp, d).length) gone.push(iso(d));
+  rollDoOn(sp, t, n); gone.forEach(k => S.moves[sp.id][k] = []);
+}
 function catchUpPlan(sp, dayIso){
   const t = iso(new Date()), today = parse(t), miss = parse(dayIso);
+  if(sp.roll) return {name: planned(sp, miss).map(p => p.name).join(" + "), preview: rollTry(sp, () => { rollCatchUp(sp, dayIso); return rollWeek(sp, today); })};
   const days = Math.round((today - miss) / 864e5);
   const newOff = offsetFor(sp, miss) + days;          // today now follows the pattern of the missed day
   const out = {};                                      // missed days up to yesterday are marked as moved
@@ -17997,6 +21041,7 @@ function forwardPlan(sp, dayIso){
   const r = parse(dayIso); let n = null;
   for(let i=1; i<=14; i++){ const d = new Date(r); d.setDate(d.getDate()+i); if(planned(sp, d).length){ n = d; break; } }
   if(!n) return null;
+  if(sp.roll){ const k = rollPosOn(sp, r); return {next: n, name: rollPart(sp, rollAt(sp, r).e, k).name, preview: rollTry(sp, () => { rollDoOn(sp, dayIso, k); return rollWeek(sp, r); })}; }
   const days = Math.round((n - r) / 864e5), newOff = offsetFor(sp, n) - days;
   const trial = Object.assign({}, sp, {shiftLog: (sp.shiftLog||[]).filter(e => e[0] < dayIso).concat([[dayIso, newOff]])});
   const keepMoves = S.moves[sp.id]; S.moves[sp.id] = Object.fromEntries(Object.entries(keepMoves||{}).filter(([k]) => k < dayIso));
@@ -18005,7 +21050,7 @@ function forwardPlan(sp, dayIso){
   S.moves[sp.id] = keepMoves;
   return {next: n, newOff, preview, name: planned(sp, n).map(p => p.name).join(" + ")};
 }
-function snapshot(sp){ return JSON.stringify({moves: S.moves[sp.id]||{}, shift: sp.shiftLog||[]}); }
+function snapshot(sp){ return JSON.stringify({moves: S.moves[sp.id]||{}, shift: sp.shiftLog||[], roll: sp.rollLog}); }
 function applyMoves(sp, out){
   (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp));
   S.moves[sp.id] = Object.assign(S.moves[sp.id]||{}, out); save();
@@ -18036,13 +21081,14 @@ function suggestion(ex, day){
   const [pd, prev] = lastSession(ex, day), m = exMeta(ex);
   const work = prev.filter(x => x.kind==="main" || x.kind==="superset" || (m.bw && x.kind==="circuit"));
   if(!work.length) return null;
-  const gi = gapInfo(ex, day), cut = gi.pct/100;
+  const gi = gapInfo(ex, day), cut = gi.pct/100, belt = m.bw && /^(Pull|Chin)-Ups$/.test(ex) && work.some(x => x.w>0);
+  if(belt) m.bw = false;   // weight belt logged: progress the added weight instead of the reps
   if(m.bw){
     const best = Math.max(...work.map(x => x.r)), w = Math.max(...work.map(x => x.w)), u = m.unit==="s" ? "seconds" : m.unit==="m" ? "metres" : "reps";
     if(cut && m.unit!=="m") return {pd, m, topW:w, topR:best, w, r:Math.max(1, Math.round(best*(1-cut))), inc:0, gap:gi,
       why:`Eased back ${gi.pct}% after your break - build back up from here.`, warmW:0, warmR:Math.max(m.unit==="s" ? 10 : 5, Math.round(best*(1-cut)/2))};
     if(m.band && best >= 20) return {pd, m, topW:w, topR:best, w, r:12, inc:0, why:`You hit ${best} reps - move up to a stronger band and drop back to 12 reps.`, warmW:0, warmR:10};
-    return {pd, m, topW:w, topR:best, w, r:best+m.step, inc:0, why: m.step ? `Add ${m.step} ${u} to your best set each session.` : `Keep the same distance and try to beat your time.`,
+    return {pd, m, topW:w, topR:best, w, r:best+m.step, inc:0, why: m.next && best >= 8 ? `Add a rep each session. You're at ${best}, so superset them with ${m.next} to make it harder - no weight belt needed.` : m.step ? `Add ${m.step} ${u} to your best set each session.` : `Keep the same distance and try to beat your time.`,
             warmW:0, warmR:Math.max(m.unit==="s" ? 10 : 5, Math.round(best/2))};
   }
   const [lo, hi] = m.range, inc = m.inc;
@@ -18176,18 +21222,21 @@ function celebrate(secs, skipped){
 
 // ---------- edit / reset splits ----------
 function originalParts(sp){
-  if(sp.builtin){ const b = DATA.BUILTIN.find(x => x.name===sp.name); return b ? b.parts.map(p => ({name:p[0],days:p[1],week:p[2],exercises:p[3]})) : null; }
+  if(sp.builtin){ const b = DATA.BUILTIN.find(x => x.name===sp.name); return b ? b.parts.map(fromData) : null; }
   return sp.orig || null;
 }
+const originalRoll = sp => { const b = sp.builtin && DATA.BUILTIN.find(x => x.name===sp.name); return (b ? b.roll : sp.origRoll) || sp.roll.days; };
 function isModified(sp){
   const o = originalParts(sp); if(!o) return false;
   const k = ps => JSON.stringify(ps.map(p => [p.name,p.days.slice().sort(),p.week,p.exercises]));
-  return k(o) !== k(sp.parts);
+  return k(o) !== k(sp.parts) || (!!sp.roll && sp.roll.days.join()!==originalRoll(sp).join());
 }
 function resetSplit(sp){
   const o = originalParts(sp); if(!o) return;
-  if(o.length===sp.parts.length) sp.parts.forEach((p,i) => { p.name=o[i].name; p.days=o[i].days.slice(); p.week=o[i].week; p.exercises=o[i].exercises.slice(); });
-  else sp.parts = o.map(p => ({id:nextId(),name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}));
+  // match days by name first, so a reordered split keeps its notes and extras on the right workout
+  const same = o.map(q => sp.parts.find(p => p.name===q.name && p.week===q.week)), spare = sp.parts.filter(p => !same.includes(p));
+  sp.parts = cloneParts(o).map((q, i) => ({id:(same[i] || spare.shift() || {id:nextId()}).id, ...q}));
+  if(sp.roll){ sp.roll.days = originalRoll(sp).slice(); rollSync(sp); }
   save();
 }
 const partOf = el => splitById(el.dataset.id).parts.find(p => p.id===Number(el.dataset.p));
@@ -18197,27 +21246,29 @@ VIEWS.edit = id => {
   if(ND.sid!==sp.id) ND = {sid:sp.id, name:"", days:[], week:"AB", err:""};
   const wk = {AB:0,A:1,B:2};
   const weekSel = (cur, extra) => `<select ${extra}>${Object.keys(WEEK_CHOICES).map(k => `<option${WEEK_CHOICES[k]===cur?" selected":""}>${k}</option>`).join("")}</select>`;
-  let h = `<h2 style="margin-top:14px">${esc(sp.name)}</h2><div class="muted s">Rename days, choose their weekdays, and add, remove or reorder exercises. Changes save straight away.</div>`;
-  sp.parts.slice().sort((a,b) => (wk[a.week]-wk[b.week]) || (Math.min(...a.days,9)-Math.min(...b.days,9))).forEach(p => {
+  let h = `<h2 style="margin-top:14px">${esc(sp.name)}</h2><div class="muted s">${sp.roll ? "Choose your training days, change the order of the workouts," : "Rename days, choose their weekdays,"} and add, remove or reorder exercises. Changes save straight away.</div>`;
+  if(sp.roll) h += `<div class="card" style="margin-top:12px"><b>Training days</b><div class="tog" style="margin-top:8px">${DAYS.map((dn,i) => `<button class="${sp.roll.days.includes(i)?"on":""}" data-a="ed-rday" data-id="${sp.id}" data-i="${i}">${dn}</button>`).join("")}</div>
+    <div class="muted xs" style="margin-top:6px">The workouts run in order over these days, and each week starts where the last one stopped.</div></div>`;
+  sp.parts.slice().sort((a,b) => sp.roll ? 0 : (wk[a.week]-wk[b.week]) || (Math.min(...a.days,9)-Math.min(...b.days,9))).forEach(p => {
     const at = `data-id="${sp.id}" data-p="${p.id}"`;
     h += `<div class="card" style="margin-top:12px">
-      <div class="row"><input class="pname grow" value="${esc(p.name)}" data-c="ed-pname" ${at} aria-label="Day name"><button class="btn x" data-a="ed-delpart" ${at} aria-label="Delete this day">🗑</button></div>
-      <label class="l">Weekdays</label><div class="tog">${DAYS.map((dn,i) => `<button class="${p.days.includes(i)?"on":""}" data-a="ed-day" ${at} data-i="${i}">${dn}</button>`).join("")}</div>
-      <label class="l">Which week?</label>${weekSel(p.week, `data-c="ed-week" ${at}`)}
+      <div class="row">${sp.roll ? `<b class="acc">${sp.parts.indexOf(p)+1}.</b>` : ""}<input class="pname grow" value="${esc(p.name)}" data-c="ed-pname" ${at} aria-label="Day name">${sp.roll ? `<button class="btn x" style="color:var(--text)" data-a="ed-pmv" ${at} data-d="-1" aria-label="Move workout earlier">▲</button><button class="btn x" style="color:var(--text)" data-a="ed-pmv" ${at} data-d="1" aria-label="Move workout later">▼</button>` : ""}<button class="btn x" data-a="ed-delpart" ${at} aria-label="Delete this day">🗑</button></div>
+      ${sp.roll ? "" : `<label class="l">Weekdays</label><div class="tog">${DAYS.map((dn,i) => `<button class="${p.days.includes(i)?"on":""}" data-a="ed-day" ${at} data-i="${i}">${dn}</button>`).join("")}</div>
+      <label class="l">Which week?</label>${weekSel(p.week, `data-c="ed-week" ${at}`)}`}
       <label class="l">Exercises</label>`;
     if(!p.exercises.length) h += `<div class="muted s">No exercises on this day yet.</div>`;
-    p.exercises.forEach((e,i) => h += `<div class="row sp exrow"><span class="grow">${esc(e)}</span>
+    p.exercises.forEach((e,i) => h += `<div class="row sp exrow"><span class="grow">${exLabel(e, p)}</span>
       <button class="btn x" style="color:var(--text)" data-a="ed-mv" ${at} data-i="${i}" data-d="-1" aria-label="Move up">▲</button>
       <button class="btn x" style="color:var(--text)" data-a="ed-mv" ${at} data-i="${i}" data-d="1" aria-label="Move down">▼</button>
       <button class="btn x" data-a="ed-rm" ${at} data-i="${i}" aria-label="Remove">✕</button></div>`);
-    h += `<label class="l">Add an exercise</label>${filterSel("ed-lib-"+p.id)}<select id="ed-lib-${p.id}" style="margin-top:6px"><option value="">Choose from the list…</option>${exOptions("All")}</select>
+    h += `<label class="l">Add an exercise</label>${filterSel("ed-lib-"+p.id, true)}<select id="ed-lib-${p.id}" style="margin-top:6px"><option value="">Choose from the list…</option>${exOptions("All")}</select>
       <div style="margin-top:6px">${ownBox("ed-own-"+p.id,"ed-lib-"+p.id,"…or type your own")}</div><div class="err" id="ed-err-${p.id}"></div>
       <button class="btn ghost" style="margin-top:6px" data-a="ed-add" ${at}>+ Add to ${esc(p.name)}</button></div>`;
   });
   h += `<div class="card" style="margin-top:16px;border:1.5px dashed var(--card2)"><b style="font-size:16px">+ Add a day</b>
     <label class="l">Day name</label><input id="nd-name" data-nd="name" value="${esc(ND.name)}" placeholder="e.g. Arms">
-    <label class="l">Which days of the week?</label><div class="tog">${DAYS.map((dn,i) => `<button class="${ND.days.includes(i)?"on":""}" data-a="nd-day" data-i="${i}">${dn}</button>`).join("")}</div>
-    <label class="l">Which week?</label>${weekSel(ND.week, `data-nd="week"`)}
+    ${sp.roll ? "" : `<label class="l">Which days of the week?</label><div class="tog">${DAYS.map((dn,i) => `<button class="${ND.days.includes(i)?"on":""}" data-a="nd-day" data-i="${i}">${dn}</button>`).join("")}</div>
+    <label class="l">Which week?</label>${weekSel(ND.week, `data-nd="week"`)}`}
     <div class="err">${esc(ND.err)}</div><button class="btn ghost" data-a="nd-add" data-id="${sp.id}">Add this day</button>
     <div class="muted xs" style="margin-top:4px">You can add its exercises straight after.</div></div>`;
   h += `<button class="btn alt" style="color:var(--danger)" data-a="reset-split" data-id="${sp.id}">↺ Reset split to original</button>
@@ -18313,7 +21364,7 @@ VIEWS.circuit = (id, day, name) => {
     if(nx){ const r = nx.bi===f.bi ? (f.b.rest ?? c.rest) : (f.b.restAfter ?? c.rest);
       if(r) h += `<div class="card row sp rest-card"><span><b>Rest</b> <span class="muted">· ${r} seconds</span></span><button class="btn alt sm" data-a="rest-timer" data-s="${r}">Start timer</button></div>`; }
   });
-  h += `<div class="err" id="cxerr"></div><button class="btn" data-a="save-circuit" data-day="${day}" data-name="${esc(name)}">Save circuit</button>`;
+  h += `<div class="err" id="cxerr"></div><button class="btn" data-a="save-circuit" data-id="${id}" data-day="${day}" data-name="${esc(name)}">Save circuit</button>`;
   if(Object.keys(today).length) h += `<div class="muted s" style="margin-top:6px;text-align:center">Saved for this day - saving again replaces it.</div>`;
   const tips = c.tips && c.tips.length ? c.tips : DEFAULT_CTIPS;
   h += `<div class="hintbox"><button class="hintbtn" id="hint-open" data-a="hints">💡 Show hints</button>
@@ -18349,7 +21400,7 @@ VIEWS.warmup = (id, day, name) => {
     <div class="muted xs" style="margin-top:4px">About 40% and 80% of today's suggested working weight (${fmt(ws.work)} kg). Rest a minute or two, then start your working sets.</div>`;
   h += `</div>`;
   if(sp && id!=="0") h += done ? `<div class="card done-card">✓ <b>Warm-up done</b> <button class="linkbtn" data-a="wu-undo" data-day="${day}">Undo</button></div>`
-    : `<button class="btn" data-a="wu-done" data-day="${day}" data-name="${esc(name)}">✓ Warm-up done</button>`;
+    : `<button class="btn" data-a="wu-done" data-id="${id}" data-day="${day}" data-name="${esc(name)}">✓ Warm-up done</button>`;
   const others = allCircuits().filter(n => isWarmup(n) && n!==name);
   h += `<h3>Different warm-up</h3>${others.map(n => `<button class="btn ghost" style="margin:4px 0" data-a="nav" data-to="warmup/${id}/${day}/${slug(n)}">${esc(n.replace("Warm-up: ",""))}</button>`).join("")}`;
   h += `<div class="hintbox"><button class="hintbtn" id="hint-open" data-a="hints">💡 Why warm up like this?</button>
@@ -18382,7 +21433,7 @@ VIEWS.tryworkout = (id, day, sid) => {
   }
   let h = `<h2 style="margin-top:14px">${esc(t.name)}</h2><div class="muted s" style="margin-bottom:8px">Tap a day to do it on ${esc(longDate(parse(day)))}.</div>`;
   t.parts.forEach(p => h += `<div class="card tap" data-a="try-add" data-kind="part" data-sid="${t.id}" data-pid="${p.id}" data-day="${day}" data-back="2">
-    <div class="row sp"><b style="font-size:16px">${esc(p.name)}</b><b class="acc">Add ›</b></div><div class="muted s">${p.exercises.map(esc).join(" · ")}</div></div>`);
+    <div class="row sp"><b style="font-size:16px">${esc(p.name)}</b><b class="acc">Add ›</b></div><div class="muted s">${p.exercises.map(e => exLabel(e, p)).join(" · ")}</div></div>`);
   return {title:"Pick a day", html:h};
 };
 
@@ -18518,15 +21569,15 @@ function saveSet(el){
   const rows = [["main",ex,w,r]];
   const chk = k => document.getElementById("c-"+k).checked;
   if(chk("sup")){
-    const partner = canon(val("sup-own").trim() || val("sup-ex").trim()), sw = parseW(val("sup-w")), sr = parseR(val("sup-r"));
+    const partner = canon(val("sup-own").trim() || val("sup-ex").trim()), sw = (exMeta(partner).bw && !val("sup-w").trim()) ? 0 : parseW(val("sup-w")), sr = parseR(val("sup-r"));
     if(!partner || sw===null || sr===null){ err.textContent = "Superset: choose or type an exercise and enter its weight and reps."; return; }
     if(partner.toLowerCase()===ex.toLowerCase()){ err.textContent = "Superset: pick a different exercise."; return; }
     rows.push(["superset",partner,sw,sr]); rememberEx(partner);
-    if($("#sup-save").checked) S.pairs[ex] = partner; else delete S.pairs[ex];
+    if(!$("#sup-save").checked) unpair(ex, id, day); else if(S.pairs[ex] || dayPair(ex, id, day)!==partner) S.pairs[ex] = partner;
   }
   if(chk("drop")){ const dw = parseW(val("drop-w")), dr = parseR(val("drop-r")); if(dw===null||dr===null){ err.textContent = "Dropset: enter a weight (kg) and reps."; return; } rows.push(["drop",ex,dw,dr]); }
   if(chk("pause")){ const pw = parseW(val("pause-w")), pr = parseR(val("pause-r")); if(pw===null||pr===null){ err.textContent = "Pause set: enter a weight (kg) and reps."; return; } rows.push(["pause",ex,pw,pr]); }
-  addGroup(day,rows); rerender();
+  autoStart(id, day); addGroup(day,rows); rerender();
 }
 function addExtra(el){
   const {id,day} = el.dataset, sp = splitById(id), err = $("#axerr");
@@ -18540,7 +21591,7 @@ function addExtra(el){
   save(); rerender();
 }
 function editDays(el){
-  const sp = splitById(el.dataset.id), {y,m} = el.dataset;
+  const sp = splitById(el.dataset.id), {y,m} = el.dataset; if(sp.roll) return go("edit/"+sp.id);
   const ov = document.createElement("div"); ov.className = "mod";
   ov.innerHTML = `<div><b style="font-size:18px">Workout days</b>${sp.parts.map(p => `<div style="margin-top:12px"><b>${esc(p.name)}</b>${p.week==="AB"?"":` <span class="muted s">(${WEEK_LABEL[p.week]})</span>`}
     <div class="tog" style="margin-top:6px" data-part="${p.id}">${DAYS.map((d,i)=>`<button class="${p.days.includes(i)?"on":""}" data-a="tgl">${d}</button>`).join("")}</div></div>`).join("")}
@@ -18563,7 +21614,7 @@ function importData(file){
     let j = null, when = ""; try { const raw = JSON.parse(fr.result); when = raw.exported ? new Date(raw.exported).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}) : ""; j = migrate(raw); } catch(e){}
     if(!j) return tell("That doesn't look like a Split & Lift backup.");
     const mine = j.splits.filter(s => !s.builtin).length, sessions = new Set(j.sets.map(x => x.day)).size;
-    const custom = new Set([...(j.customEx||[]), ...j.splits.flatMap(s => s.parts.flatMap(p => p.exercises)), ...j.sets.map(x => x.ex), ...j.extras.map(x => x.name)].filter(e => !DATA.EXERCISES[e] && !DATA.CIRCUITS[e] && !(j.circuits||{})[e])).size, circs = Object.keys(j.circuits||{}).length;
+    const custom = new Set([...(j.customEx||[]), ...j.splits.flatMap(s => s.parts.flatMap(p => p.exercises)), ...j.sets.map(x => x.ex), ...j.extras.map(x => x.name)].filter(e => !DATA.EXERCISES[e] && !DATA.CIRCUITS[e] && !isSlot(e) && !(j.circuits||{})[e])).size, circs = Object.keys(j.circuits||{}).length;
     ask(`Backup${when ? " from "+when : ""}: ${mine} of your own split${mine===1?"":"s"}, ${custom} custom exercise${custom===1?"":"s"}, ${circs} of your own circuit${circs===1?"":"s"}, ${j.sets.length} logged sets over ${sessions} day${sessions===1?"":"s"}, plus notes, bodyweight and extra exercises. Replace everything on this device with it?`,
       "Replace my data", () => { S = j; save(); PG.ex = null; rerender(); });
   };
@@ -18583,9 +21634,18 @@ const ACTIONS = {
   tips: el => go(`tips/${el.dataset.id}/${el.dataset.day}/${slug(el.dataset.ex)}`),
   "save-bw": el => { const v = parseW(val("bw")); if(!v){ $("#bwerr").textContent = "Enter a weight in kg"; return; } S.bw[el.dataset.day] = v; save(); rerender(); },
   "add-extra": addExtra,
+  swap: el => {   // pick a different exercise for a variation slot, just for this day
+    const {day, slot, ex} = el.dataset, cur = JSON.parse(el.dataset.cur), opts = DATA.SLOTS[slot].of.filter(o => !cur.includes(o));
+    const ov = document.createElement("div"); ov.className = "mod";
+    ov.innerHTML = `<div><b style="font-size:18px">Swap ${esc(ex)}</b><div class="muted s" style="margin:2px 0 6px">For this day only. Next time it rotates as normal.</div>
+      ${opts.map(o => `<button class="btn ghost" data-v="${esc(o)}">${esc(o)}</button>`).join("")}<button class="btn alt" data-v="">Cancel</button></div>`;
+    ov.addEventListener("click", e => { const b = e.target.closest("[data-v]"); if(!b && e.target!==ov) return; ov.remove();
+      if(b && b.dataset.v){ (S.picks[day] = S.picks[day]||{})[slot] = cur.map(c => c===ex ? b.dataset.v : c); save(); rerender(); } });
+    document.body.appendChild(ov);
+  },
   "del-extra": el => { S.extras = S.extras.filter(e => e.id!==Number(el.dataset.eid)); save(); rerender(); },
   "save-set": saveSet,
-  "del-group": el => { S.sets = S.sets.filter(x => x.grp!==Number(el.dataset.g)); save(); rerender(); },
+  "del-group": el => { const row = S.sets.find(x => x.grp===Number(el.dataset.g)); S.sets = S.sets.filter(x => x.grp!==Number(el.dataset.g)); if(row) autoCancel(row.day); save(); rerender(); },
   "edit-days": editDays,
   tgl: el => el.classList.toggle("on"),
   "pg-all": () => { PG.all = !PG.all; rerender(); },
@@ -18610,14 +21670,14 @@ const ACTIONS = {
     p.exercises.push(nm); rememberEx(nm); save(); rerender();
   },
   "use-sugg": el => { $("#lw").value = el.dataset.w==="" ? "" : fmt(el.dataset.w); $("#lr").value = el.dataset.r; },
-  unpair: el => { delete S.pairs[el.dataset.ex]; save(); rerender(); },
+  unpair: el => { unpair(el.dataset.ex, el.dataset.id, el.dataset.day); save(); rerender(); },
   hints: () => { HINTS = !HINTS; $("#hint-open").classList.toggle("hidden",HINTS); $("#hint-body").classList.toggle("hidden",!HINTS); if(HINTS) $("#hint-body").scrollIntoView({block:"nearest",behavior:"smooth"}); },
   notes: el => openNotes({key: el.dataset.day+"|"+el.dataset.ex, lib: el.dataset.ex, title: el.dataset.ex, day: el.dataset.day}),
   "part-notes": el => openNotes({key: el.dataset.day+"|part:"+el.dataset.pid, lib: "part:"+el.dataset.pid, title: el.dataset.name, day: el.dataset.day}),
   complete: el => { const ck = el.dataset.id+"|"+el.dataset.day, t0 = S.timers[ck], secs = t0 ? (Date.now()-t0)/1000 : null;
-    S.completed[ck] = Date.now(); if(secs) S.durations[ck] = Math.round(secs); delete S.timers[ck]; save(); celebrate(secs, Number(el.dataset.sk||0) > 0); },
+    S.completed[ck] = Date.now(); if(secs) S.durations[ck] = Math.round(secs); delete S.timers[ck]; delete S.autoTimers[ck]; save(); celebrate(secs, Number(el.dataset.sk||0) > 0); },
   "wo-start": el => { S.timers[el.dataset.ck] = Date.now(); save(); rerender(); },
-  "wo-reset": el => ask("Reset the workout timer? It stops and you can start it again.", "Reset timer", () => { delete S.timers[el.dataset.ck]; save(); rerender(); }),
+  "wo-reset": el => ask("Reset the workout timer? It stops and you can start it again.", "Reset timer", () => { delete S.timers[el.dataset.ck]; delete S.autoTimers[el.dataset.ck]; save(); rerender(); }),
   skip: el => { const {day, ex} = el.dataset; (S.skips[day] = S.skips[day] || []).includes(ex) || S.skips[day].push(ex); save(); if(el.dataset.back) history.back(); else rerender(); },
   unskip: el => { const {day, ex} = el.dataset; S.skips[day] = (S.skips[day]||[]).filter(e => e!==ex); if(!S.skips[day].length) delete S.skips[day]; save(); rerender(); },
   "stack-save": () => { const v = val("stack-in").split(/[,\s]+/).filter(Boolean).map(x => Number(x.replace(",", "."))), err = $("#stackerr");
@@ -18633,6 +21693,14 @@ const ACTIONS = {
   },
   postpone: el => {
     const sp = splitById(el.dataset.id), day = el.dataset.day, names = planned(sp, parse(day)).map(p => p.name).join(" + ");
+    if(sp.roll){   // the whole order waits for the next training day
+      const n = rollPosOn(sp, parse(day)), days = rollAt(sp, parse(day)).e.days; let nx = addDays(parse(day), 1); while(!days.includes(wdIdx(nx))) nx = addDays(nx, 1);
+      return ask(`Move ${names} to ${shortDay(nx)}, your next training day? The other workouts follow on in the same order after it.`, "Postpone", () => {
+        (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp));
+        rollMark(sp, iso(addDays(parse(day), 1)), n); (S.moves[sp.id] = S.moves[sp.id]||{})[day] = []; save();
+        history.replaceState(null, "", `#/day/${sp.id}/${iso(nx)}`); render(false);
+      });
+    }
     const {out, until} = shiftPlan(sp, day), next = parse(day); next.setDate(next.getDate()+1);
     ask(`Move ${names} to ${shortDay(next)}? The workouts after it each move one day later${until ? `, using your rest day on ${shortDay(until)}` : ""}. Then your normal pattern carries on.`, "Postpone", () => {
       applyMoves(sp, out); history.replaceState(null, "", `#/day/${sp.id}/${iso(next)}`); render(false);
@@ -18640,9 +21708,10 @@ const ACTIONS = {
   },
   catchup: el => {
     const sp = splitById(el.dataset.id), day = el.dataset.day, t = iso(new Date()), {out, newOff, preview, name} = catchUpPlan(sp, day);
-    ask(`Do ${name} today? Your split carries on from this workout in its normal order, rest days included, and keeps going in that order from now on.\n\n${preview.join("\n")}`,
+    ask(`Do ${name} today? Your split carries on from this workout in its normal order${sp.roll ? " on your training days" : ", rest days included, and keeps going in that order from now on"}.\n\n${preview.join("\n")}`,
       "Do it today", () => {
         (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp));
+        if(sp.roll){ rollCatchUp(sp, day); save(); history.replaceState(null, "", `#/day/${sp.id}/${t}`); return render(false); }
         const moves = Object.fromEntries(Object.entries(S.moves[sp.id]||{}).filter(([k]) => k < t));   // old postpones no longer line up
         S.moves[sp.id] = Object.assign(moves, out);
         sp.shiftLog = (sp.shiftLog||[]).filter(e => e[0] < t).concat([[t, newOff]]);
@@ -18651,9 +21720,10 @@ const ACTIONS = {
   },
   forward: el => {
     const sp = splitById(el.dataset.id), day = el.dataset.day, fw = forwardPlan(sp, day); if(!fw) return;
-    ask(`Do ${fw.name} on ${day===iso(new Date()) ? "today" : shortDay(parse(day))}? Your split then carries on in its normal order from this workout, rest days included.\n\n${fw.preview.join("\n")}`,
+    ask(`Do ${fw.name} on ${day===iso(new Date()) ? "today" : shortDay(parse(day))}? Your split then carries on in its normal order from this workout${sp.roll ? " on your training days" : ", rest days included"}.\n\n${fw.preview.join("\n")}`,
       "Bring it forward", () => {
         (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp));
+        if(sp.roll){ rollDoOn(sp, day, rollPosOn(sp, parse(day))); save(); return rerender(); }
         S.moves[sp.id] = Object.fromEntries(Object.entries(S.moves[sp.id]||{}).filter(([k]) => k < day));
         sp.shiftLog = (sp.shiftLog||[]).filter(e => e[0] < day).concat([[day, fw.newOff]]);
         save(); rerender();
@@ -18667,11 +21737,11 @@ const ACTIONS = {
     REST = setInterval(() => { left--; if(!el.isConnected){ clearInterval(REST); REST = null; return; }
       if(left<=0){ clearInterval(REST); REST = null; el.textContent = "Done ✓"; try { navigator.vibrate && navigator.vibrate([200,100,200]); } catch(e){} } else show(); }, 1000);
   },
-  "wu-done": el => { const {day, name} = el.dataset; S.warmups[day] = [name]; save(); history.back(); },
-  "wu-undo": el => { delete S.warmups[el.dataset.day]; save(); rerender(); },
+  "wu-done": el => { const {day, name} = el.dataset; S.warmups[day] = [name]; autoStart(el.dataset.id, day); save(); history.back(); },
+  "wu-undo": el => { delete S.warmups[el.dataset.day]; autoCancel(el.dataset.day); save(); rerender(); },
   "undo-move": el => {
     const id = el.dataset.id, sp = splitById(id), prev = JSON.parse(S.moveLog[id].pop());
-    if(prev && prev.moves){ S.moves[id] = prev.moves; sp.shiftLog = prev.shift; } else S.moves[id] = prev;   // older undo entries held moves only
+    if(prev && prev.moves){ S.moves[id] = prev.moves; sp.shiftLog = prev.shift; if(sp.roll && prev.roll) sp.rollLog = prev.roll; } else S.moves[id] = prev;   // older undo entries held moves only
     save(); rerender();
   },
   circuit: el => go(`${isWarmup(el.dataset.ex) ? "warmup" : "circuit"}/${el.dataset.id}/${el.dataset.day}/${slug(el.dataset.ex)}`),
@@ -18692,7 +21762,7 @@ const ACTIONS = {
     S.sets = S.sets.filter(x => !(x.day===day && x.cname===name));
     [...new Set(out.map(o => o.ri))].forEach(ri => { const grp = nextId();
       out.filter(o => o.ri===ri).forEach(o => S.sets.push({id:nextId(), day, grp, kind:"circuit", ex:o.ex, w:o.w, r:o.r, cname:name, rd:ri, ci:o.ci, tg:o.tg, tw:o.tw})); });
-    save(); history.back();
+    autoStart(el.dataset.id, day); save(); history.back();
   },
   "cx-fill": () => $$("input[data-t]").forEach(i => { if(!i.value.trim()) i.value = i.dataset.t==="null" ? "" : fmt(Number(i.dataset.t)); }),
   "cx-timer": el => {
@@ -18723,7 +21793,7 @@ const ACTIONS = {
   "try-add": el => {
     const {day, kind} = el.dataset; let g;
     if(kind==="circuit") g = {id:nextId(), name:el.dataset.name, from:"", exercises:[el.dataset.name]};
-    else { const sp = splitById(el.dataset.sid), p = sp.parts.find(x => String(x.id)===el.dataset.pid); g = {id:nextId(), name:p.name, from:sp.name, exercises:p.exercises.slice()}; }
+    else { const sp = splitById(el.dataset.sid), p = sp.parts.find(x => String(x.id)===el.dataset.pid); const f = withPicks(p, weekNo(null, parse(day)), day); g = {id:nextId(), name:p.name, from:sp.name, exercises:f.exercises.slice(), pairs:Object.assign({}, p.pairs)}; }
     (S.guest[day] = S.guest[day] || []).push(g); save(); history.go(-Number(el.dataset.back));
   },
   "del-guest": el => { const day = el.dataset.day; S.guest[day] = (S.guest[day]||[]).filter(g => g.id!==Number(el.dataset.gid)); if(!S.guest[day].length) delete S.guest[day]; save(); rerender(); },
@@ -18750,19 +21820,25 @@ const ACTIONS = {
       if(left<=0){ clearInterval(REST); REST = null; el.textContent = "Rest done ✓"; try { navigator.vibrate && navigator.vibrate([200,100,200]); } catch(e){} }
       else el.textContent = left+" s"; }, 1000);
   },
+  "ed-rday": el => { const sp = splitById(el.dataset.id), i = Number(el.dataset.i), ds = sp.roll.days;
+    if(ds.length===1 && ds.includes(i)) return tell("You need at least one training day.");
+    sp.roll.days = ds.includes(i) ? ds.filter(x => x!==i) : [...ds, i].sort(); rollSync(sp); save(); rerender(); },
+  "ed-pmv": el => { const ps = splitById(el.dataset.id).parts, i = ps.indexOf(partOf(el)), j = i+Number(el.dataset.d);
+    if(j>=0 && j<ps.length){ [ps[i], ps[j]] = [ps[j], ps[i]]; rollSync(splitById(el.dataset.id)); save(); rerender(); } },
   "ed-day": el => { const p = partOf(el), i = Number(el.dataset.i); p.days = p.days.includes(i) ? p.days.filter(x => x!==i) : [...p.days, i].sort(); save(); rerender(); },
   "ed-delpart": el => { const sp = splitById(el.dataset.id), p = partOf(el);
     if(sp.parts.length<=1) return tell("A split needs at least one day.");
-    ask(`Delete "${p.name}" from ${sp.name}? Anything you've logged is kept.`, "Delete day", () => { sp.parts = sp.parts.filter(x => x!==p); save(); rerender(); }); },
+    ask(`Delete "${p.name}" from ${sp.name}? Anything you've logged is kept.`, "Delete day", () => { sp.parts = sp.parts.filter(x => x!==p); rollSync(sp); save(); rerender(); }); },
   "nd-day": el => { const i = Number(el.dataset.i); ND.days = ND.days.includes(i) ? ND.days.filter(x => x!==i) : [...ND.days, i].sort(); rerender(); },
   "nd-add": el => {
     const sp = splitById(el.dataset.id), nm = ND.name.trim();
     if(!nm) ND.err = "Give the day a name.";
-    else if(!ND.days.length) ND.err = "Pick at least one weekday.";
+    else if(!sp.roll && !ND.days.length) ND.err = "Pick at least one weekday.";
     else if(sp.parts.some(p => p.name.toLowerCase()===nm.toLowerCase() && p.week===ND.week)) ND.err = `There's already a day called "${nm}" for that week.`;
-    else { sp.parts.push({id:nextId(), name:nm, days:ND.days.slice(), week:ND.week, exercises:[]}); ND = {sid:sp.id, name:"", days:[], week:"AB", err:""}; save(); }
+    else { sp.parts.push({id:nextId(), name:nm, days:ND.days.slice(), week:ND.week, exercises:[]}); rollSync(sp); ND = {sid:sp.id, name:"", days:[], week:"AB", err:""}; save(); }
     rerender();
   },
+  "cs-rday": el => { const i = Number(el.dataset.i); D.rollDays = D.rollDays.includes(i) ? D.rollDays.filter(x=>x!==i) : [...D.rollDays,i].sort(); rerender(); },
   "cs-day": el => { const i = Number(el.dataset.i); D.days = D.days.includes(i) ? D.days.filter(x=>x!==i) : [...D.days,i].sort(); rerender(); },
   "cs-addex": () => {
     const nm = canon(val("cs-own").trim() || val("cs-lib").trim());
@@ -18781,8 +21857,11 @@ const ACTIONS = {
     if(!nm) D.ferr = "Give your split a name.";
     else if(S.splits.some(s=>s.name.toLowerCase()===nm.toLowerCase())) D.ferr = `A split called "${nm}" already exists.`;
     else if(!D.parts.length) D.ferr = "Add at least one day with exercises.";
+    else if(D.mode==="roll" && !D.rollDays.length) D.ferr = "Pick at least one training day.";
+    else if(D.mode!=="roll" && D.parts.some(p => !p.days.length)) D.ferr = `"${D.parts.find(p => !p.days.length).name}" has no weekday. Remove it and add it again with one.`;
     else {
-      const sp = {id:nextId(),name:nm,desc:"Your own split.",builtin:false,start:null,orig:cloneParts(D.parts),parts:D.parts.map(p=>({id:nextId(),name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}))};
+      const roll = D.mode==="roll"; if(roll) D.parts.forEach(p => { p.days = []; p.week = "AB"; });
+      const sp = {id:nextId(),name:nm,desc:roll ? "Your own rolling split." : "Your own split.",builtin:false,start:null,...(roll ? {roll:{days:D.rollDays.slice()}, origRoll:D.rollDays.slice()} : {}),orig:cloneParts(D.parts),parts:D.parts.map(p=>({id:nextId(),name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}))};
       sp.parts.forEach(p => p.exercises.forEach(rememberEx));
       S.splits.push(sp); setActive(sp.id); D = null; const t = new Date();
       history.replaceState(null,"","#/home"); return go(`split/${sp.id}/${t.getFullYear()}/${t.getMonth()+1}`);
@@ -18793,7 +21872,7 @@ const ACTIONS = {
 function addDay(){
   const nm = D.partName.trim();
   if(!nm){ D.err = "Give this day a name."; return false; }
-  if(!D.days.length){ D.err = "Pick at least one weekday for this day."; return false; }
+  if(D.mode!=="roll" && !D.days.length){ D.err = "Pick at least one weekday for this day."; return false; }
   if(!D.exs.length){ D.err = "Add at least one exercise."; return false; }
   if(D.parts.some(p => p.name.toLowerCase()===nm.toLowerCase() && p.week===D.week)){ D.err = `You already have a day called "${nm}" for that week.`; return false; }
   D.err = ""; D.ferr = "";
@@ -18820,6 +21899,7 @@ document.addEventListener("change", e => {
   if(c==="ed-pname"){ const p = partOf(t), v = t.value.trim(); if(v){ p.name = v; save(); } else t.value = p.name; return; }
   if(c==="ed-week"){ partOf(t).week = WEEK_CHOICES[t.value]; save(); rerender(); return; }
   if(t.dataset && t.dataset.nd==="week"){ ND.week = WEEK_CHOICES[t.value]; return; }
+  if(t.id==="sup-ex"){ $("#sup-w-lab").textContent = exMeta(t.value).bw ? "Added weight (kg, optional)" : "Weight (kg)"; return; }
   if(c==="pg-ex"){ PG.ex = t.value; PG.all = false; rerender(); }
   else if(c==="pg-part"){ PG.part = t.value; PG.ex = null; PG.all = false; rerender(); }
   else if(c==="pg-met"){ PG.met = t.value; rerender(); }
@@ -18832,6 +21912,7 @@ document.addEventListener("change", e => {
         $("#drop-w").value = fmt(isStack(ex) ? stackStep(w, -2) : Math.max(m.inc, roundTo(w*0.8, m.inc))); }
     } }
   else if(d==="week"){ D.week = WEEK_CHOICES[t.value]; }
+  else if(d==="mode"){ D.mode = t.value; D.err = D.ferr = ""; rerender(); }
   else if(d==="filter"){ D.filter = t.value; rerender(); }
   else if(t.id==="importfile" && t.files[0]){ importData(t.files[0]); t.value = ""; }
 });
