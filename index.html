@@ -20667,12 +20667,12 @@ VIEWS.home = () => {
       <button class="btn sm" data-a="catchup" data-id="${act.id}" data-day="${miss}">Do it today</button></div>`;
   }
   h += `<h2>Progress</h2><div class="muted s" style="margin-bottom:6px">Pick an exercise to see your history and graphs.</div>${progressHtml()}`;
-  const mine = S.splits.filter(s=>!s.builtin), defaultsHead = `<h2>Choose a split</h2><div class="muted s" style="margin-bottom:8px">Popular, proven splits. Tap one to see what's in it, then start it.</div>`;
+  const isMine = s => !s.builtin || s.id===S.active || isModified(s), mine = S.splits.filter(isMine).sort((a,b) => (b.id===S.active)-(a.id===S.active)), defaultsHead = `<h2>Choose a split</h2><div class="muted s" style="margin-bottom:8px">Popular, proven splits. Tap one to see what's in it, then start it.</div>`;
   const row = (sp,del) => `<div class="card tap" data-a="info" data-id="${sp.id}"><div class="row"><div class="grow"><div><b style="font-size:16px">${esc(sp.name)}</b>${S.active===sp.id?'<span class="tag">ACTIVE</span>':""}${isModified(sp)?'<span class="tag" style="color:var(--blue)">EDITED</span>':""}</div>
     <div class="acc s b">${dpw(sp)} day${dpw(sp)===1?"":"s"} a week${sp.roll?" · rolling":""}${sp.level?` · ${esc(sp.level)}`:""}</div><div class="muted s">${esc(sp.desc||"")}</div></div>${del?`<button class="btn x" data-a="del-split" data-id="${sp.id}" aria-label="Delete split">✕</button>`:""}</div>
     <div class="row" style="margin-top:10px"><button class="btn alt sm" data-a="edit" data-id="${sp.id}">✎ Edit this split</button><button class="btn alt sm" data-a="reset-split" data-id="${sp.id}">↺ Reset to original</button></div></div>`;
-  if(mine.length){ h += `<h2>My splits</h2>`; mine.forEach(sp => h += row(sp,true)); }
-  h += defaultsHead; S.splits.filter(s=>s.builtin).forEach(sp => h += row(sp,false));
+  if(mine.length){ h += `<h2>My splits</h2>`; h += `<div class="muted s" style="margin-bottom:8px">Your current split, any you've edited and any you've made.</div>`; mine.forEach(sp => h += row(sp,!sp.builtin)); }
+  h += defaultsHead; S.splits.filter(s=>!isMine(s)).forEach(sp => h += row(sp,false));
   h += `<button class="btn ghost" data-a="nav" data-to="create">+ Create your own split</button>`;
   h += `<h2>Macro calculator</h2><div class="muted s" style="margin-bottom:6px">A rough daily guide for calories, protein and other nutrients.</div>${macroHtml()}`;
   h += `<h3>Backup</h3><div class="muted s">Your data is stored on this device. Save a backup file now and then.</div>
