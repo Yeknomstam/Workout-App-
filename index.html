@@ -253,7 +253,8 @@ const DATA = {
     "Set the bench to about 30\u00b0 to bias the upper chest.",
     "Start with the dumbbells above your upper chest, palms facing and elbows slightly bent.",
     "Open your arms in a wide arc until you feel a stretch, keeping the elbow bend fixed.",
-    "Squeeze your chest to bring the weights back together; don't let them clank."
+    "Squeeze your chest to bring the weights back together; don't let them clank.",
+    "From above, your arms open out to the sides in line with your upper chest, like opening a big hug - not down towards your hips or back behind your head."
    ],
    {
     "inc": 2,
@@ -9265,132 +9266,303 @@ const DATA = {
    }
   },
   "incline_fly": {
-   "bones": [
-    [
-     "neck",
-     "hip"
-    ],
-    [
-     "neck",
-     "elbow"
-    ],
-    [
-     "elbow",
-     "wrist"
-    ],
-    [
-     "hip",
-     "knee"
-    ],
-    [
-     "knee",
-     "ankle"
-    ],
-    [
-     "ankle",
-     "toe"
-    ]
-   ],
-   "gear": [
-    "wrist"
-   ],
-   "long": [
-    "elbow"
-   ],
-   "props": [
-    [
-     "line",
-     58,
-     64,
-     98,
-     88,
-     5
-    ],
-    [
-     "line",
-     62,
-     68,
-     62,
-     110,
-     3
-    ],
-    [
-     "line",
-     94,
-     86,
-     94,
-     110,
-     3
-    ]
-   ],
-   "start": {
-    "head": [
-     60,
-     53
-    ],
-    "neck": [
-     68,
-     60
-    ],
-    "hip": [
-     98,
-     82
-    ],
-    "knee": [
-     122,
-     70
-    ],
-    "ankle": [
-     120,
-     106
-    ],
-    "toe": [
-     130,
-     106
-    ],
-    "elbow": [
-     60,
-     74
-    ],
-    "wrist": [
-     74,
-     80
-    ]
-   },
-   "end": {
-    "head": [
-     60,
-     53
-    ],
-    "neck": [
-     68,
-     60
-    ],
-    "hip": [
-     98,
-     82
-    ],
-    "knee": [
-     122,
-     70
-    ],
-    "ankle": [
-     120,
-     106
-    ],
-    "toe": [
-     130,
-     106
-    ],
-    "elbow": [
-     70,
-     44
-    ],
-    "wrist": [
-     72,
-     27
-    ]
-   }
+   "views": [
+    {
+     "label": "Top view",
+     "ground": false,
+     "lerp": true,
+     "gear": [
+      "lwr",
+      "rwr"
+     ],
+     "trace": [
+      "lwr",
+      "rwr"
+     ],
+     "bones": [
+      [
+       "neck",
+       "hip"
+      ],
+      [
+       "lsh",
+       "rsh"
+      ],
+      [
+       "lsh",
+       "lel"
+      ],
+      [
+       "lel",
+       "lwr"
+      ],
+      [
+       "rsh",
+       "rel"
+      ],
+      [
+       "rel",
+       "rwr"
+      ],
+      [
+       "lhp",
+       "rhp"
+      ],
+      [
+       "lhp",
+       "lkn"
+      ],
+      [
+       "rhp",
+       "rkn"
+      ]
+     ],
+     "props": [
+      [
+       "orect",
+       86,
+       14,
+       114,
+       96
+      ]
+     ],
+     "start": {
+      "head": [
+       100,
+       22
+      ],
+      "neck": [
+       100,
+       33
+      ],
+      "hip": [
+       100,
+       84
+      ],
+      "lsh": [
+       86,
+       36
+      ],
+      "rsh": [
+       114,
+       36
+      ],
+      "lhp": [
+       94,
+       84
+      ],
+      "rhp": [
+       106,
+       84
+      ],
+      "lkn": [
+       92,
+       106
+      ],
+      "rkn": [
+       108,
+       106
+      ],
+      "lel": [
+       67,
+       40
+      ],
+      "lwr": [
+       49,
+       36
+      ],
+      "rel": [
+       133,
+       40
+      ],
+      "rwr": [
+       151,
+       36
+      ]
+     },
+     "end": {
+      "head": [
+       100,
+       22
+      ],
+      "neck": [
+       100,
+       33
+      ],
+      "hip": [
+       100,
+       84
+      ],
+      "lsh": [
+       86,
+       36
+      ],
+      "rsh": [
+       114,
+       36
+      ],
+      "lhp": [
+       94,
+       84
+      ],
+      "rhp": [
+       106,
+       84
+      ],
+      "lkn": [
+       92,
+       106
+      ],
+      "rkn": [
+       108,
+       106
+      ],
+      "lel": [
+       93,
+       40
+      ],
+      "lwr": [
+       97,
+       39
+      ],
+      "rel": [
+       107,
+       40
+      ],
+      "rwr": [
+       103,
+       39
+      ]
+     }
+    },
+    {
+     "bones": [
+      [
+       "neck",
+       "hip"
+      ],
+      [
+       "neck",
+       "elbow"
+      ],
+      [
+       "elbow",
+       "wrist"
+      ],
+      [
+       "hip",
+       "knee"
+      ],
+      [
+       "knee",
+       "ankle"
+      ],
+      [
+       "ankle",
+       "toe"
+      ]
+     ],
+     "gear": [
+      "wrist"
+     ],
+     "props": [
+      [
+       "line",
+       58,
+       64,
+       98,
+       88,
+       5
+      ],
+      [
+       "line",
+       62,
+       68,
+       62,
+       110,
+       3
+      ],
+      [
+       "line",
+       94,
+       86,
+       94,
+       110,
+       3
+      ]
+     ],
+     "start": {
+      "head": [
+       60,
+       53
+      ],
+      "neck": [
+       68,
+       60
+      ],
+      "hip": [
+       98,
+       82
+      ],
+      "knee": [
+       122,
+       70
+      ],
+      "ankle": [
+       120,
+       106
+      ],
+      "toe": [
+       130,
+       106
+      ],
+      "elbow": [
+       64,
+       70
+      ],
+      "wrist": [
+       73,
+       73
+      ]
+     },
+     "end": {
+      "head": [
+       60,
+       53
+      ],
+      "neck": [
+       68,
+       60
+      ],
+      "hip": [
+       98,
+       82
+      ],
+      "knee": [
+       122,
+       70
+      ],
+      "ankle": [
+       120,
+       106
+      ],
+      "toe": [
+       130,
+       106
+      ],
+      "elbow": [
+       70,
+       44
+      ],
+      "wrist": [
+       72,
+       27
+      ]
+     },
+     "label": "Side",
+     "lerp": true
+    }
+   ]
   },
   "fly_low": {
    "bones": [
