@@ -656,10 +656,11 @@ const DATA = {
   "Deadlift": [
    "Back",
    [
-    "Bar over mid-foot, shoulders just in front of the bar.",
-    "Brace your core hard and pull the slack out before you lift.",
-    "Push the floor away and keep the bar dragging up your legs.",
-    "Stand tall at the top - don't lean back at lockout."
+    "Every rep starts with the bar on the floor, over the middle of your feet - that's what makes it a deadlift.",
+    "Bend your knees until your shins touch the bar, grip just outside your legs, and set a flat back with your chest up.",
+    "Brace hard, take the slack out of the bar, then push the floor away - your hips and shoulders rise together.",
+    "Stand tall at the top without leaning back, then lower it back to the floor, bending your knees once the bar passes them.",
+    "How it differs from the Romanian deadlift: your knees bend a lot and the bar goes all the way to the floor, so your legs, glutes and back all work. It's the heavier of the two."
    ]
   ],
   "Landmine Row": [
@@ -786,6 +787,23 @@ const DATA = {
     ]
    }
   ],
+  "Bayesian Cable Curl": [
+   "Biceps",
+   [
+    "Set a cable pulley at the bottom with a rope or straight bar, and stand facing away from the machine holding it with both hands.",
+    "Step forward into a staggered stance so the cable pulls your arms back behind your body.",
+    "Keep your elbows back, just behind your torso, for the whole rep - only your forearms move.",
+    "Curl up until your hands reach your shoulders, squeeze, then lower slowly until your arms are straight and you feel a stretch in your biceps.",
+    "Don't let your elbows swing forward or lean to help. You can also do it one arm at a time with a single handle."
+   ],
+   {
+    "inc": 2.5,
+    "range": [
+     10,
+     15
+    ]
+   }
+  ],
   "Barbell Squat": [
    "Legs",
    [
@@ -816,10 +834,11 @@ const DATA = {
   "Romanian Deadlift": [
    "Legs",
    [
-    "Push your hips back - the movement is a hinge, not a squat.",
-    "Keep the bar close, brushing your thighs and shins.",
-    "Soft knees, flat back; stop when your hamstrings reach full stretch.",
-    "Squeeze your glutes to stand back up."
+    "It starts standing, not from the floor - lift the bar off a rack at hip height (or deadlift it up once).",
+    "Keep a slight, fixed bend in your knees and push your hips straight back, sliding the bar down your thighs.",
+    "Go down only until you feel a strong stretch in your hamstrings - usually just below the knees or mid-shin. The bar doesn't touch the floor.",
+    "Keep your back flat and the bar close, then drive your hips forward to stand back up.",
+    "How it differs from the deadlift: your knees hardly bend and the work comes from the hips, so it mainly trains your hamstrings and glutes. Use a lighter weight than your deadlift."
    ]
   ],
   "Leg Press": [
@@ -851,10 +870,11 @@ const DATA = {
   "Leg Curl": [
    "Legs",
    [
-    "Adjust the pad to sit just above your heels.",
-    "Curl smoothly and squeeze at the top.",
-    "Keep your hips down - don't lift them to cheat.",
-    "Lower slowly through the full range."
+    "Line your knees up with the machine's pivot point and set the ankle pad just above your heels, on the back of your lower legs.",
+    "On a seated machine, lower the thigh pad so your legs are held firmly. On a lying machine, keep your hips pressed into the bench.",
+    "Bend your knees to pull your heels down and back as far as you can, and squeeze the back of your thighs.",
+    "Return slowly until your legs are almost straight, without letting the weight stack touch down.",
+    "Keep your feet relaxed or toes pulled up towards you, and don't swing or lift your hips to move the weight."
    ],
    {
     "range": [
@@ -2151,7 +2171,23 @@ const DATA = {
       "Lateral Raise",
       "Hammer Curl",
       "Overhead Triceps Extension"
-     ]
+     ],
+     {},
+     {
+      "Incline Dumbbell Press": [
+       "Incline Barbell Bench Press"
+      ],
+      "Seated Dumbbell Shoulder Press": [
+       "Landmine Press",
+       "Overhead Press"
+      ],
+      "Seated Cable Row": [
+       "Single-Arm Cable Row"
+      ],
+      "Lateral Raise": [
+       "Cable Lateral Raise"
+      ]
+     }
     ],
     [
      "Lower B",
@@ -18803,6 +18839,373 @@ const DATA = {
      108
     ]
    }
+  },
+  "deadlift": {
+   "label": "From the floor",
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "root": "ankle",
+   "gear": [
+    "wrist"
+   ],
+   "start": {
+    "head": [
+     122.8,
+     57.2
+    ],
+    "neck": [
+     113.6,
+     64.9
+    ],
+    "hip": [
+     86,
+     88
+    ],
+    "knee": [
+     106,
+     92
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     110,
+     108
+    ],
+    "elbow": [
+     112,
+     84
+    ],
+    "wrist": [
+     110,
+     104
+    ]
+   },
+   "end": {
+    "head": [
+     102,
+     20
+    ],
+    "neck": [
+     100,
+     32
+    ],
+    "hip": [
+     98,
+     68
+    ],
+    "knee": [
+     101,
+     88
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     110,
+     108
+    ],
+    "elbow": [
+     100,
+     52
+    ],
+    "wrist": [
+     100,
+     72
+    ]
+   }
+  },
+  "rdl": {
+   "label": "Starts standing",
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ]
+   ],
+   "root": "ankle",
+   "gear": [
+    "wrist"
+   ],
+   "start": {
+    "head": [
+     102,
+     20
+    ],
+    "neck": [
+     100,
+     32
+    ],
+    "hip": [
+     98,
+     68
+    ],
+    "knee": [
+     101,
+     88
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     110,
+     108
+    ],
+    "elbow": [
+     100,
+     52
+    ],
+    "wrist": [
+     100,
+     72
+    ]
+   },
+   "end": {
+    "head": [
+     119,
+     49
+    ],
+    "neck": [
+     110.5,
+     57.5
+    ],
+    "hip": [
+     85,
+     83
+    ],
+    "knee": [
+     104,
+     89
+    ],
+    "ankle": [
+     100,
+     108
+    ],
+    "toe": [
+     110,
+     108
+    ],
+    "elbow": [
+     110,
+     77
+    ],
+    "wrist": [
+     109,
+     97
+    ]
+   }
+  },
+  "bayesian": {
+   "bones": [
+    [
+     "neck",
+     "hip"
+    ],
+    [
+     "neck",
+     "elbow"
+    ],
+    [
+     "elbow",
+     "wrist"
+    ],
+    [
+     "hip",
+     "knee"
+    ],
+    [
+     "knee",
+     "ankle"
+    ],
+    [
+     "ankle",
+     "toe"
+    ],
+    [
+     "hip",
+     "knee2"
+    ],
+    [
+     "knee2",
+     "ankle2"
+    ],
+    [
+     "ankle2",
+     "toe2"
+    ]
+   ],
+   "gear": [
+    "wrist"
+   ],
+   "cables": [
+    [
+     [
+      30,
+      100
+     ],
+     "wrist"
+    ]
+   ],
+   "props": [
+    [
+     "orect",
+     10,
+     14,
+     26,
+     110
+    ],
+    [
+     "rect",
+     13,
+     84,
+     23,
+     106
+    ],
+    [
+     "circle",
+     30,
+     100
+    ]
+   ],
+   "start": {
+    "head": [
+     110,
+     21
+    ],
+    "neck": [
+     106,
+     32
+    ],
+    "hip": [
+     98,
+     67
+    ],
+    "knee": [
+     110,
+     87
+    ],
+    "ankle": [
+     116,
+     108
+    ],
+    "toe": [
+     126,
+     108
+    ],
+    "knee2": [
+     90,
+     88
+    ],
+    "ankle2": [
+     80,
+     106
+    ],
+    "toe2": [
+     89,
+     108
+    ],
+    "elbow": [
+     97,
+     51
+    ],
+    "wrist": [
+     88,
+     68
+    ]
+   },
+   "end": {
+    "head": [
+     110,
+     21
+    ],
+    "neck": [
+     106,
+     32
+    ],
+    "hip": [
+     98,
+     67
+    ],
+    "knee": [
+     110,
+     87
+    ],
+    "ankle": [
+     116,
+     108
+    ],
+    "toe": [
+     126,
+     108
+    ],
+    "knee2": [
+     90,
+     88
+    ],
+    "ankle2": [
+     80,
+     106
+    ],
+    "toe2": [
+     89,
+     108
+    ],
+    "elbow": [
+     97,
+     51
+    ],
+    "wrist": [
+     110,
+     40
+    ]
+   }
   }
  },
  "ART_MAP": {
@@ -18828,8 +19231,8 @@ const DATA = {
   "Chest-Supported Row": "chest_row",
   "Pull-Ups": "pullup",
   "Seated Cable Row": "seatrow",
-  "Deadlift": "hinge",
-  "Romanian Deadlift": "hinge",
+  "Deadlift": "deadlift",
+  "Romanian Deadlift": "rdl",
   "Barbell Curl": "curl",
   "Hammer Curl": "curl",
   "Incline Dumbbell Curl": "incline_curl",
@@ -18901,7 +19304,7 @@ const DATA = {
   "Band Squat": "band_squat",
   "Band Lateral Walk": "band_walk",
   "Goblet Squat": "goblet_squat",
-  "Kettlebell Deadlift": "hinge",
+  "Kettlebell Deadlift": "deadlift",
   "Kettlebell Overhead Press": "kb_press",
   "Kettlebell Row": "db_row",
   "Chest Press Machine": "chest_press_machine",
@@ -18928,7 +19331,8 @@ const DATA = {
   "Dumbbell Front Raise": "front_raise",
   "Dumbbell Shrug": "shrug",
   "EZ-Bar Curl": "curl",
-  "Narrow Grip Curl": "curl_narrow"
+  "Narrow Grip Curl": "curl_narrow",
+  "Bayesian Cable Curl": "bayesian"
  },
  "ACTIVITY": {
   "Sedentary (little exercise)": 1.2,
@@ -19922,6 +20326,21 @@ const DATA = {
     "Preacher Curl"
    ]
   }
+ },
+ "UPPER_B_VARS": {
+  "Incline Dumbbell Press": [
+   "Incline Barbell Bench Press"
+  ],
+  "Seated Dumbbell Shoulder Press": [
+   "Landmine Press",
+   "Overhead Press"
+  ],
+  "Seated Cable Row": [
+   "Single-Arm Cable Row"
+  ],
+  "Lateral Raise": [
+   "Cable Lateral Raise"
+  ]
  }
 };
 const KEY = "workout_logger_v1";
@@ -19968,15 +20387,47 @@ function slotPicks(slot, cyc, day){
   const {pick, of} = DATA.SLOTS[slot], n = of.length, at = (((cyc*pick)%n)+n)%n;
   return Array.from({length:pick}, (_, i) => (at+i)%n).sort((a,b) => a-b).map(i => of[i]);
 }
-function withPicks(p, cyc, day){   // a copy of the day with its slots filled in
-  if(!p.exercises.some(isSlot)) return p;
-  const slotOf = {}, out = [];
-  p.exercises.forEach(e => { if(!isSlot(e)) out.push(e); else slotPicks(e, cyc, day).forEach(x => { out.push(x); slotOf[x] = e; }); });
-  return Object.assign({}, p, {exercises:[...new Set(out)], slotOf});
+const varList = (p, e) => p && p.vars && (p.vars[e]||[]).length ? [e, ...p.vars[e]] : null;
+function withPicks(p, cyc, day){   // a copy of the day with its slots and variations filled in
+  if(!p.exercises.some(e => isSlot(e) || varList(p, e))) return p;
+  const slotOf = {}, slotOpts = {}, slotLab = {}, out = [];
+  p.exercises.forEach(e => {
+    const list = isSlot(e) ? null : varList(p, e);
+    if(!isSlot(e) && !list){ out.push(e); return; }
+    const own = S.picks[day] && S.picks[day][e], picks = list ? (own || [list[((cyc%list.length)+list.length)%list.length]]) : slotPicks(e, cyc, day);
+    picks.forEach(x => { out.push(x); slotOf[x] = e; });
+    slotOpts[e] = list || DATA.SLOTS[e].of; slotLab[e] = list ? "Rotates: " + list.join(" / ") : e;
+  });
+  return Object.assign({}, p, {exercises:[...new Set(out)], slotOf, slotOpts, slotLab});
 }
+const occurrence = (p, st, d) => Math.floor(weekNo(st, d)/(p.week==="AB" ? 1 : 2))*Math.max(1, p.days.length) + Math.max(0, p.days.slice().sort((a,b) => a-b).indexOf(wdIdx(d)));
 const weekNo = (start, d) => Math.round((mondayOf(d)-mondayOf(start ? parse(start) : new Date()))/(7*864e5));
 const exLabel = (e, p) => esc(e) + (p && p.pairs && p.pairs[e] ? ` <span style="color:var(--blue)">+ ${esc(p.pairs[e])} (superset)</span>` : "")
-  + (isSlot(e) ? ` <span class="muted xs">(${DATA.SLOTS[e].of.map(esc).join(" / ")})</span>` : "");
+  + (isSlot(e) ? ` <span class="muted xs">(${DATA.SLOTS[e].of.map(esc).join(" / ")})</span>` : "")
+  + (varList(p, e) ? ` <span class="xs" style="color:var(--blue)">⇄ ${p.vars[e].map(esc).join(" / ")}</span>` : "");
+function varEdit(base, cur, done){   // pick the exercises a line in a workout rotates through
+  const list = cur.slice(), ov = document.createElement("div"); ov.className = "mod";
+  const opts = f => exOptions(f).replace(/<option>([^<]*)<\/option>/g, (m, n) => getCircuit(n.replace(/&amp;/g,"&")) || n.replace(/&amp;/g,"&")===base ? "" : m);
+  const draw = err => { const mus = DATA.EXERCISES[base] ? DATA.EXERCISES[base][0] : "All";
+    ov.innerHTML = `<div><b style="font-size:18px">Variations · ${esc(base)}</b>
+    <div class="muted s" style="margin:2px 0 8px">Each time this workout comes round, it moves on to the next exercise in this list. On the day you can tap Swap to pick a different one.</div>
+    <div class="exrow"><b>1.</b> ${esc(base)}</div>${list.map((e,i) => `<div class="exrow row sp"><span class="grow"><b>${i+2}.</b> ${esc(e)}</span><button class="btn x" data-vx="rm" data-i="${i}" aria-label="Remove ${esc(e)}">✕</button></div>`).join("")}
+    <label class="l">Add a variation</label>${filterSel("var-lib")}<select id="var-lib" style="margin-top:6px"><option value="">Choose from the list…</option>${opts(mus)}</select>
+    <div style="margin-top:6px">${ownBox("var-own","var-lib","…or type your own")}</div><div class="err">${esc(err||"")}</div>
+    <button class="btn ghost" data-vx="add">+ Add variation</button><button class="btn" data-vx="done">Done</button></div>`;
+    const f = ov.querySelector("[data-target=var-lib]"); f.value = mus; };
+  ov.addEventListener("click", e => {
+    const b = e.target.closest("[data-vx]"); if(!b && e.target!==ov) return;
+    if(!b || b.dataset.vx==="done"){ ov.remove(); return done(list); }
+    if(b.dataset.vx==="rm"){ list.splice(Number(b.dataset.i), 1); return draw(); }
+    const nm = canon(val("var-own").trim() || val("var-lib").trim());
+    if(!nm) return draw("Choose an exercise or type one.");
+    if(nm.toLowerCase()===base.toLowerCase() || list.some(x => x.toLowerCase()===nm.toLowerCase())) return draw(`"${nm}" is already in the list.`);
+    if(getCircuit(nm) || isSlot(nm)) return draw("Pick a single exercise.");
+    rememberEx(nm); list.push(nm); draw();
+  });
+  draw(); document.body.appendChild(ov);
+}
 
 // ---------- rolling splits: workouts run in order over the training days, so each week starts where the last one stopped ----------
 // sp.roll = {days:[weekdays you train]}; sp.rollLog = [{from, pos, days, order}] - from that date, workout number pos is next
@@ -20199,11 +20650,11 @@ function fmtSet(ex, w, r){
 
 // ---------- state ----------
 let S;
-const cloneParts = parts => parts.map(p => Object.assign({name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}, p.pairs ? {pairs:Object.assign({}, p.pairs)} : {}));
-const fromData = p => Object.assign({name:p[0],days:p[1].slice(),week:p[2],exercises:p[3].slice()}, p[4] ? {pairs:Object.assign({}, p[4])} : {});   // DATA.BUILTIN day -> split day
+const cloneParts = parts => parts.map(p => Object.assign({name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}, p.pairs ? {pairs:Object.assign({}, p.pairs)} : {}, p.vars ? {vars:JSON.parse(JSON.stringify(p.vars))} : {}));
+const fromData = p => Object.assign({name:p[0],days:p[1].slice(),week:p[2],exercises:p[3].slice()}, p[4] && Object.keys(p[4]).length ? {pairs:Object.assign({}, p[4])} : {}, p[5] ? {vars:JSON.parse(JSON.stringify(p[5]))} : {});   // DATA.BUILTIN day -> split day
 const rollOf = b => b.roll ? {roll:{days:b.roll.slice()}} : {};
 function seed(){
-  const st = {v:3,nid:1,splits:[],active:null,sets:[],bw:{},extras:[],macro:{},notes:{},noteLib:{},pairs:{},completed:{},moves:{},moveLog:{},customEx:[],circuits:{},guest:{},classes:{},classLib:DEFAULT_CLASSES.slice(),timers:{},durations:{},skips:{},warmups:{},picks:{},autoTimers:{},stack:DEFAULT_STACK.slice(),rev:3};
+  const st = {v:3,nid:1,splits:[],active:null,sets:[],bw:{},extras:[],macro:{},notes:{},noteLib:{},pairs:{},completed:{},moves:{},moveLog:{},customEx:[],circuits:{},guest:{},classes:{},classLib:DEFAULT_CLASSES.slice(),timers:{},durations:{},skips:{},warmups:{},picks:{},autoTimers:{},cxDraft:{},stack:DEFAULT_STACK.slice(),rev:4};
   DATA.BUILTIN.forEach((b,i) => {
     st.splits.push({id:st.nid++,name:b.name,desc:b.desc,level:b.level,builtin:true,start:null,sort:i,...rollOf(b),
       parts:b.parts.map(p => ({id:st.nid++,...fromData(p)}))});
@@ -20263,7 +20714,7 @@ function migrate(st){
       parts:b.parts.map(p => ({id:st.nid++, ...fromData(p)}))}); });
   ["extras","sets","customEx"].forEach(k => st[k] = st[k]||[]);
   st.classes = st.classes || {}; if(!Array.isArray(st.classLib)) st.classLib = DEFAULT_CLASSES.slice();
-  ["timers","durations","skips","warmups","picks","autoTimers"].forEach(k => st[k] = st[k] || {});
+  ["timers","durations","skips","warmups","picks","autoTimers","cxDraft"].forEach(k => st[k] = st[k] || {});
   if(!Array.isArray(st.stack) || !st.stack.length) st.stack = DEFAULT_STACK.slice();
   if((st.rev||0) < 1){   // Push A: chest press machine first, landmine press instead of seated dumbbell shoulder press
     st.splits.forEach(sp => { if(!sp.builtin) return; sp.parts.forEach(p => { if(p.name!=="Push A") return;
@@ -20283,6 +20734,12 @@ function migrate(st){
       if(JSON.stringify(p.exercises)===was) p.exercises = p.exercises.map(e => e==="Hanging Leg Raise" ? "Leg Extension" : e); }); });
     st.rev = 3;
   }
+  if(st.rev < 4){   // Upper B of Push Pull Legs Upper Lower rotates through variations
+    st.splits.forEach(sp => { if(sp.builtin && sp.name==="Push Pull Legs Upper Lower") sp.parts.forEach(p => { if(p.name!=="Upper B") return;
+      Object.entries(DATA.UPPER_B_VARS).forEach(([e, alts]) => { if(p.exercises.includes(e) && !(p.vars && p.vars[e])) (p.vars = p.vars || {})[e] = alts.slice(); }); }); });
+    st.rev = 4;
+  }
+  const old = iso(new Date(Date.now() - 7*864e5)); Object.keys(st.cxDraft).forEach(k => { if(k < old) delete st.cxDraft[k]; });
   st.splits.forEach(sp => {
     const nb = sp.builtin && DATA.BUILTIN.find(b => b.name===sp.name); if(nb){ sp.desc = nb.desc; sp.level = nb.level; }
     if(!sp.builtin && !sp.orig) sp.orig = cloneParts(sp.parts);
@@ -20579,26 +21036,28 @@ function progressHtml(){
   const filt = allEx.length > 15;
   if(!filt || !parts.includes(PG.part)) PG.part = "All";
   const exs = PG.part==="All" ? allEx : allEx.filter(e => (DATA.EXERCISES[e] ? DATA.EXERCISES[e][0] : "My exercises")===PG.part);
-  const options = (hasBW && PG.part==="All" ? ["Bodyweight"] : []).concat(exs);
+  const hasWT = Object.keys(S.durations).length>0, options = (hasBW && PG.part==="All" ? ["Bodyweight"] : []).concat(hasWT && PG.part==="All" ? ["Workout time"] : []).concat(exs);
   if(!options.length) return `<div class="card"><b>No data yet</b><div class="muted s">Log some sets (or your bodyweight) and your history and graphs will appear here.</div></div>`;
   if(!PG.ex || !options.includes(PG.ex)) PG.ex = exs[0] || "Bodyweight";
-  const isBW = PG.ex==="Bodyweight";
-  if(isBW) PG.met = "Bodyweight"; else if(!METRICS[PG.met]) PG.met = "Max weight";
+  const isBW = PG.ex==="Bodyweight", isWT = PG.ex==="Workout time";
+  if(isBW) PG.met = "Bodyweight"; else if(isWT) PG.met = "Workout time"; else if(!METRICS[PG.met]) PG.met = "Max weight";
   const ranges = {"All time":null,"Last 3 months":92,"Last 30 days":30};
   const cutoff = ranges[PG.rng];
   const lo = cutoff ? iso(new Date(Date.now()-cutoff*864e5)) : "";
   let data, detail=null, fn, unit;
-  if(isBW){ data = {}; Object.keys(S.bw).forEach(d => data[d] = [[S.bw[d],1]]); fn = s=>s[0][0]; unit="kg"; }
+  if(isWT){ data = {}; Object.entries(S.durations).forEach(([k, secs]) => { const d = k.split("|")[1]; data[d] = [[((data[d]||[[0]])[0][0]) + secs/60, 1]]; }); fn = s => Math.round(s[0][0]); unit = "min"; }
+  else if(isBW){ data = {}; Object.keys(S.bw).forEach(d => data[d] = [[S.bw[d],1]]); fn = s=>s[0][0]; unit="kg"; }
   else { data = historyOf(PG.ex); detail = detailOf(PG.ex); [fn,unit] = METRICS[PG.met]; if(exMeta(PG.ex).unit==="s" && unit==="reps") unit = "s"; }
   const series = Object.keys(data).sort().filter(d => d>=lo).map(d => [d, fn(data[d])]);
   const opt = (list,cur) => list.map(o => `<option${o===cur?" selected":""}>${esc(o)}</option>`).join("");
   let h = `${filt ? `<label class="l">Body part</label><select data-c="pg-part">${opt(parts, PG.part)}</select>` : ""}<label class="l">Exercise</label><select data-c="pg-ex">${opt(options,PG.ex)}</select>
-    <div class="g2"><div><label class="l">Show</label><select data-c="pg-met">${opt(isBW?["Bodyweight"]:Object.keys(METRICS),PG.met)}</select></div>
+    <div class="g2"><div><label class="l">Show</label><select data-c="pg-met">${opt(isBW?["Bodyweight"]:isWT?["Workout time"]:Object.keys(METRICS),PG.met)}</select></div>
     <div><label class="l">Time range</label><select data-c="pg-rng">${opt(Object.keys(ranges),PG.rng)}</select></div></div>
     <div class="card" style="padding:6px;margin-top:12px">${chartSvg(series,unit)}</div>`;
+  if(isWT) h += `<div class="muted xs" style="margin-top:6px">Time from starting to completing each workout. Workouts you don't complete aren't counted.</div>`;
   if(!series.length) return h + `<div class="muted" style="padding:8px 0">Nothing logged in this range.</div>`;
   const vals = series.map(x=>x[1]), change = vals[vals.length-1]-vals[0];
-  h += `<div class="g3"><div class="stat"><div class="muted xs">${isBW?"Highest":"Best"}</div><div class="v">${fmt(+Math.max(...vals).toFixed(2))} ${unit}</div></div>
+  h += `<div class="g3"><div class="stat"><div class="muted xs">${isBW?"Highest":isWT?"Longest":"Best"}</div><div class="v">${fmt(+Math.max(...vals).toFixed(2))} ${unit}</div></div>
     <div class="stat"><div class="muted xs">Latest</div><div class="v">${fmt(+vals[vals.length-1].toFixed(2))} ${unit}</div></div>
     <div class="stat"><div class="muted xs">Change</div><div class="v ${change>0?"acc":""}">${change>0?"+":""}${fmt(+change.toFixed(2))} ${unit}</div></div></div>
     <h3>History (${series.length} session${series.length===1?"":"s"})</h3>`;
@@ -20771,7 +21230,7 @@ VIEWS.day = (id,day) => {
     ? `<button class="btn alt sm skipb" data-a="unskip" data-day="${day}" data-ex="${esc(ex)}">Undo skip</button>`
     : `<button class="btn alt sm skipb" data-a="skip" data-day="${day}" data-ex="${esc(ex)}">Skip today</button>`;
   const skipLine = ex => isSkipped(day, ex) && !isDone(ex) ? `<div class="s muted">⤼ Skipped for today</div>` : "";
-  const slotNow = {}; parts.forEach(p => Object.entries(p.slotOf||{}).forEach(([e, s]) => (slotNow[s] = slotNow[s]||[]).push(e)));
+  const slotNow = {}, slotOpts = {}, slotLab = {}; parts.forEach(p => { Object.entries(p.slotOf||{}).forEach(([e, s]) => (slotNow[s] = slotNow[s]||[]).push(e)); Object.assign(slotOpts, p.slotOpts); Object.assign(slotLab, p.slotLab); });
   const exCard = (ex,extraId,slot) => {
     const a = `data-id="${sp.id}" data-day="${day}" data-ex="${esc(ex)}"`, note = S.notes[day+"|"+ex];
     if(getCircuit(ex)){
@@ -20785,7 +21244,7 @@ VIEWS.day = (id,day) => {
     const n = counts[ex]?counts[ex].size:0, pair = pairFor(ex, sp.id, day);
     return `<div class="ex${isSkipped(day,ex)&&!n?" skipped":""}" data-a="toggle"><div class="row sp" style="align-items:flex-start"><div class="b grow" style="font-size:16px">${esc(ex)}</div>${skipBtn(ex)}</div>${skipLine(ex)}
       <div class="s ${n?"acc":"muted"}">${esc(tipsFor(ex)[0])}${n?" · "+n+" set"+(n===1?"":"s")+" logged":""}${extraId?" · added for this day only":""}</div>
-      ${slot?`<div class="s muted">${esc(slot)}${n?"":` · <button class="linkbtn" data-a="swap" data-day="${day}" data-slot="${esc(slot)}" data-ex="${esc(ex)}" data-cur="${esc(JSON.stringify(slotNow[slot]))}">Swap ⇄</button>`}</div>`:""}
+      ${slot?`<div class="s muted">${esc(slotLab[slot]||slot)}${n?"":` · <button class="linkbtn" data-a="swap" data-of="${esc(JSON.stringify(slotOpts[slot]||[]))}" data-day="${day}" data-slot="${esc(slot)}" data-ex="${esc(ex)}" data-cur="${esc(JSON.stringify(slotNow[slot]))}">Swap ⇄</button>`}</div>`:""}
       ${pair?`<div class="s" style="color:var(--blue)">Superset with ${esc(pair)} · <button class="linkbtn" data-a="tips" data-id="${sp.id}" data-day="${day}" data-ex="${esc(pair)}">Tips ›</button></div>`:""}
       ${note?`<div class="s muted notesnip">📝 ${esc(note)}</div>`:""}
       <div class="acts"><button class="btn" data-a="log" ${a}>Log exercise</button>
@@ -20832,7 +21291,7 @@ VIEWS.day = (id,day) => {
     const a = `data-id="${sp.id}" data-day="${day}"`;
     const fw = own && !guests.length && day >= iso(new Date()) ? forwardPlan(sp, day) : null;
     if(fw) h += `<div class="card" style="margin-top:16px;border-left:4px solid var(--accent)"><b>Feel like training today?</b>
-      <div class="muted s" style="margin:2px 0 8px">Bring your split forward: do <b>${esc(fw.name)}</b> (due ${esc(shortDay(fw.next))}) on this day instead, and the rest of your split carries on in order from here.</div>
+      <div class="muted s" style="margin:2px 0 8px">Bring your split forward: do <b>${esc(fw.name)}</b> (due ${esc(shortDay(fw.next))}) on this day instead. Your rest day moves to straight after it, and the rest of your split stays as it was.</div>
       <button class="btn" style="margin:0" data-a="forward" data-id="${sp.id}" data-day="${day}">⏩ Bring ${esc(fw.name)} forward</button></div>`;
     h += `<div class="card trycard" style="margin-top:16px"><button class="btn ghost" style="margin:0;white-space:normal;line-height:1.35" data-a="try-open">${guests.length
         ? "Want to add something else? Try a circuit or a different workout"
@@ -20954,7 +21413,7 @@ VIEWS.log = (id,day,ex) => {
 
 // ---- create split ----
 let D = null;
-const newDraft = () => ({name:"", partName:"Day 1", days:[], week:"AB", mode:"week", rollDays:[0,1,2,3,4], exs:[], parts:[], filter:"All", err:"", ferr:""});
+const newDraft = () => ({name:"", partName:"Day 1", days:[], week:"AB", mode:"week", rollDays:[0,1,2,3,4], exs:[], vars:{}, parts:[], filter:"All", err:"", ferr:""});
 VIEWS.create = () => {
   if(!D) D = newDraft();
   const muscles = ["All","Home workout",...new Set(Object.values(DATA.EXERCISES).map(v=>v[0])),"Circuits","Warm-ups","Variations"];
@@ -20974,9 +21433,9 @@ VIEWS.create = () => {
     <label class="l">Add exercises</label><select data-d="filter">${opt(muscles,D.filter)}</select>
     <select id="cs-lib" style="margin-top:6px">${lib.map(n=>`<option>${esc(n)}</option>`).join("")}</select>
     <label class="l">…or type your own</label>${ownBox("cs-own","cs-lib","Your own exercise")}
-    <div class="err">${esc(D.err)}</div><button class="btn ghost" data-a="cs-addex">+ Add exercise</button>
-    <div style="margin-top:8px">${D.exs.map((e,i)=>`<div class="row sp" style="background:var(--field);border-radius:8px;padding:6px 10px;margin-top:4px"><span class="grow">${esc(e)}</span>
-      <button class="btn x" data-a="cs-up" data-i="${i}" style="color:var(--text)">▲</button><button class="btn x" data-a="cs-down" data-i="${i}" style="color:var(--text)">▼</button><button class="btn x" data-a="cs-rm" data-i="${i}">✕</button></div>`).join("")}</div>
+    <div class="err">${esc(D.err)}</div><button class="btn ghost" data-a="cs-addex">+ Add exercise</button><div class="muted xs" style="margin-top:4px">Tap ⇄ on an exercise to add variations it rotates through each time, and you can swap on the day.</div>
+    <div style="margin-top:8px">${D.exs.map((e,i)=>`<div class="row sp" style="background:var(--field);border-radius:8px;padding:6px 10px;margin-top:4px"><span class="grow">${exLabel(e, {vars:D.vars})}</span>
+      ${isSlot(e) ? "" : `<button class="btn x" style="color:var(--blue)" data-a="cs-var" data-i="${i}" aria-label="Variations">⇄</button>`}<button class="btn x" data-a="cs-up" data-i="${i}" style="color:var(--text)">▲</button><button class="btn x" data-a="cs-down" data-i="${i}" style="color:var(--text)">▼</button><button class="btn x" data-a="cs-rm" data-i="${i}">✕</button></div>`).join("")}</div>
     <button class="btn ghost" data-a="cs-saveday" style="margin-top:12px">Save this day to the split</button></div>`;
   if(D.parts.length){
     h += `<h3>Days in this split</h3>`;
@@ -20997,7 +21456,7 @@ function planned(sp, d){
     const n = rollPosOn(sp, d), ps = ov ? ov.map(id => sp.parts.find(p => p.id===id)) : a.e.days.includes(wdIdx(d)) ? [rollPart(sp, a.e, n)] : [];
     return ps.filter(Boolean).map(p => withPicks(p, Math.floor(n/a.e.order.length), iso(d)));
   }
-  const e = effDate(sp, d), st = startFor(sp, e), fill = p => withPicks(p, weekNo(st, e), iso(d));
+  const e = effDate(sp, d), st = startFor(sp, e), fill = p => withPicks(p, occurrence(p, st, e), iso(d));
   if(ov) return ov.map(id => sp.parts.find(p => p.id===id)).filter(Boolean).map(fill);
   return partsOn(sp.parts, e, st).map(fill);
 }
@@ -21037,18 +21496,15 @@ function catchUpPlan(sp, dayIso){
   return {out, newOff, preview, name: planned(sp, miss).map(p => p.name).join(" + ")};
 }
 function forwardPlan(sp, dayIso){
-  // the next planned workout within 2 weeks becomes this day's workout; the rotation restarts from it
+  // the next workout moves to this day and the rest days you were due before it come straight after it; everything after stays as it was
   const r = parse(dayIso); let n = null;
-  for(let i=1; i<=14; i++){ const d = new Date(r); d.setDate(d.getDate()+i); if(planned(sp, d).length){ n = d; break; } }
+  for(let i=1; i<=14; i++){ const d = addDays(r, i); if(planned(sp, d).length){ n = d; break; } }
   if(!n) return null;
-  if(sp.roll){ const k = rollPosOn(sp, r); return {next: n, name: rollPart(sp, rollAt(sp, r).e, k).name, preview: rollTry(sp, () => { rollDoOn(sp, dayIso, k); return rollWeek(sp, r); })}; }
-  const days = Math.round((n - r) / 864e5), newOff = offsetFor(sp, n) - days;
-  const trial = Object.assign({}, sp, {shiftLog: (sp.shiftLog||[]).filter(e => e[0] < dayIso).concat([[dayIso, newOff]])});
-  const keepMoves = S.moves[sp.id]; S.moves[sp.id] = Object.fromEntries(Object.entries(keepMoves||{}).filter(([k]) => k < dayIso));
-  const preview = []; for(let i=0; i<8; i++){ const d = new Date(r); d.setDate(d.getDate()+i);
-    preview.push(`${i===0 ? (dayIso===iso(new Date()) ? "Today" : shortDay(d)) : d.toLocaleDateString("en-GB",{weekday:"short"})}: ${planned(trial, d).map(p => p.name).join(" + ") || "rest"}`); }
-  S.moves[sp.id] = keepMoves;
-  return {next: n, newOff, preview, name: planned(sp, n).map(p => p.name).join(" + ")};
+  const ps = planned(sp, n), rest = []; for(let d = addDays(r, 1); d <= n; d = addDays(d, 1)) rest.push(iso(d));
+  const apply = () => { const ids = ps.map(p => p.id);
+    if(sp.roll) rollMark(sp, iso(addDays(n, 1)), rollPosOn(sp, n)+1);
+    const m = S.moves[sp.id] = S.moves[sp.id] || {}; m[dayIso] = ids; rest.forEach(k => m[k] = []); };
+  return {next: n, rest, apply, name: ps.map(p => p.name).join(" + "), preview: rollTry(sp, () => { apply(); return rollWeek(sp, r); })};
 }
 function snapshot(sp){ return JSON.stringify({moves: S.moves[sp.id]||{}, shift: sp.shiftLog||[], roll: sp.rollLog}); }
 function applyMoves(sp, out){
@@ -21228,7 +21684,7 @@ function originalParts(sp){
 const originalRoll = sp => { const b = sp.builtin && DATA.BUILTIN.find(x => x.name===sp.name); return (b ? b.roll : sp.origRoll) || sp.roll.days; };
 function isModified(sp){
   const o = originalParts(sp); if(!o) return false;
-  const k = ps => JSON.stringify(ps.map(p => [p.name,p.days.slice().sort(),p.week,p.exercises]));
+  const k = ps => JSON.stringify(ps.map(p => [p.name,p.days.slice().sort(),p.week,p.exercises,p.vars||{}]));
   return k(o) !== k(sp.parts) || (!!sp.roll && sp.roll.days.join()!==originalRoll(sp).join());
 }
 function resetSplit(sp){
@@ -21246,7 +21702,7 @@ VIEWS.edit = id => {
   if(ND.sid!==sp.id) ND = {sid:sp.id, name:"", days:[], week:"AB", err:""};
   const wk = {AB:0,A:1,B:2};
   const weekSel = (cur, extra) => `<select ${extra}>${Object.keys(WEEK_CHOICES).map(k => `<option${WEEK_CHOICES[k]===cur?" selected":""}>${k}</option>`).join("")}</select>`;
-  let h = `<h2 style="margin-top:14px">${esc(sp.name)}</h2><div class="muted s">${sp.roll ? "Choose your training days, change the order of the workouts," : "Rename days, choose their weekdays,"} and add, remove or reorder exercises. Changes save straight away.</div>`;
+  let h = `<h2 style="margin-top:14px">${esc(sp.name)}</h2><div class="muted s">${sp.roll ? "Choose your training days, change the order of the workouts," : "Rename days, choose their weekdays,"} and add, remove or reorder exercises. Changes save straight away. Tap ⇄ on an exercise to give it variations it rotates through, like a barbell or dumbbell bench press.</div>`;
   if(sp.roll) h += `<div class="card" style="margin-top:12px"><b>Training days</b><div class="tog" style="margin-top:8px">${DAYS.map((dn,i) => `<button class="${sp.roll.days.includes(i)?"on":""}" data-a="ed-rday" data-id="${sp.id}" data-i="${i}">${dn}</button>`).join("")}</div>
     <div class="muted xs" style="margin-top:6px">The workouts run in order over these days, and each week starts where the last one stopped.</div></div>`;
   sp.parts.slice().sort((a,b) => sp.roll ? 0 : (wk[a.week]-wk[b.week]) || (Math.min(...a.days,9)-Math.min(...b.days,9))).forEach(p => {
@@ -21260,7 +21716,7 @@ VIEWS.edit = id => {
     p.exercises.forEach((e,i) => h += `<div class="row sp exrow"><span class="grow">${exLabel(e, p)}</span>
       <button class="btn x" style="color:var(--text)" data-a="ed-mv" ${at} data-i="${i}" data-d="-1" aria-label="Move up">▲</button>
       <button class="btn x" style="color:var(--text)" data-a="ed-mv" ${at} data-i="${i}" data-d="1" aria-label="Move down">▼</button>
-      <button class="btn x" data-a="ed-rm" ${at} data-i="${i}" aria-label="Remove">✕</button></div>`);
+      ${isSlot(e) ? "" : `<button class="btn x" style="color:var(--blue)" data-a="ed-var" ${at} data-i="${i}" aria-label="Variations">⇄</button>`}<button class="btn x" data-a="ed-rm" ${at} data-i="${i}" aria-label="Remove">✕</button></div>`);
     h += `<label class="l">Add an exercise</label>${filterSel("ed-lib-"+p.id, true)}<select id="ed-lib-${p.id}" style="margin-top:6px"><option value="">Choose from the list…</option>${exOptions("All")}</select>
       <div style="margin-top:6px">${ownBox("ed-own-"+p.id,"ed-lib-"+p.id,"…or type your own")}</div><div class="err" id="ed-err-${p.id}"></div>
       <button class="btn ghost" style="margin-top:6px" data-a="ed-add" ${at}>+ Add to ${esc(p.name)}</button></div>`;
@@ -21330,9 +21786,10 @@ function circuitPlan(name, day){
 }
 let REST = null;
 let CXT = null;   // running plank / timed-hold stopwatch on the circuit page
-function stopCxTimer(){ if(CXT){ clearInterval(CXT.iv); const b = document.querySelector(`[data-a=cx-timer][data-k="${CXT.k}"]`); if(b){ b.textContent = "▶ Start"; b.classList.remove("on"); } CXT = null; } }
+function stopCxTimer(){ if(CXT){ clearInterval(CXT.iv); const ip = document.getElementById("cx-"+CXT.k); if(ip) ip.dispatchEvent(new Event("input", {bubbles:true})); const b = document.querySelector(`[data-a=cx-timer][data-k="${CXT.k}"]`); if(b){ b.textContent = "▶ Start"; b.classList.remove("on"); } CXT = null; } }
 VIEWS.circuit = (id, day, name) => {
   const c = getCircuit(name); if(!c) return VIEWS.home();
+  const dk = day+"|"+name, dr = S.cxDraft[dk] || {}, dv = (k, saved) => dr[k] ?? saved;
   const today = {}; S.sets.filter(x => x.day===day && x.cname===name).forEach(x => today[x.rd+"|"+x.ci] = x);
   const plan = circuitPlan(name, day);
   let h = `<h2 style="margin:14px 0 0">${esc(name)}</h2><div class="muted">${esc(longDate(parse(day)))}</div>
@@ -21347,19 +21804,21 @@ VIEWS.circuit = (id, day, name) => {
     <div class="xs muted" style="margin-top:4px">Research shows strength drops after a few weeks off, so these targets start lower and build back up.</div></div>`;
   h += `<button class="btn alt sm" style="margin-top:10px" data-a="cx-fill">Fill in all targets</button>`;
   plan.rounds.forEach((f, idx) => {
-    h += `<h3>${esc(f.label)}</h3><div class="card">`;
+    const done = f.b.items.some((it, i) => today[f.ri+"|"+i]);
+    h += `<h3>${esc(f.label)}${done ? ` <span class="acc s">✓ saved</span>` : ""}</h3><div class="card" id="cx-r-${f.ri}">`;
     f.b.items.forEach((it, i) => {
       const k = f.ri+"-"+i, t = plan.tg[f.ri+"|"+i], ty = itemType(it), v = today[f.ri+"|"+i];
       const unit = ty==="time" ? "seconds" : ty==="dist" ? "metres" : "reps";
       const tips = `<button class="linkbtn" data-a="tips" data-id="${id}" data-day="${day}" data-ex="${esc(it.ex)}">Form tips ›</button>`;
       const box = ty==="load"
-        ? `<div class="cx-box two"><div><div class="xs muted">kg</div><input id="cxw-${k}" inputmode="decimal" data-t="${t.w}" value="${v && v.w ? fmt(v.w) : ""}" placeholder="${fmt(t.w)}" aria-label="${esc(it.ex)} kg"></div>
-            <div><div class="xs muted">reps</div><input id="cx-${k}" inputmode="numeric" data-t="${t.r}" value="${v ? v.r : ""}" placeholder="${t.r}" aria-label="${esc(it.ex)} reps"></div></div>`
-        : `<div class="cx-box"><input id="cx-${k}" inputmode="numeric" data-t="${t.r}" value="${v ? v.r : ""}" placeholder="${t.r}" aria-label="${esc(it.ex)} ${unit}"><div class="xs muted">${unit}</div>
+        ? `<div class="cx-box two"><div><div class="xs muted">kg</div><input id="cxw-${k}" inputmode="decimal" data-t="${t.w}" data-cxd="${esc(dk)}" value="${esc(dv("cxw-"+k, v && v.w ? fmt(v.w) : ""))}" placeholder="${fmt(t.w)}" aria-label="${esc(it.ex)} kg"></div>
+            <div><div class="xs muted">reps</div><input id="cx-${k}" inputmode="numeric" data-t="${t.r}" data-cxd="${esc(dk)}" value="${esc(dv("cx-"+k, v ? v.r : ""))}" placeholder="${t.r}" aria-label="${esc(it.ex)} reps"></div></div>`
+        : `<div class="cx-box"><input id="cx-${k}" inputmode="numeric" data-t="${t.r}" data-cxd="${esc(dk)}" value="${esc(dv("cx-"+k, v ? v.r : ""))}" placeholder="${t.r}" aria-label="${esc(it.ex)} ${unit}"><div class="xs muted">${unit}</div>
             ${ty==="time" ? `<button class="btn alt sm cx-tm" data-a="cx-timer" data-k="${k}">▶ Start</button>` : ""}</div>`;
       h += `<div class="cx-row"><div class="grow"><div class="b">${esc(it.ex)}</div><div class="xs muted">Target: ${esc(itemTarget(it, t))}${it.wSame!=null ? " (same weight as " + esc(f.b.items[it.wSame].ex) + ")" : ""}</div>${tips}</div>${box}</div>`;
     });
-    h += `</div>`;
+    h += `<div class="row" style="margin-top:10px;gap:8px"><button class="btn alt sm" data-a="cx-fill" data-ri="${f.ri}">Fill targets</button>
+      <button class="btn sm grow" data-a="cx-round" data-ri="${f.ri}" data-id="${id}" data-day="${day}" data-name="${esc(name)}">✓ ${done ? "Update" : "Save"} ${esc(f.label.replace(/ · /g, " "))}</button></div></div>`;
     const nx = plan.rounds[idx+1];
     if(nx){ const r = nx.bi===f.bi ? (f.b.rest ?? c.rest) : (f.b.restAfter ?? c.rest);
       if(r) h += `<div class="card row sp rest-card"><span><b>Rest</b> <span class="muted">· ${r} seconds</span></span><button class="btn alt sm" data-a="rest-timer" data-s="${r}">Start timer</button></div>`; }
@@ -21635,7 +22094,7 @@ const ACTIONS = {
   "save-bw": el => { const v = parseW(val("bw")); if(!v){ $("#bwerr").textContent = "Enter a weight in kg"; return; } S.bw[el.dataset.day] = v; save(); rerender(); },
   "add-extra": addExtra,
   swap: el => {   // pick a different exercise for a variation slot, just for this day
-    const {day, slot, ex} = el.dataset, cur = JSON.parse(el.dataset.cur), opts = DATA.SLOTS[slot].of.filter(o => !cur.includes(o));
+    const {day, slot, ex} = el.dataset, cur = JSON.parse(el.dataset.cur), opts = JSON.parse(el.dataset.of).filter(o => !cur.includes(o));
     const ov = document.createElement("div"); ov.className = "mod";
     ov.innerHTML = `<div><b style="font-size:18px">Swap ${esc(ex)}</b><div class="muted s" style="margin:2px 0 6px">For this day only. Next time it rotates as normal.</div>
       ${opts.map(o => `<button class="btn ghost" data-v="${esc(o)}">${esc(o)}</button>`).join("")}<button class="btn alt" data-v="">Cancel</button></div>`;
@@ -21662,7 +22121,10 @@ const ACTIONS = {
   edit: el => go("edit/"+el.dataset.id),
   "reset-split": el => { const sp = splitById(el.dataset.id); ask(`Reset "${sp.name}" to its original exercises and workout days?`, "Reset split", () => { resetSplit(sp); rerender(); }); },
   "ed-mv": el => { const p = partOf(el), i = Number(el.dataset.i), j = i+Number(el.dataset.d); if(j>=0 && j<p.exercises.length){ [p.exercises[i],p.exercises[j]] = [p.exercises[j],p.exercises[i]]; save(); rerender(); } },
-  "ed-rm": el => { partOf(el).exercises.splice(Number(el.dataset.i),1); save(); rerender(); },
+  "ed-rm": el => { const p = partOf(el), [e] = p.exercises.splice(Number(el.dataset.i),1); if(p.vars){ delete p.vars[e]; if(!Object.keys(p.vars).length) delete p.vars; } save(); rerender(); },
+  "ed-var": el => { const p = partOf(el), e = p.exercises[Number(el.dataset.i)];
+    varEdit(e, (p.vars||{})[e]||[], list => { p.vars = p.vars || {}; if(list.length) p.vars[e] = list; else delete p.vars[e]; if(!Object.keys(p.vars).length) delete p.vars; save(); rerender(); }); },
+  "cs-var": el => { const e = D.exs[Number(el.dataset.i)]; varEdit(e, D.vars[e]||[], list => { if(list.length) D.vars[e] = list; else delete D.vars[e]; rerender(); }); },
   "ed-add": el => {
     const p = partOf(el), nm = canon(val("ed-own-"+p.id).trim() || val("ed-lib-"+p.id).trim()), err = document.getElementById("ed-err-"+p.id);
     if(!nm){ err.textContent = "Choose an exercise or type one."; return; }
@@ -21720,14 +22182,9 @@ const ACTIONS = {
   },
   forward: el => {
     const sp = splitById(el.dataset.id), day = el.dataset.day, fw = forwardPlan(sp, day); if(!fw) return;
-    ask(`Do ${fw.name} on ${day===iso(new Date()) ? "today" : shortDay(parse(day))}? Your split then carries on in its normal order from this workout${sp.roll ? " on your training days" : ", rest days included"}.\n\n${fw.preview.join("\n")}`,
-      "Bring it forward", () => {
-        (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp));
-        if(sp.roll){ rollDoOn(sp, day, rollPosOn(sp, parse(day))); save(); return rerender(); }
-        S.moves[sp.id] = Object.fromEntries(Object.entries(S.moves[sp.id]||{}).filter(([k]) => k < day));
-        sp.shiftLog = (sp.shiftLog||[]).filter(e => e[0] < day).concat([[day, fw.newOff]]);
-        save(); rerender();
-      });
+    const rd = fw.rest.map(k => parse(k).toLocaleDateString("en-GB",{weekday:"long"})), when = day===iso(new Date()) ? "today" : "on "+shortDay(parse(day));
+    ask(`Do ${fw.name} ${when}? Your rest day${rd.length===1 ? "" : "s"} then move${rd.length===1 ? "s" : ""} to ${rd.length>1 ? rd.slice(0,-1).join(", ")+" and "+rd[rd.length-1] : rd[0]}, and the rest of your split stays as it was.\n\n${fw.preview.join("\n")}`,
+      "Bring it forward", () => { (S.moveLog[sp.id] = S.moveLog[sp.id]||[]).push(snapshot(sp)); fw.apply(); save(); rerender(); });
   },
   "wu-check": el => { el.closest(".wu-item").classList.toggle("done"); },
   "wu-how": el => { const b = document.getElementById("wu-how-"+el.dataset.i); b.classList.toggle("hidden"); el.textContent = b.classList.contains("hidden") ? "How to do it ›" : "Hide ‹"; },
@@ -21759,12 +22216,28 @@ const ACTIONS = {
     }));
     if(bad){ err.textContent = bad; return; }
     if(!out.length){ err.textContent = "Fill in at least one exercise."; return; }
-    S.sets = S.sets.filter(x => !(x.day===day && x.cname===name));
+    S.sets = S.sets.filter(x => !(x.day===day && x.cname===name)); delete S.cxDraft[day+"|"+name];
     [...new Set(out.map(o => o.ri))].forEach(ri => { const grp = nextId();
       out.filter(o => o.ri===ri).forEach(o => S.sets.push({id:nextId(), day, grp, kind:"circuit", ex:o.ex, w:o.w, r:o.r, cname:name, rd:ri, ci:o.ci, tg:o.tg, tw:o.tw})); });
     autoStart(el.dataset.id, day); save(); history.back();
   },
-  "cx-fill": () => $$("input[data-t]").forEach(i => { if(!i.value.trim()) i.value = i.dataset.t==="null" ? "" : fmt(Number(i.dataset.t)); }),
+  "cx-fill": el => $$(el.dataset.ri!=null ? `#cx-r-${el.dataset.ri} input[data-t]` : "input[data-t]").forEach(i => { if(!i.value.trim()){ i.value = i.dataset.t==="null" ? "" : fmt(Number(i.dataset.t)); i.dispatchEvent(new Event("input", {bubbles:true})); } }),
+  "cx-round": el => {   // save one round without leaving the page, then start the rest timer
+    const {day, name} = el.dataset, ri = Number(el.dataset.ri), plan = circuitPlan(name, day), f = plan.rounds.find(x => x.ri===ri), rows = [];
+    const num = v => /^\d+$/.test(v) && Number(v)>0 && Number(v)<=100000 ? Number(v) : null;
+    for(const [i, it] of f.b.items.entries()){
+      const k = ri+"-"+i, rI = document.getElementById("cx-"+k), wI = document.getElementById("cxw-"+k), rv = rI ? rI.value.trim() : "", wv = wI ? wI.value.trim() : "";
+      if(!rv && !wv) continue;
+      const r = num(rv); if(r===null) return tell("Enter whole numbers for reps, seconds and metres.");
+      let w = 0; if(wI && wv!==""){ w = parseW(wv); if(w===null) return tell("Enter a valid weight in kg."); }
+      const t = plan.tg[ri+"|"+i]; rows.push({ex: it.ex, r, w, ci: i, tg: t.r, tw: t.w});
+    }
+    if(!rows.length) return tell("Fill in this round first - tap Fill targets to use your targets.");
+    stopCxTimer(); S.sets = S.sets.filter(x => !(x.day===day && x.cname===name && x.rd===ri)); const grp = nextId();
+    rows.forEach(o => S.sets.push({id:nextId(), day, grp, kind:"circuit", ex:o.ex, w:o.w, r:o.r, cname:name, rd:ri, ci:o.ci, tg:o.tg, tw:o.tw}));
+    autoStart(el.dataset.id, day); save(); rerender();
+    const rb = document.querySelector(`#cx-r-${ri} + .rest-card [data-a=rest-timer]`); if(rb) rb.click();
+  },
   "cx-timer": el => {
     const k = el.dataset.k, inp = document.getElementById("cx-"+k);
     if(CXT && CXT.k===k){ stopCxTimer(); return; }
@@ -21848,7 +22321,7 @@ const ACTIONS = {
   },
   "cs-up": el => { const i = Number(el.dataset.i); if(i>0){ [D.exs[i-1],D.exs[i]] = [D.exs[i],D.exs[i-1]]; rerender(); } },
   "cs-down": el => { const i = Number(el.dataset.i); if(i<D.exs.length-1){ [D.exs[i+1],D.exs[i]] = [D.exs[i],D.exs[i+1]]; rerender(); } },
-  "cs-rm": el => { D.exs.splice(Number(el.dataset.i),1); rerender(); },
+  "cs-rm": el => { const [e] = D.exs.splice(Number(el.dataset.i),1); delete D.vars[e]; rerender(); },
   "cs-rmpart": el => { D.parts.splice(Number(el.dataset.i),1); D.partName = "Day "+(D.parts.length+1); rerender(); },
   "cs-saveday": () => { if(addDay()) rerender(); else rerender(); },
   "cs-create": () => {
@@ -21861,7 +22334,7 @@ const ACTIONS = {
     else if(D.mode!=="roll" && D.parts.some(p => !p.days.length)) D.ferr = `"${D.parts.find(p => !p.days.length).name}" has no weekday. Remove it and add it again with one.`;
     else {
       const roll = D.mode==="roll"; if(roll) D.parts.forEach(p => { p.days = []; p.week = "AB"; });
-      const sp = {id:nextId(),name:nm,desc:roll ? "Your own rolling split." : "Your own split.",builtin:false,start:null,...(roll ? {roll:{days:D.rollDays.slice()}, origRoll:D.rollDays.slice()} : {}),orig:cloneParts(D.parts),parts:D.parts.map(p=>({id:nextId(),name:p.name,days:p.days.slice(),week:p.week,exercises:p.exercises.slice()}))};
+      const sp = {id:nextId(),name:nm,desc:roll ? "Your own rolling split." : "Your own split.",builtin:false,start:null,...(roll ? {roll:{days:D.rollDays.slice()}, origRoll:D.rollDays.slice()} : {}),orig:cloneParts(D.parts),parts:cloneParts(D.parts).map(p => ({id:nextId(), ...p}))};
       sp.parts.forEach(p => p.exercises.forEach(rememberEx));
       S.splits.push(sp); setActive(sp.id); D = null; const t = new Date();
       history.replaceState(null,"","#/home"); return go(`split/${sp.id}/${t.getFullYear()}/${t.getMonth()+1}`);
@@ -21876,7 +22349,8 @@ function addDay(){
   if(!D.exs.length){ D.err = "Add at least one exercise."; return false; }
   if(D.parts.some(p => p.name.toLowerCase()===nm.toLowerCase() && p.week===D.week)){ D.err = `You already have a day called "${nm}" for that week.`; return false; }
   D.err = ""; D.ferr = "";
-  D.parts.push({name:nm,days:D.days.slice(),week:D.week,exercises:D.exs.slice()});
+  const vars = {}; D.exs.forEach(e => { if(D.vars[e]) vars[e] = D.vars[e].slice(); });
+  D.parts.push(Object.assign({name:nm,days:D.days.slice(),week:D.week,exercises:D.exs.slice()}, Object.keys(vars).length ? {vars} : {})); D.vars = {};
   D.partName = "Day "+(D.parts.length+1); D.days = []; D.week = "AB"; D.exs = [];
   return true;
 }
@@ -21887,6 +22361,7 @@ document.addEventListener("click", e => {
 });
 document.addEventListener("input", e => {
   if(e.target.dataset && e.target.dataset.sug) updateSug(e.target);
+  if(e.target.dataset && e.target.dataset.cxd){ const m = S.cxDraft[e.target.dataset.cxd] = S.cxDraft[e.target.dataset.cxd] || {}; m[e.target.id] = e.target.value; save(); }
   if(e.target.dataset && e.target.dataset.nd==="name") ND.name = e.target.value;
   if(e.target.dataset && e.target.dataset.cb && CB && e.target.type!=="checkbox" && e.target.tagName==="INPUT") cbSet(e.target.dataset.cb, e.target.value, e.target);
   const k = e.target.dataset && e.target.dataset.d;
